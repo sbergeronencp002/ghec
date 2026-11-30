@@ -6,7 +6,7 @@
 // ⚠️ CACHE doit être incrémenté à chaque changement de PRECACHE (cf. CLAUDE.md, table
 // « Cache-bust actuel ») — sinon les navigateurs déjà visités gardent l'ancienne liste
 // indéfiniment (self.skipWaiting()/clients.claim() ne rechargent pas les onglets ouverts).
-const CACHE = 'ghec-v39';
+const CACHE = 'ghec-v40';
 const PRECACHE = [
   './sync-data.js?v=3',
   './admin-tools.js?v=1',
@@ -76,7 +76,7 @@ self.addEventListener('fetch', e => {
     || url.pathname.endsWith('/examen.html');
   if (isNetworkFirst) {
     e.respondWith(
-      fetch(e.request)
+      fetch(e.request, { cache: 'no-cache' })
         .then(r => {
           if (r.ok) caches.open(CACHE).then(c => c.put(e.request, r.clone()));
           return r;

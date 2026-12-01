@@ -220,7 +220,7 @@ const EX_API  = 'https://api.github.com/repos/' + EX_REPO + '/contents/';
 // pendant un moment après une publication, même avec un cache-bust par timestamp sur l'URL
 // (le CDN peut ignorer la query string pour la clé de cache) — l'API GitHub, elle, reflète
 // toujours l'état réel du dépôt (même parade que dans app.js/revision.html/documents.html,
-// voir section « Latence de propagation » du CLAUDE.md). Repli sur le site statique si
+// voir section « Latence de propagation » du GUIDE-TECHNIQUE.md). Repli sur le site statique si
 // l'API échoue (hors ligne, quota anonyme de 60 req/h dépassé, etc.) — lecture seule ici,
 // pas besoin de token.
 async function loadQuestions() {

@@ -3,7 +3,7 @@
 // cache pour les pages et les images, afin de détecter les remplacements conservant
 // le même nom de fichier dès leur publication par GitHub Pages.
 //
-// ⚠️ CACHE doit être incrémenté à chaque changement de PRECACHE (cf. CLAUDE.md, table
+// ⚠️ CACHE doit être incrémenté à chaque changement de PRECACHE (cf. GUIDE-TECHNIQUE.md, table
 // « Cache-bust actuel ») — sinon les navigateurs déjà visités gardent l'ancienne liste
 // indéfiniment (self.skipWaiting()/clients.claim() ne rechargent pas les onglets ouverts).
 const CACHE = 'ghec-v40';

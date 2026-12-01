@@ -346,7 +346,7 @@ const API   = 'https://api.github.com/repos/' + REPO + '/contents/';
 // Dernier état complet de confiance connu de cette page (chargement initial, ou écriture
 // confirmée par applyQuestionsEdit) — garde-fou anti-régression symétrique à celui
 // d'admin.html (voir _assignFreshState/confirmedIds dans admin.html, section « Latence de
-// propagation » du CLAUDE.md) : sans lui, une relecture stabilisée qui atterrit quand même
+// propagation » du GUIDE-TECHNIQUE.md) : sans lui, une relecture stabilisée qui atterrit quand même
 // sur un réplica GitHub en retard (ex. une question publiée par admin.html dans un autre
 // onglet juste avant) ferait disparaître cette question lors de la réécriture complète du
 // fichier par applyQuestionsEdit, sans erreur ni conflit 409.

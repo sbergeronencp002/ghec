@@ -77,7 +77,7 @@ peut être silencieusement écrasé par la publication suivante, ou l'inverse.
 Mes commits git ne doivent contenir que des fichiers de code : `app.js`, `style.css`,
 `admin.html`, `index.html`, `documents.html`, `revision.html`, `examen.html`,
 `examen-gen.js`, `docx-examen.js`, `oi-config.js`, `competences.js`, `reglettes.js`,
-`contexte.js`, `CLAUDE.md`, etc. — jamais `questions.js` ni `questions-index.js`.
+`contexte.js`, `GUIDE-TECHNIQUE.md`, etc. — jamais `questions.js` ni `questions-index.js`.
 
 **Même règle pour `oi-config.js`, `competences.js` et `contexte.js`** une fois que la
 section Configuration d'admin.html a commencé à les gérer (elle écrit directement sur
@@ -354,8 +354,7 @@ git fetch https://sbergeronencp002:${PAT}@github.com/sbergeronencp002/ghec.git +
 
 ## Images
 
-Toujours compresser les PNG avec `pngquant` avant de commiter (un hook `PostToolUse`
-le fait déjà automatiquement pour les fichiers `images/*.png` écrits par Claude) :
+Toujours compresser les PNG avec `pngquant` avant de commiter les fichiers `images/*.png` :
 ```bash
 pngquant --force --quality=65-85 --output <fichier>.png <fichier>.png
 ```

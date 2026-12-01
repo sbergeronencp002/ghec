@@ -155,7 +155,7 @@ function checkRateLimit(key) {
 }
 
 // Comparaison à temps constant : le secret est statique (pas de rotation automatique,
-// voir CLAUDE.md) et cet endpoint est public (CORS *) — une comparaison `===` naïve
+// voir GUIDE-TECHNIQUE.md) et cet endpoint est public (CORS *) — une comparaison `===` naïve
 // laisse fuir la longueur du préfixe correct via le temps de réponse.
 function timingSafeEqual(a, b) {
   if (typeof a !== 'string' || typeof b !== 'string') return false;
@@ -190,7 +190,7 @@ function validateQuestionPayload(q) {
 }
 
 // Plafond de taille du payload — cet endpoint est public (protégé seulement par
-// WORKER_SECRET, voir CLAUDE.md) ; sans plafond, quiconque connaît/devine le secret
+// WORKER_SECRET, voir GUIDE-TECHNIQUE.md) ; sans plafond, quiconque connaît/devine le secret
 // pourrait committer un payload de plusieurs Mo sur `main` et casser le site public pour
 // tous les élèves. Une question réelle (énoncé + documents texte + réglette) ne dépasse
 // jamais quelques Ko — 100 Ko laisse une marge très large.

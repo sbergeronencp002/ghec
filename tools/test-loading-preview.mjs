@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const elements = {};
-function element() { return {hidden:true,style:{},dataset:{},offsetHeight:300,events:{},addEventListener(k,f){this.events[k]=f},setAttribute(){},removeAttribute(){},contains(){return false},classList:{add(){},remove(){}}}; }
+function element() { return {hidden:true,style:{},dataset:{},offsetHeight:300,events:{},addEventListener(k,f){this.events[k]=f},setAttribute(){},removeAttribute(){},contains(){return false},children:[],appendChild(child){this.children.push(child);return child;},querySelector(){return element();},classList:{add(){},remove(){}}}; }
 const sandbox = {console:{...console,error(){}},setTimeout,clearTimeout,AbortController,TextDecoder,atob,
   document:{getElementById:id=>elements[id]||null,addEventListener(){},createElement:element,body:{appendChild:e=>elements[e.id]=e}},
   window:{innerWidth:1400,innerHeight:900,matchMedia:()=>({matches:true}),addEventListener(){}},localStorage:{getItem:()=>null}};

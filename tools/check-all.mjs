@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // ─────────────────────────────────────────────────────────────────────────────
-// Lance les 10 vérifications du dépôt (validateur de données, tests de fumée,
+// Lance les 11 vérifications du dépôt (validateur de données, tests de fumée,
 // scanner anti-XSS, tests du générateur d'examens) en une seule commande —
 // évite 4 invocations séparées. Sort avec le code du premier échec (mais
 // lance quand même tout, pour avoir le rapport complet en un coup d'œil).

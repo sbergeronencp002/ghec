@@ -461,3 +461,5 @@ Le 19 novembre 2026, pied de page discret dans les cahiers DOCX composés unique
 - Cache `ghec-v41` : suppression limitée aux anciens caches GHEC.
 - Examens : requêtes bornées et version `docx-examen.js?v=2` ; Admin : messages d’erreur textuels ; Documents : limite d’import et formats cibles contrôlés.
 - Les secrets, la banque, les images et les interfaces restent inchangés. L’authentification institutionnelle nécessite un chantier distinct.
+
+- Validation : 14 questions GHEC3 conservaient les anciennes paires de sociétés. Métadonnées `periodes` harmonisées avec les trois contextes canoniques, sans modifier les énoncés, réponses, guides, OI, points ou images. Les tests de Révision et d’aperçu simulent désormais les contrôles effectivement utilisés.

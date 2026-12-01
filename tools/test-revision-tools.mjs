@@ -19,7 +19,7 @@ const tools=vm.runInContext('GHECRevision',sandbox);
 const guide={type:'grille',entetes:['Élément','Document'],rangees:[['Maïs','A']],note:'conservée'};
 const grid=tools.matrix(guide);grid.rows[0][1]='B';const changed=tools.fromMatrix(guide,grid.headers,grid.rows);assert.equal(changed.rangees[0][1],'B');assert.equal(changed.note,'conservée');assert.equal(guide.rangees[0][1],'A');
 const legacy={type:'tableau',lignes:[{label:'Avant',valeur:0,extra:true}]};const matrix=tools.matrix(legacy);assert.equal(matrix.rows[0][1],0);matrix.rows[0][1]='Après';assert.equal(tools.fromMatrix(legacy,matrix.headers,matrix.rows).lignes[0].extra,true);
-const html=fs.readFileSync(root+'revision.html','utf8');const inline=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(m=>m[1]).join('\n').replace('initRevisionTools();\nrvLoadQuestions();','');vm.runInContext(inline,sandbox);
+const html=fs.readFileSync(root+'revision.html','utf8');const inline=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(m=>m[1]).join('\n').replace('initRevisionTools();\nrvLoadQuestions();\nrvRefreshEditAccess();','');vm.runInContext(inline,sandbox);
 for(const id of ['f-niveau','f-competence','f-periode','f-aspect','f-oi']){nodes[id].value='avant';nodes[id].childNodes=[option('avant')];}
 nodes['f-search'].value='ancien texte';sandbox.rvRememberFilters();nodes['f-niveau'].value='après';nodes['f-periode'].childNodes=[option('nouvelle société')];nodes['f-search'].value='nouveau texte';
 vm.runInContext("_rvActiveEdit={id:'Q1',key:'enonce',isDirty:()=>true,baseQuestion:{id:'Q1',enonce:'Version ouverte'}};",sandbox);
@@ -38,6 +38,10 @@ vm.runInContext("GHECSync.request=async()=> 'const QUESTIONS=[{id:\"Q7\",enonce:
 await sandbox.rvLoadQuestions();assert.equal(vm.runInContext('QUESTIONS[0].id',sandbox),'Q7');assert(nodes['rv-load-status'].textContent.includes('secours'));
 sandbox.window=sandbox;sandbox.addEventListener=()=>{};
 sandbox.initRevisionTools();
+storage.set('gh_token','test');
+sandbox.fetch=async()=>({ok:true,json:async()=>({permissions:{push:true}})});
+await sandbox.rvRefreshEditAccess();
+assert(vm.runInContext('rvCanEdit',sandbox),'La permission GitHub est vérifiée avant édition');
 vm.runInContext("rvList=[{id:'Q1',enonce:'Ancien'},{id:'Q2',enonce:'Autre'}];rvIndex=0;_rvActiveEdit=null",sandbox);
 sandbox.rvEditEnonce();nodes['rv-enonce-textarea'].value='Nouveau';let release;
 sandbox.rvApplyQuestionsEdit=()=>new Promise(resolve=>release=resolve);

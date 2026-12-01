@@ -14,6 +14,7 @@ import { dirname, join } from 'node:path';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 const CHECKS = [
+  ['Parseur de données et cohérence de l’index', 'tools/test-parse-bank.mjs'],
   ['Gestion des images Documents', 'tools/test-documents-tools.mjs'],
   ['Révision et récupération', 'tools/test-revision-tools.mjs'],
   ['Brouillons et publication Admin', 'tools/test-admin-tools.mjs'],

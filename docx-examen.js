@@ -32,13 +32,16 @@ async function exResolveImages(neededKeys) {
     const entry = IMAGE_DB[key];
     if (!entry || _imgDocxCache[key]) return;
     try {
-      const resp = await fetch(entry.src);
+      const resp = await fetch(entry.src, {signal: AbortSignal.timeout(12000)});
+      if (!resp.ok) throw new Error('Image HTTP '+resp.status);
       const blob = await resp.blob();
       const isJpeg = blob.type === 'image/jpeg' || /\.(jpg|jpeg)$/i.test(key);
       const dataUrl = await new Promise((resolve, reject) => {
         const img = new Image();
         const blobUrl = URL.createObjectURL(blob);
+        const timer=setTimeout(()=>{img.onload=null;img.onerror=null;img.src='';URL.revokeObjectURL(blobUrl);reject(new Error('Décodage image trop long'));},12000);
         img.onload = () => {
+          clearTimeout(timer);
           URL.revokeObjectURL(blobUrl);
           const scale = Math.min(1, MAX_PX / Math.max(img.naturalWidth, img.naturalHeight));
           const w = Math.round(img.naturalWidth * scale);
@@ -48,7 +51,7 @@ async function exResolveImages(neededKeys) {
           canvas.getContext('2d').drawImage(img, 0, 0, w, h);
           resolve({ url: canvas.toDataURL(isJpeg ? 'image/jpeg' : 'image/png', isJpeg ? JPEG_Q : undefined), w, h });
         };
-        img.onerror = () => { URL.revokeObjectURL(blobUrl); reject(); };
+        img.onerror = () => { clearTimeout(timer); URL.revokeObjectURL(blobUrl); reject(); };
         img.src = blobUrl;
       });
       _imgDocxCache[key] = { src: dataUrl.url, w: dataUrl.w, h: dataUrl.h };

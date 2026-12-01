@@ -6,7 +6,8 @@ import { readFileSync, writeFileSync } from 'fs';
 const payload = JSON.parse(process.env.PAYLOAD);
 const { action, question, reglette, editingId, expectedQuestion } = payload;
 
-if (!question?.id) { console.error('question.id manquant'); process.exit(1); }
+if (!['upsert','delete'].includes(action)) { console.error('Action invalide'); process.exit(1); }
+if (typeof question?.id !== 'string' || !/^Q\d+$/.test(question.id)) { console.error('question.id manquant'); process.exit(1); }
 // Voir le commentaire équivalent dans worker/index.js : editingId et question.id ne devraient
 // jamais diverger (le champ id est verrouillé côté client dès qu'on édite) — un écart signale
 // un client obsolète qui remplacerait silencieusement la mauvaise question.
@@ -32,6 +33,7 @@ function validateQuestionPayload(q) {
   return null;
 }
 if (action !== 'delete') {
+  if (reglette !== undefined && reglette !== null && (typeof reglette !== 'object' || Array.isArray(reglette))) { console.error('Réglette invalide'); process.exit(1); }
   const payloadError = validateQuestionPayload(question);
   if (payloadError) { console.error('Payload invalide: ' + payloadError); process.exit(1); }
 }

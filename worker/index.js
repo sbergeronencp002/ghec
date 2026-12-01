@@ -1,3 +1,5 @@
+import { parseBank } from './parse-bank.mjs';
+
 // ─────────────────────────────────────────────────────────────────────────────
 // Cloudflare Worker — ghec-admin
 //
@@ -143,6 +145,7 @@ const _rateLimitHits = new Map(); // clé (IP) → timestamps (ms) des requêtes
 function checkRateLimit(key) {
   const now = Date.now();
   const recent = (_rateLimitHits.get(key) || []).filter(t => now - t < RATE_LIMIT_WINDOW_MS);
+  if (recent.length >= RATE_LIMIT_MAX) return false;
   recent.push(now);
   _rateLimitHits.set(key, recent);
   if (_rateLimitHits.size > 1000) {
@@ -296,7 +299,7 @@ async function doPublishIndex(token, questions, commitMsg) {
     try {
       // Toujours reconstruire depuis les données actuelles, pas le snapshot de la publication.
       const snapshot=await fetchQuestionsRaw(token);
-      const fresh=new Function(snapshot.content+'\nreturn QUESTIONS;')();
+      const fresh=parseBank(snapshot.content).QUESTIONS;
       const headers={Authorization:`token ${token}`,'User-Agent':'ghec-worker'};
       const r=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/questions-index.js?ref=${snapshot.commit}`,{headers,cache:'no-store'});
       if(!r.ok)throw new Error('Lecture index '+r.status);
@@ -318,15 +321,17 @@ async function handlePublish(request, env, ctx) {
   if (!checkRateLimit(request.headers.get('cf-connecting-ip') || 'unknown')) {
     return errResp('Trop de requêtes, réessayez dans une minute.', 429);
   }
+  if (Number(request.headers.get('content-length')) > MAX_BODY_BYTES) return errResp('Payload trop volumineux', 413);
   let body, rawText;
   try { rawText = await request.text(); body = JSON.parse(rawText); } catch { return errResp('JSON invalide'); }
 
+  if (!body || typeof body !== 'object' || Array.isArray(body)) return errResp('JSON invalide');
   const { secret, action, question, reglette, editingId, expectedQuestion } = body;
 
   if (!secret || !timingSafeEqual(secret, env.WORKER_SECRET)) return errResp('Non autorisé', 401);
   // Plafond APRÈS l'authentification : un appelant non authentifié n'a aucune raison de
   // savoir que la taille du payload est même examinée.
-  if (rawText.length > MAX_BODY_BYTES) {
+  if (new TextEncoder().encode(rawText).length > MAX_BODY_BYTES) {
     return errResp(`Payload trop volumineux (${rawText.length} > ${MAX_BODY_BYTES} octets)`, 413);
   }
   if (!action || !['upsert', 'delete'].includes(action)) return errResp('action invalide');
@@ -352,8 +357,7 @@ async function handlePublish(request, env, ctx) {
   let sha, content, QUESTIONS, REGLETTES, IMAGE_DB;
   try {
     ({ sha, content } = await fetchQuestionsRaw(token));
-    const fn = new Function(content + '\nreturn { QUESTIONS, REGLETTES, IMAGE_DB };');
-    ({ QUESTIONS, REGLETTES, IMAGE_DB } = fn());
+    ({ QUESTIONS, REGLETTES, IMAGE_DB } = parseBank(content));
   } catch (e) {
     return errResp('Lecture GitHub échouée : ' + e.message, 502);
   }
@@ -397,8 +401,7 @@ async function handlePublish(request, env, ctx) {
         let freshContent;
         ({ sha, content: freshContent } = await fetchQuestionsRaw(token));
         content = freshContent; // garder `content` = dernier état lu, pour le backup post-succès plus bas
-        const fn2 = new Function(freshContent + '\nreturn { QUESTIONS, REGLETTES, IMAGE_DB };');
-        const fresh = fn2();
+        const fresh = parseBank(freshContent);
         if(expectedQuestion && JSON.stringify(fresh.QUESTIONS.find(q => q.id === expectedQuestion.id)) !== JSON.stringify(expectedQuestion)) {
           return errResp('Cette question a été modifiée ou supprimée ailleurs. Recharge avant de publier.', 409);
         }
@@ -484,6 +487,7 @@ async function handleUploadImage(request, env, ctx) {
   let body, rawText;
   try { rawText = await request.text(); body = JSON.parse(rawText); } catch { return errResp('JSON invalide'); }
 
+  if (!body || typeof body !== 'object' || Array.isArray(body)) return errResp('JSON invalide');
   const { secret, name, contentB64 } = body;
 
   if (!secret || !timingSafeEqual(secret, env.WORKER_SECRET)) return errResp('Non autorisé', 401);
@@ -493,6 +497,14 @@ async function handleUploadImage(request, env, ctx) {
   const nameErr = validateImageName(name);
   if (nameErr) return errResp(nameErr);
   if (typeof contentB64 !== 'string' || !contentB64) return errResp('contenu image manquant');
+  try {
+    if (contentB64.length > MAX_IMAGE_B64_BYTES || !/^[A-Za-z0-9+/]+={0,2}$/.test(contentB64)) return errResp('Image invalide');
+    const bytes = atob(contentB64.slice(0, 24));
+    const ext = name.split('.').pop().toLowerCase();
+    const valid = ext === 'png' ? bytes.startsWith('\x89PNG\r\n\x1a\n') : /^(jpg|jpeg)$/.test(ext) ? bytes.startsWith('\xff\xd8\xff') : ext === 'gif' ? /^GIF8[79]a/.test(bytes) : bytes.startsWith('RIFF') && bytes.slice(8,12)==='WEBP';
+    if (!valid) return errResp('Format image incompatible avec son extension');
+    atob(contentB64);
+  } catch (_) { return errResp('Image base64 invalide'); }
 
   const token = env.GITHUB_PAT;
   const path = `images/${name}`;

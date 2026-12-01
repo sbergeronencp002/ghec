@@ -815,6 +815,11 @@ function handleReplaceFile(file) {
   if (!file) return;
   const status = document.getElementById('replace-status');
   status.textContent = '';
+  if (file.size > 20 * 1024 * 1024 || !/\.(png|jpe?g)$/i.test(replaceTarget)) {
+    status.className = 'replace-status err';
+    status.textContent = 'Image trop volumineuse (20 Mo maximum) ou format cible non pris en charge.';
+    return;
+  }
   if (!/^image\/(png|jpe?g)$/i.test(file.type)) {
     status.className = 'replace-status err';
     status.textContent = '✗ Fichier non pris en charge — déposez une image PNG ou JPEG.';

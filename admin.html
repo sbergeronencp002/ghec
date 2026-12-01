@@ -565,7 +565,7 @@ const BRANCH = 'main';
 // jour-là venaient d'un onglet obsolète). ADMIN_BUILD doit être incrémenté à
 // chaque modification d'admin.html ; isAdminStale() compare avec la version
 // réellement déployée avant chaque publication.
-const ADMIN_BUILD = '2026-11-04-g3-societes-3';
+const ADMIN_BUILD = '2026-11-30-audit-1';
 async function isAdminStale() {
   try {
     const r = await fetch(`admin.html?t=${Date.now()}`, { cache: 'no-store' });
@@ -3533,7 +3533,10 @@ function refreshLivePreview() {
       ${repHtml}
     </div>`;
   } catch(e) {
-    document.getElementById('lp-body').innerHTML = `<em style="color:red;font-size:.75rem">Erreur aperçu : ${e.message}</em>`;
+    const error = document.createElement('em');
+    error.style.cssText = 'color:red;font-size:.75rem';
+    error.textContent = 'Erreur aperçu : ' + e.message;
+    document.getElementById('lp-body').replaceChildren(error);
   }
 }
 

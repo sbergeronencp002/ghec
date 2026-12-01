@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { parseBank } from '../worker/parse-bank.mjs';
+const read = p => readFileSync(new URL('../'+p, import.meta.url),'utf8');
+const source=read('questions.js');
+const bank=parseBank(source);
+assert.deepEqual(bank,new Function(source+';return {QUESTIONS,REGLETTES,IMAGE_DB}')());
+const fields=['id','niveau','oi','competence','periodes','points','soustag','aspects','enonce','updatedAt'];
+assert.deepEqual(parseBank(read('questions-index.js')).QUESTIONS,bank.QUESTIONS.map(q=>Object.fromEntries(fields.filter(k=>q[k]!==undefined).map(k=>[k,q[k]]))));
+for(const invalid of ['const QUESTIONS=[alert(1)]','const QUESTIONS=[]; alert(1)','const QUESTIONS=[{__proto__: {x:1}}]','const QUESTIONS=[{id:"Q1",id:"Q2"}]']) assert.throws(()=>parseBank(invalid));
+console.log('✓ Parseur sans exécution : banque, index et entrées invalides.');

@@ -453,3 +453,11 @@ Le 31 octobre 2026, correctif Documents : export de head dans sync-data.js v2 (u
 Le 1er novembre 2026, colonnes des grilles et tableaux horizontaux des espaces réponse de largeur égale : rendu fixe et largeur complète dans Main/aperçu/Révision; tableau Situer dans l’espace et grilles Word en disposition fixe avec largeurs de cellules explicites. App v71, cache ghec-v30.
 
 Le 19 novembre 2026, pied de page discret dans les cahiers DOCX composés uniquement de questions GHEC3 (pas dans les guides ni les cahiers mixtes/autres niveaux) : mention « © GHEC · CSSBF — Sébastien Bergeron et Élodie Gervais (2026) », gris, 8 pt, filet supérieur gris clair. Footer de section Word répété sur toutes les pages, sans altérer les marges de texte de 1 cm. App v75, cache ghec-v38.
+
+
+## Audit du 30 novembre 2026 — fiabilisation
+- Worker : lecture des littéraux via `worker/parse-bank.mjs`, sans évaluation dynamique ; contrôles de taille, de structure et de format image.
+- GitHub Actions : dépendances du fallback incluses, file d’attente étendue et workflow de vérification en lecture seule.
+- Cache `ghec-v41` : suppression limitée aux anciens caches GHEC.
+- Examens : requêtes bornées et version `docx-examen.js?v=2` ; Admin : messages d’erreur textuels ; Documents : limite d’import et formats cibles contrôlés.
+- Les secrets, la banque, les images et les interfaces restent inchangés. L’authentification institutionnelle nécessite un chantier distinct.

@@ -4229,7 +4229,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Activités économiques"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_agriculture_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
  reponse: {type: "lignes", nombre: 2},
- guide: "Vers 1905, les agriculteurs québécois fabriquent notamment du beurre et du fromage.",
+ guide: "Entre 1905 et 1960, les agriculteurs québécois fabriquent du beurre et du fromage.",
  updatedAt: "2026-11-26T19:14:43.389Z"
 },
 {

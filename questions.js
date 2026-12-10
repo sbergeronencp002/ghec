@@ -3972,7 +3972,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Population"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_territoire_quebec_vallee_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
  reponse: {type: "tableau_2col"},
- guide: "C - le long du fleuve Saint-Laurent.",
+ guide: "B - le long du fleuve Saint-Laurent.",
  updatedAt: "2026-11-23T01:35:55.844Z"
 },
 {

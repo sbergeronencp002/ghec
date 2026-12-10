@@ -239,7 +239,8 @@ const REGLETTES = {
 "Q238": {oi: "Établir des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit tous les faits. (2 sur 2)"}, {pts: 1, desc: "L'élève établit un fait. (1 sur 2)"}, {pts: 0, desc: "L'élève n'établit pas les faits. (0 sur 2)"}]},
 "Q239": {oi: "Établir des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit tous les faits. (2 sur 2)"}, {pts: 1, desc: "L'élève établit un fait. (1 sur 2)"}, {pts: 0, desc: "L'élève n'établit pas les faits. (0 sur 2)"}]},
 "Q240": {oi: "Établir des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit tous les faits. (2 sur 2)"}, {pts: 1, desc: "L'élève établit un fait. (1 sur 2)"}, {pts: 0, desc: "L'élève n'établit pas les faits. (0 sur 2)"}]},
-"Q241": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q241": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q242": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
 }
 
 const IMAGE_DB = {
@@ -620,7 +621,9 @@ const IMAGE_DB = {
 "1905_agriculture_2.jpg": {src: "images/1905_agriculture_2.jpg"},
 "1905_education_1.jpg": {src: "images/1905_education_1.jpg"},
 "1905_soins_1.jpg": {src: "images/1905_soins_1.jpg"},
-"1905_divertissement_3.jpg": {src: "images/1905_divertissement_3.jpg"}
+"1905_divertissement_3.jpg": {src: "images/1905_divertissement_3.jpg"},
+"1905_ferme_laitiere_1.jpg": {src: "images/1905_ferme_laitiere_1.jpg"},
+"1905_ferme_laitiere_2.jpg": {src: "images/1905_ferme_laitiere_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -4263,5 +4266,19 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "Le cinéma est un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
  updatedAt: "2026-12-10T20:39:47.743Z"
+},
+{
+ id: "Q242",
+ niveau: 6,
+ oi: "Établir des liens de causalité",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment l'électrification des fermes contribue à améliorer la productivité agricole au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Activités économiques"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_ferme_laitiere_1.jpg", soustitre: "La traite des vaches dans une ferme québécoise vers 1905", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1905_ferme_laitiere_2.jpg", soustitre: "La traite des vaches dans une ferme québécoise vers 1950", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "L'électrification des fermes permet aux agriculteurs d'utiliser des équipements électriques ce qui améliore leur productivité.",
+ updatedAt: "2026-12-10T21:02:12.393Z"
 }
 ]

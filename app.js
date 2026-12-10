@@ -138,16 +138,16 @@ function competenceEffective(q) {
   if(!q || Number(q.niveau) !== 3) return (q && q.competence) || '';
   const per = q.periodes || [];
   const has = p => per.includes(p);
-  if(has('Société iroquoienne entre 1500 et 1745')) return 'Interpréter le changement';
-  if(has('Iroquoiens et Algonquiens vers 1500') || has('Iroquoiens et Incas vers 1500')) return "S'ouvrir à la diversité";
-  if(per.length === 1 && (has('Iroquoiens vers 1500') || has('Algonquiens vers 1500') || has('Incas vers 1500'))) {
+  if(has('La société iroquoienne entre 1500 et 1745')) return 'Interpréter le changement';
+  if(has('Les Iroquoiens et les Algonquiens vers 1500') || has('Les Iroquoiens et les Incas vers 1500')) return "S'ouvrir à la diversité";
+  if(per.length === 1 && (has('Les Iroquoiens vers 1500') || has('Algonquiens vers 1500') || has('Incas vers 1500'))) {
     return "Lire l'organisation du territoire";
   }
   if((per.length === 1 && has('Iroquoiens vers 1745'))
-    || (per.length === 2 && has('Iroquoiens vers 1500') && has('Iroquoiens vers 1745'))) {
+    || (per.length === 2 && has('Les Iroquoiens vers 1500') && has('Iroquoiens vers 1745'))) {
     return 'Interpréter le changement';
   }
-  if(per.length === 2 && has('Iroquoiens vers 1500')
+  if(per.length === 2 && has('Les Iroquoiens vers 1500')
     && (has('Algonquiens vers 1500') || has('Incas vers 1500'))) {
     return "S'ouvrir à la diversité";
   }
@@ -173,7 +173,7 @@ function relabelCompetenceSelect(id) {
 
 function societeFilterLibelle(option) {
   const simples = {
-    "Iroquoiens vers 1500": "Société iroquoienne vers 1500",
+    "Les Iroquoiens vers 1500": "Les Iroquoiens vers 1500",
     "Algonquiens vers 1500": "Société algonquienne vers 1500",
     "Incas vers 1500": "Société inca vers 1500"
   };
@@ -182,7 +182,7 @@ function societeFilterLibelle(option) {
   if(option.kind === 'combo') {
     const key = option.ids.join('|||');
     if(key === "Iroquoiens vers 1500|||Iroquoiens vers 1745") {
-      return "Société iroquoienne entre 1500 et 1745";
+      return "La société iroquoienne entre 1500 et 1745";
     }
   }
   return option.defaultLabel;
@@ -244,41 +244,41 @@ function societeContextForQuestion(q) {
 
   if(Number(q.niveau) === 3) {
     const canonical = [
-      ['Société iroquoienne entre 1500 et 1745', 'ctx:g3:c2:iroquoiens-1500-1745', 40],
-      ['Iroquoiens et Algonquiens vers 1500', 'ctx:g3:c3:iroquoiens-algonquiens-1500', 50],
-      ['Iroquoiens et Incas vers 1500', 'ctx:g3:c3:iroquoiens-incas-1500', 60]
+      ['La société iroquoienne entre 1500 et 1745', 'ctx:g3:c2:iroquoiens-1500-1745', 40],
+      ['Les Iroquoiens et les Algonquiens vers 1500', 'ctx:g3:c3:iroquoiens-algonquiens-1500', 50],
+      ['Les Iroquoiens et les Incas vers 1500', 'ctx:g3:c3:iroquoiens-incas-1500', 60]
     ];
     for(const [label, value, order] of canonical) {
       if(per.length === 1 && per[0] === label) return { value, label, order, competence: comp };
     }
     if(comp === 'Interpréter le changement'
-      && (has('Iroquoiens vers 1745') || (has('Iroquoiens vers 1500') && has('Iroquoiens vers 1745')))) {
+      && (has('Iroquoiens vers 1745') || (has('Les Iroquoiens vers 1500') && has('Iroquoiens vers 1745')))) {
       return {
         value: 'ctx:g3:c2:iroquoiens-1500-1745',
-        label: 'Société iroquoienne entre 1500 et 1745',
+        label: 'La société iroquoienne entre 1500 et 1745',
         order: 40,
         competence: comp
       };
     }
-    if(comp === "S'ouvrir à la diversité" && has('Iroquoiens vers 1500') && has('Algonquiens vers 1500')) {
+    if(comp === "S'ouvrir à la diversité" && has('Les Iroquoiens vers 1500') && has('Algonquiens vers 1500')) {
       return {
         value: 'ctx:g3:c3:iroquoiens-algonquiens-1500',
-        label: 'Iroquoiens et Algonquiens vers 1500',
+        label: 'Les Iroquoiens et les Algonquiens vers 1500',
         order: 50,
         competence: comp
       };
     }
-    if(comp === "S'ouvrir à la diversité" && has('Iroquoiens vers 1500') && has('Incas vers 1500')) {
+    if(comp === "S'ouvrir à la diversité" && has('Les Iroquoiens vers 1500') && has('Incas vers 1500')) {
       return {
         value: 'ctx:g3:c3:iroquoiens-incas-1500',
-        label: 'Iroquoiens et Incas vers 1500',
+        label: 'Les Iroquoiens et les Incas vers 1500',
         order: 60,
         competence: comp
       };
     }
     if(comp === "Lire l'organisation du territoire" && per.length === 1) {
       const g3Order = {
-        'Iroquoiens vers 1500': 10,
+        'Les Iroquoiens vers 1500': 10,
         'Algonquiens vers 1500': 20,
         'Incas vers 1500': 30
       };

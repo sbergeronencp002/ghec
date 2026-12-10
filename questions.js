@@ -4030,7 +4030,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Population"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_religions_pratiquees_1.jpg", soustitre: "Les religions pratiquées au Québec vers 1905", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "Le catholicisme est la religion pratiquée par la majorité de la population québécoise vers 1905.",
+ guide: "Le catholicisme est la religion pratiquée par la majorité de la population québécoise entre 1905 et 1960.",
  updatedAt: "2026-11-23T01:56:16.626Z"
 },
 {

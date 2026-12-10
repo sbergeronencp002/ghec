@@ -4187,7 +4187,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Culture"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_eglise_catholique_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "Vers 1905, la fréquentation de l'église est une coutume religieuse pratiquée par une grande partie de la population québécoise.",
+ guide: "Entre 1905 et 1960, la fréquentation de l'église est une coutume religieuse pratiquée par une grande partie de la population québécoise.",
  updatedAt: "2026-11-23T11:31:42.468Z"
 },
 {

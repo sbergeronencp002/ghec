@@ -621,13 +621,13 @@ function updatePeriodes() {
 // Les données historiques restent lisibles; une question éditée est enregistrée sous le nouveau nom.
 function societeG3Canonique(periodes, competence) {
   const p = new Set(periodes || []);
-  if(p.has('Les Iroquoiens vers 1500') && p.has('Algonquiens vers 1500')) return 'Les Iroquoiens et les Algonquiens vers 1500';
-  if(p.has('Les Iroquoiens vers 1500') && p.has('Incas vers 1500')) return 'Les Iroquoiens et les Incas vers 1500';
+  if(p.has('La société iroquoienne vers 1500') && p.has('Algonquiens vers 1500')) return 'Les sociétés iroquoienne et algonquienne vers 1500';
+  if(p.has('La société iroquoienne vers 1500') && p.has('Incas vers 1500')) return 'Les sociétés iroquoienne et inca vers 1500';
   if(p.has('Iroquoiens vers 1745')) return 'La société iroquoienne entre 1500 et 1745';
-  if(p.has('Les Iroquoiens et les Algonquiens vers 1500')) return 'Les Iroquoiens et les Algonquiens vers 1500';
-  if(p.has('Les Iroquoiens et les Incas vers 1500')) return 'Les Iroquoiens et les Incas vers 1500';
+  if(p.has('Les sociétés iroquoienne et algonquienne vers 1500')) return 'Les sociétés iroquoienne et algonquienne vers 1500';
+  if(p.has('Les sociétés iroquoienne et inca vers 1500')) return 'Les sociétés iroquoienne et inca vers 1500';
   if(p.has('La société iroquoienne entre 1500 et 1745')) return 'La société iroquoienne entre 1500 et 1745';
-  if(p.has('Les Iroquoiens vers 1500')) return 'Les Iroquoiens vers 1500';
+  if(p.has('La société iroquoienne vers 1500')) return 'La société iroquoienne vers 1500';
   return null;
 }
 
@@ -646,7 +646,7 @@ function onSocieteChange() {
     const selected = getSelectedPeriodes()[0];
     const competence = selected === 'La société iroquoienne entre 1500 et 1745'
       ? 'Interpréter le changement'
-      : (selected === 'Les Iroquoiens et les Algonquiens vers 1500' || selected === 'Les Iroquoiens et les Incas vers 1500')
+      : (selected === 'Les sociétés iroquoienne et algonquienne vers 1500' || selected === 'Les sociétés iroquoienne et inca vers 1500')
         ? "S'ouvrir à la diversité" : "Lire l'organisation du territoire";
     const sel = document.getElementById('q-competence');
     if(sel) sel.value = competence;
@@ -2795,7 +2795,7 @@ const VALIDATION_RULES = [
       const p = getSelectedPeriodes()[0];
       const expected = p === 'La société iroquoienne entre 1500 et 1745'
         ? 'Interpréter le changement'
-        : (p === 'Les Iroquoiens et les Algonquiens vers 1500' || p === 'Les Iroquoiens et les Incas vers 1500')
+        : (p === 'Les sociétés iroquoienne et algonquienne vers 1500' || p === 'Les sociétés iroquoienne et inca vers 1500')
           ? "S'ouvrir à la diversité" : "Lire l'organisation du territoire";
       return document.getElementById('q-competence').value === expected;
     } },

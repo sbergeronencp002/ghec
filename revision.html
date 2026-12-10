@@ -425,14 +425,14 @@ function competenceEffective(q) {
   if(!q || Number(q.niveau) !== 3) return (q && q.competence) || '';
   const per = q.periodes || [];
   const has = p => per.includes(p);
-  if(per.length === 1 && (has('Les Iroquoiens vers 1500') || has('Algonquiens vers 1500') || has('Incas vers 1500'))) {
+  if(per.length === 1 && (has('La société iroquoienne vers 1500') || has('Algonquiens vers 1500') || has('Incas vers 1500'))) {
     return "Lire l'organisation du territoire";
   }
   if((per.length === 1 && has('Iroquoiens vers 1745'))
-    || (per.length === 2 && has('Les Iroquoiens vers 1500') && has('Iroquoiens vers 1745'))) {
+    || (per.length === 2 && has('La société iroquoienne vers 1500') && has('Iroquoiens vers 1745'))) {
     return 'Interpréter le changement';
   }
-  if(per.length === 2 && has('Les Iroquoiens vers 1500')
+  if(per.length === 2 && has('La société iroquoienne vers 1500')
     && (has('Algonquiens vers 1500') || has('Incas vers 1500'))) {
     return "S'ouvrir à la diversité";
   }
@@ -458,7 +458,7 @@ function relabelCompetenceSelect(id) {
 
 function societeFilterLibelle(option) {
   const simples = {
-    "Les Iroquoiens vers 1500": "Les Iroquoiens vers 1500",
+    "La société iroquoienne vers 1500": "La société iroquoienne vers 1500",
     "Algonquiens vers 1500": "Société algonquienne vers 1500",
     "Incas vers 1500": "Société inca vers 1500"
   };

@@ -4121,7 +4121,7 @@ const QUESTIONS = [
  periodes: ["La société québécoise vers 1905"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "Observe l'illustration. Nomme un divertissement pratiqué par la population québécoise vers 1905.",
+ enonce: "Observe l'illustration. Nomme un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Vie quotidienne"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_divertissement_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},

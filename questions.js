@@ -4140,7 +4140,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Vie quotidienne"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_alimentation_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "Vers 1905, la population québécoise consomme notamment de la viande, des produits laitiers et des légumes.",
+ guide: "Entre 1905 et 1960, la population québécoise consomme notamment de la viande, des produits laitiers et des légumes.",
  updatedAt: "2026-12-10T14:50:32.670Z"
 },
 {

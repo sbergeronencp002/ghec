@@ -4101,7 +4101,7 @@ const QUESTIONS = [
  periodes: ["La société québécoise vers 1905"],
  points: 2,
  soustag: "Mettre en relation des faits - 4",
- enonce: "Les documents A à D présentent différentes formes d'art de la société québécoise vers 1905. Associe chaque forme d'art au document correspondant.",
+ enonce: "Les documents A à D présentent différentes expressions artistiques de la société québécoise entre 1905 et 1960. Associe chaque expression artistique au document correspondant.",
  aspects: [{aspect: "Culture"}],
  documents: [
   {type: "textes", cols: [{titre: "Document A", ref: "1905_arts_musique_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},

@@ -4240,7 +4240,7 @@ const QUESTIONS = [
  periodes: ["La société québécoise vers 1905"],
  points: 2,
  soustag: "Établir tous les faits - 2",
- enonce: "Observe les documents A et B. Nomme deux domaines dans lesquels l'Église catholique joue un rôle important dans la société québécoise jusqu'en 1960.",
+ enonce: "Observe les documents A et B. Nomme deux domaines dans lesquels l'Église catholique joue un rôle important dans la société québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Culture"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_education_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1905_soins_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 2},

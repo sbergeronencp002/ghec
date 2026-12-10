@@ -3986,7 +3986,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Population"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_territoire_quebec_vallee_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
  reponse: {type: "situer-dans-lespace", elements: ["Laurentides", "Saguenay-Lac-St-Jean"]},
- guide: {type: "grille", entetes: ["Laurentides", "Saguenay-Lac-St-Jean"], rangees: [["B", "D"]]},
+ guide: {type: "grille", entetes: ["Laurentides", "Saguenay-Lac-St-Jean"], rangees: [["A", "C"]]},
  updatedAt: "2026-11-23T01:39:43.703Z"
 },
 {

@@ -3899,7 +3899,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Population"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_territoire_quebec_vallee_1.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "La population québécoise se concentre principalement dans la vallée du Saint-Laurent vers 1905.",
+ guide: "La population québécoise se concentre principalement dans la vallée du Saint-Laurent entre 1905 et 1960.",
  updatedAt: "2026-11-23T00:45:51.562Z"
 },
 {

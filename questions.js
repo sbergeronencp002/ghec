@@ -4195,7 +4195,7 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société québécoise vers 1905"],
  points: 2,
- enonce: "Observe les documents A et B. Explique comment la religion catholique influence les coutumes de la population québécoise vers 1905.",
+ enonce: "Observe les documents A et B. Explique comment la religion catholique influence les coutumes de la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Culture"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_eglise_catholique_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1905_eglise_catholique_3.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},

@@ -4210,7 +4210,7 @@ const QUESTIONS = [
  periodes: ["La société québécoise vers 1905"],
  points: 2,
  soustag: "Établir tous les faits - 2",
- enonce: "Observe l'illustration. Nomme deux activités économiques pratiquées dans les milieux ruraux du Québec vers 1905.",
+ enonce: "Observe l'illustration. Nomme deux activités économiques pratiquées dans les milieux ruraux du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Activités économiques"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_agriculture_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
  reponse: {type: "lignes", nombre: 2},

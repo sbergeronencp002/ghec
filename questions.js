@@ -3526,7 +3526,7 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["Société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Observe l'illiustration. Nomme le système de distribution des terres établi en Nouvelle-France vers 1645.",
+ enonce: "Observe l'illustration. Nomme le système de distribution des terres établi en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Vie quotidienne"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_regime_seigneurial_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},

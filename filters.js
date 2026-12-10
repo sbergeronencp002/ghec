@@ -125,14 +125,14 @@ function matchesPeriodeFilter(q, periodeValue) {
     const matchesPair = (a, b) => per.includes(a) && per.includes(b);
     const competence = q.competence;
     if (competence === "S'ouvrir à la diversité") {
-      if (periodeValue === 'Les Iroquoiens et les Incas vers 1500')
-        return matchesPair('Les Iroquoiens vers 1500', 'Incas vers 1500');
-      if (periodeValue === 'Les Iroquoiens et les Algonquiens vers 1500')
-        return matchesPair('Les Iroquoiens vers 1500', 'Algonquiens vers 1500');
+      if (periodeValue === 'Les sociétés iroquoienne et inca vers 1500')
+        return matchesPair('La société iroquoienne vers 1500', 'Incas vers 1500');
+      if (periodeValue === 'Les sociétés iroquoienne et algonquienne vers 1500')
+        return matchesPair('La société iroquoienne vers 1500', 'Algonquiens vers 1500');
     }
     if (competence === 'Interpréter le changement'
       && periodeValue === 'La société iroquoienne entre 1500 et 1745')
-      return matchesPair('Les Iroquoiens vers 1500', 'Iroquoiens vers 1745');
+      return matchesPair('La société iroquoienne vers 1500', 'Iroquoiens vers 1745');
   }
   return false;
 }

@@ -139,15 +139,15 @@ function competenceEffective(q) {
   const per = q.periodes || [];
   const has = p => per.includes(p);
   if(has('La société iroquoienne entre 1500 et 1745')) return 'Interpréter le changement';
-  if(has('Les Iroquoiens et les Algonquiens vers 1500') || has('Les Iroquoiens et les Incas vers 1500')) return "S'ouvrir à la diversité";
-  if(per.length === 1 && (has('Les Iroquoiens vers 1500') || has('Algonquiens vers 1500') || has('Incas vers 1500'))) {
+  if(has('Les sociétés iroquoienne et algonquienne vers 1500') || has('Les sociétés iroquoienne et inca vers 1500')) return "S'ouvrir à la diversité";
+  if(per.length === 1 && (has('La société iroquoienne vers 1500') || has('Algonquiens vers 1500') || has('Incas vers 1500'))) {
     return "Lire l'organisation du territoire";
   }
   if((per.length === 1 && has('Iroquoiens vers 1745'))
-    || (per.length === 2 && has('Les Iroquoiens vers 1500') && has('Iroquoiens vers 1745'))) {
+    || (per.length === 2 && has('La société iroquoienne vers 1500') && has('Iroquoiens vers 1745'))) {
     return 'Interpréter le changement';
   }
-  if(per.length === 2 && has('Les Iroquoiens vers 1500')
+  if(per.length === 2 && has('La société iroquoienne vers 1500')
     && (has('Algonquiens vers 1500') || has('Incas vers 1500'))) {
     return "S'ouvrir à la diversité";
   }
@@ -173,7 +173,7 @@ function relabelCompetenceSelect(id) {
 
 function societeFilterLibelle(option) {
   const simples = {
-    "Les Iroquoiens vers 1500": "Les Iroquoiens vers 1500",
+    "La société iroquoienne vers 1500": "La société iroquoienne vers 1500",
     "Algonquiens vers 1500": "Société algonquienne vers 1500",
     "Incas vers 1500": "Société inca vers 1500"
   };
@@ -245,14 +245,14 @@ function societeContextForQuestion(q) {
   if(Number(q.niveau) === 3) {
     const canonical = [
       ['La société iroquoienne entre 1500 et 1745', 'ctx:g3:c2:iroquoiens-1500-1745', 40],
-      ['Les Iroquoiens et les Algonquiens vers 1500', 'ctx:g3:c3:iroquoiens-algonquiens-1500', 50],
-      ['Les Iroquoiens et les Incas vers 1500', 'ctx:g3:c3:iroquoiens-incas-1500', 60]
+      ['Les sociétés iroquoienne et algonquienne vers 1500', 'ctx:g3:c3:iroquoiens-algonquiens-1500', 50],
+      ['Les sociétés iroquoienne et inca vers 1500', 'ctx:g3:c3:iroquoiens-incas-1500', 60]
     ];
     for(const [label, value, order] of canonical) {
       if(per.length === 1 && per[0] === label) return { value, label, order, competence: comp };
     }
     if(comp === 'Interpréter le changement'
-      && (has('Iroquoiens vers 1745') || (has('Les Iroquoiens vers 1500') && has('Iroquoiens vers 1745')))) {
+      && (has('Iroquoiens vers 1745') || (has('La société iroquoienne vers 1500') && has('Iroquoiens vers 1745')))) {
       return {
         value: 'ctx:g3:c2:iroquoiens-1500-1745',
         label: 'La société iroquoienne entre 1500 et 1745',
@@ -260,25 +260,25 @@ function societeContextForQuestion(q) {
         competence: comp
       };
     }
-    if(comp === "S'ouvrir à la diversité" && has('Les Iroquoiens vers 1500') && has('Algonquiens vers 1500')) {
+    if(comp === "S'ouvrir à la diversité" && has('La société iroquoienne vers 1500') && has('Algonquiens vers 1500')) {
       return {
         value: 'ctx:g3:c3:iroquoiens-algonquiens-1500',
-        label: 'Les Iroquoiens et les Algonquiens vers 1500',
+        label: 'Les sociétés iroquoienne et algonquienne vers 1500',
         order: 50,
         competence: comp
       };
     }
-    if(comp === "S'ouvrir à la diversité" && has('Les Iroquoiens vers 1500') && has('Incas vers 1500')) {
+    if(comp === "S'ouvrir à la diversité" && has('La société iroquoienne vers 1500') && has('Incas vers 1500')) {
       return {
         value: 'ctx:g3:c3:iroquoiens-incas-1500',
-        label: 'Les Iroquoiens et les Incas vers 1500',
+        label: 'Les sociétés iroquoienne et inca vers 1500',
         order: 60,
         competence: comp
       };
     }
     if(comp === "Lire l'organisation du territoire" && per.length === 1) {
       const g3Order = {
-        'Les Iroquoiens vers 1500': 10,
+        'La société iroquoienne vers 1500': 10,
         'Algonquiens vers 1500': 20,
         'Incas vers 1500': 30
       };

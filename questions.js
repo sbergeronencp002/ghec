@@ -4168,7 +4168,7 @@ const QUESTIONS = [
  periodes: ["La société québécoise entre 1905 et 1960"],
  points: 2,
  soustag: "Mettre en relation des faits - 2",
- enonce: "Les documents A et B présentent des vêtements portés par des personnes issues de différents milieux sociaux au Québec entre 1905 et 1960. Associe chaque milieu social au document correspondant.",
+ enonce: "Les documents A et B présentent des vêtements portés dans différents milieux sociaux au Québec entre 1905 et 1960. Associe chaque milieu social au document correspondant.",
  aspects: [{aspect: "Vie quotidienne"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_vetements_3.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1905_vetements_4.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "mettre-en-relation", elements: ["Milieu bourgeois", "Milieu ouvrier"]},

@@ -3839,7 +3839,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Territoire"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_territoire_frontieres_terrestres_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
  reponse: {type: "lignes", nombre: 2},
- guide: "Le Québec partage ses frontières terrestres avec l'Ontario, les États-Unis, le Nouveau-Brunswick, le Labrador et District d’Ungava vers 1905.",
+ guide: "Le Québec partage ses frontières terrestres avec l'Ontario, les États-Unis, le Nouveau-Brunswick, le Labrador et District d’Ungava entre 1905 et 1960.",
  updatedAt: "2026-11-22T14:10:38.897Z"
 },
 {

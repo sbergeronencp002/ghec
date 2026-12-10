@@ -3958,7 +3958,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Population"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_population_2.jpg", soustitre: "Nombre approximatif d'habitants au Québec vers 1905", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "La population québécoise compte environ 1 800 000 habitants vers 1905.",
+ guide: "La population québécoise compte environ 1 800 000 habitants entre 1905 et 1960.",
  updatedAt: "2026-11-23T01:21:16.247Z"
 },
 {

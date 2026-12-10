@@ -3968,7 +3968,7 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société québécoise vers 1905"],
  points: 1,
- enonce: "Observe la carte. Indique la lettre correspondant à la région où se concentre principalement la population québécoise vers 1905.",
+ enonce: "Observe la carte. Indique la lettre correspondant à la région où se concentre principalement la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_territoire_quebec_vallee_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
  reponse: {type: "tableau_2col"},

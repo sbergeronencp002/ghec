@@ -4214,7 +4214,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Activités économiques"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_agriculture_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
  reponse: {type: "lignes", nombre: 2},
- guide: "Vers 1905, l'agriculture et l'élevage sont deux activités économiques pratiquées dans les milieux ruraux du Québec.",
+ guide: "Entre 1905 et 1960, l'agriculture et l'élevage sont deux activités économiques pratiquées dans les milieux ruraux du Québec.",
  updatedAt: "2026-11-26T19:10:26.583Z"
 },
 {

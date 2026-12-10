@@ -238,7 +238,8 @@ const REGLETTES = {
 "Q237": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q238": {oi: "Établir des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit tous les faits. (2 sur 2)"}, {pts: 1, desc: "L'élève établit un fait. (1 sur 2)"}, {pts: 0, desc: "L'élève n'établit pas les faits. (0 sur 2)"}]},
 "Q239": {oi: "Établir des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit tous les faits. (2 sur 2)"}, {pts: 1, desc: "L'élève établit un fait. (1 sur 2)"}, {pts: 0, desc: "L'élève n'établit pas les faits. (0 sur 2)"}]},
-"Q240": {oi: "Établir des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit tous les faits. (2 sur 2)"}, {pts: 1, desc: "L'élève établit un fait. (1 sur 2)"}, {pts: 0, desc: "L'élève n'établit pas les faits. (0 sur 2)"}]}
+"Q240": {oi: "Établir des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit tous les faits. (2 sur 2)"}, {pts: 1, desc: "L'élève établit un fait. (1 sur 2)"}, {pts: 0, desc: "L'élève n'établit pas les faits. (0 sur 2)"}]},
+"Q241": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -618,7 +619,8 @@ const IMAGE_DB = {
 "1905_agriculture_1.jpg": {src: "images/1905_agriculture_1.jpg"},
 "1905_agriculture_2.jpg": {src: "images/1905_agriculture_2.jpg"},
 "1905_education_1.jpg": {src: "images/1905_education_1.jpg"},
-"1905_soins_1.jpg": {src: "images/1905_soins_1.jpg"}
+"1905_soins_1.jpg": {src: "images/1905_soins_1.jpg"},
+"1905_divertissement_3.jpg": {src: "images/1905_divertissement_3.jpg"}
 }
 
 const QUESTIONS = [
@@ -4246,5 +4248,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 2},
  guide: "Entre 1905 et 1960, l'Église catholique joue un rôle important dans l'éducation et les soins de santé.",
  updatedAt: "2026-11-27T01:51:12.235Z"
+},
+{
+ id: "Q241",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l'illustration. Nomme un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
+ aspects: [{aspect: "Culture"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_divertissement_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Le cinéma est un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
+ updatedAt: "2026-12-10T20:39:47.743Z"
 }
 ]

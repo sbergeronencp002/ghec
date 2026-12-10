@@ -4125,7 +4125,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Vie quotidienne"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_divertissement_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "Le hockey sur glace est un divertissement pratiqué par la population québécoise vers 1905.",
+ guide: "Le hockey sur glace est un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
  updatedAt: "2026-11-23T02:24:35.961Z"
 },
 {

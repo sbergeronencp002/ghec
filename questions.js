@@ -3928,7 +3928,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Population"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_exode_rural_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1905_travail_usines_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "L'industrialisation entraîne la création de nombreux emplois dans les usines ce qui attire des travailleurs des campagnes vers les villes et contribue ainsi à l'augmentation de la population urbaine.",
+ guide: "Entre 1905 et 1960, l'industrialisation entraîne la création de nombreux emplois dans les usines ce qui attire des travailleurs des campagnes vers les villes et contribue ainsi à l'augmentation de la population urbaine.",
  updatedAt: "2026-11-23T01:45:45.895Z"
 },
 {

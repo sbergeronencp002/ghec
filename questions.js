@@ -4130,10 +4130,10 @@ const QUESTIONS = [
 },
 {
  id: "Q233",
- niveau: 4,
+ niveau: 6,
  oi: "Établir des faits",
  competence: "Lire l'organisation du territoire",
- periodes: ["Société française en Nouvelle-France vers 1645"],
+ periodes: ["La société québécoise vers 1905"],
  points: 1,
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un aliment consommé par la population québécoise vers 1905.",
@@ -4141,7 +4141,7 @@ const QUESTIONS = [
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_alimentation_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Vers 1905, la population québécoise consomme notamment de la viande, des produits laitiers et des légumes.",
- updatedAt: "2026-11-23T02:23:58.775Z"
+ updatedAt: "2026-12-10T14:50:32.670Z"
 },
 {
  id: "Q234",

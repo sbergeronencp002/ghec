@@ -249,7 +249,8 @@ const REGLETTES = {
 "Q248": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q249": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q250": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q251": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q251": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q252": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (3 sur 3)"}, {pts: 1, desc: "L'élève met en relation les faits. (2 sur 3)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 3)"}]}
 }
 
 const IMAGE_DB = {
@@ -4447,5 +4448,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, les marchandises produites dans les usines québécoises sont vendues dans d'autres régions du Québec et sur des marchés étrangers.",
  updatedAt: "2026-12-11T12:09:44.820Z"
+},
+{
+ id: "Q252",
+ niveau: 6,
+ oi: "Mettre en relation des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ soustag: "Mettre en relation des faits - 3",
+ enonce: "Observe les documents A à C. Associe chaque réseau de transport à une caractéristique du transport des marchandises au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Activités économiques"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", texte: "Permet d'acheminer des marchandises directement vers les commerces"}]}, {type: "textes", cols: [{titre: "Document B", texte: "Permet de transporter de grandes quantités de marchandises par bateau"}]}, {type: "textes", cols: [{titre: "Document C", texte: "Permet de transporter de grandes quantités de marchandises sur de longues distances"}]}],
+ reponse: {type: "mettre-en-relation", elements: ["Réseau ferroviaire", "Réseau navigable", "Réseau routier"]},
+ guide: {type: "grille", entetes: ["Réseau ferroviaire", "Réseau navigable", "Réseau routier"], rangees: [["C", "B", "A"]]},
+ updatedAt: "2026-12-11T12:13:26.067Z"
 }
 ]

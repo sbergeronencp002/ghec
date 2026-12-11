@@ -252,7 +252,8 @@ const REGLETTES = {
 "Q251": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q252": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (3 sur 3)"}, {pts: 1, desc: "L'élève met en relation les faits. (2 sur 3)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 3)"}]},
 "Q253": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q254": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q254": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q255": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]}
 }
 
 const IMAGE_DB = {
@@ -655,7 +656,9 @@ const IMAGE_DB = {
 "1960_moyen_transport_6.jpg": {src: "images/1960_moyen_transport_6.jpg"},
 "1960_moyen_transport_5.jpg": {src: "images/1960_moyen_transport_5.jpg"},
 "1905_divertissement_4.jpg": {src: "images/1905_divertissement_4.jpg"},
-"1905_divertissement_5.jpg": {src: "images/1905_divertissement_5.jpg"}
+"1905_divertissement_5.jpg": {src: "images/1905_divertissement_5.jpg"},
+"1960_voie_maritime_1.jpg": {src: "images/1960_voie_maritime_1.jpg"},
+"1960_ligne_du_temps.png": {src: "images/1960_ligne_du_temps.png"}
 }
 
 const QUESTIONS = [
@@ -4504,5 +4507,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "L'écoute de la radio est un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
  updatedAt: "2026-12-11T13:33:51.291Z"
+},
+{
+ id: "Q255",
+ niveau: 6,
+ oi: "Situer dans le temps",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Situer sur une ligne du temps",
+ enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
+ aspects: [{aspect: "Activités économiques"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_voie_maritime_1.jpg", soustitre: "Ouverture de la Voie maritime du Saint-Laurent", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
+ guide: "D\nL'ouverture de la Voie maritime du Saint-Laurent en 1959.",
+ updatedAt: "2026-12-11T13:41:26.891Z"
 }
 ]

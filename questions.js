@@ -4522,7 +4522,7 @@ const QUESTIONS = [
  points: 1,
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
- aspects: [{aspect: "Culture"}],
+ aspects: [{aspect: "Vie quotidienne"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_divertissement_5.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "L'écoute de la radio est un divertissement pratiqué par la population québécoise entre 1905 et 1960.",

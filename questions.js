@@ -241,7 +241,8 @@ const REGLETTES = {
 "Q240": {oi: "Établir des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit tous les faits. (2 sur 2)"}, {pts: 1, desc: "L'élève établit un fait. (1 sur 2)"}, {pts: 0, desc: "L'élève n'établit pas les faits. (0 sur 2)"}]},
 "Q241": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q242": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
-"Q243": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (4 sur 4)"}, {pts: 1, desc: "L'élève met en relation les faits. (3 ou 2 sur 4)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 4)"}]}
+"Q243": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (4 sur 4)"}, {pts: 1, desc: "L'élève met en relation les faits. (3 ou 2 sur 4)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 4)"}]},
+"Q244": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
 }
 
 const IMAGE_DB = {
@@ -628,7 +629,9 @@ const IMAGE_DB = {
 "1960_usines_1.jpg": {src: "images/1960_usines_1.jpg"},
 "1960_usines_2.jpg": {src: "images/1960_usines_2.jpg"},
 "1960_usines_3.jpg": {src: "images/1960_usines_3.jpg"},
-"1960_usines_4.jpg": {src: "images/1960_usines_4.jpg"}
+"1960_usines_4.jpg": {src: "images/1960_usines_4.jpg"},
+"1960_chemin_de_fer_1.jpg": {src: "images/1960_chemin_de_fer_1.jpg"},
+"1960_chemin_de_fer_2.jpg": {src: "images/1960_chemin_de_fer_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -4305,5 +4308,19 @@ const QUESTIONS = [
  reponse: {type: "mettre-en-relation", elements: ["Industrie de l'aluminium", "Industrie de la chaussure", "Industrie des pâtes et papiers", "Industrie textile"]},
  guide: {type: "grille", entetes: ["Industrie de l'aluminium", "Industrie de la chaussure", "Industrie des pâtes et papiers", "Industrie textile"], rangees: [["B", "D", "C", "A"]]},
  updatedAt: "2026-12-11T00:36:29.536Z"
+},
+{
+ id: "Q244",
+ niveau: 6,
+ oi: "Établir des liens de causalité",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment le développement du réseau ferroviaire facilite le commerce au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Activités économiques"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_chemin_de_fer_1.jpg", soustitre: "Chemin de fer en milieu rural", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_chemin_de_fer_2.jpg", soustitre: "Chemin de fer en milieu urbain"}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Entre 1905 et 1960, le développement du réseau ferroviaire permet de transporter de grandes quantités de marchandises sur de longues distances ce qui favorise les échanges commerciaux.",
+ updatedAt: "2026-12-11T00:48:55.506Z"
 }
 ]

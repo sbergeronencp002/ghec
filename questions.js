@@ -266,7 +266,8 @@ const REGLETTES = {
 "Q265": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q266": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q267": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
-"Q268": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]}
+"Q268": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
+"Q269": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -687,7 +688,8 @@ const IMAGE_DB = {
 "1960_maurice_duplessis_1.jpg": {src: "images/1960_maurice_duplessis_1.jpg"},
 "1960_electricite_campagne_1.jpg": {src: "images/1960_electricite_campagne_1.jpg"},
 "1960_electricite_campagne_2.jpg": {src: "images/1960_electricite_campagne_2.jpg"},
-"1960_scolarisation_1.jpg": {src: "images/1960_scolarisation_1.jpg"}
+"1960_scolarisation_1.jpg": {src: "images/1960_scolarisation_1.jpg"},
+"1960_syndicat_1.jpg": {src: "images/1960_syndicat_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -4744,5 +4746,20 @@ const QUESTIONS = [
  reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
  guide: "C\nLe gouvernement rend la fréquentation scolaire obligatoire en 1943.",
  updatedAt: "2026-12-11T15:22:39.342Z"
+},
+{
+ id: "Q269",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l'illustration. Nomme le type de regroupement formé par les travailleurs pour défendre leurs intérêts au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Politique"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_1.jpg", soustitre: "Assemblée de la Confédération des travailleurs catholiques du Canada", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Les travailleurs se regroupent en syndicats pour défendre leurs intérêts.",
+ updatedAt: "2026-12-11T15:48:58.113Z"
 }
 ]

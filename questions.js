@@ -268,7 +268,8 @@ const REGLETTES = {
 "Q267": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q268": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
 "Q269": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q270": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
+"Q270": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q271": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -692,7 +693,8 @@ const IMAGE_DB = {
 "1960_scolarisation_1.jpg": {src: "images/1960_scolarisation_1.jpg"},
 "1960_syndicat_1.jpg": {src: "images/1960_syndicat_1.jpg"},
 "1960_syndicat_2.jpg": {src: "images/1960_syndicat_2.jpg"},
-"1960_travail_usine_1.jpg": {src: "images/1960_travail_usine_1.jpg"}
+"1960_travail_usine_1.jpg": {src: "images/1960_travail_usine_1.jpg"},
+"1960_travail_usine_2.jpg": {src: "images/1960_travail_usine_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -4778,5 +4780,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, les travailleurs se regroupent en syndicats parce qu'ils souhaitent défendre leurs intérêts et obtenir de meilleures conditions de travail. En s'unissant, ils peuvent faire davantage pression sur les employeurs pour obtenir des améliorations.",
  updatedAt: "2026-12-11T15:57:25.422Z"
+},
+{
+ id: "Q271",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l'illustration. Nomme une amélioration des conditions de travail revendiquée par les syndicats québécois entre 1905 et 1960.",
+ aspects: [{aspect: "Politique"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_travail_usine_2.jpg", soustitre: "Un bulletin de paie d'un ouvrier québécois en 1930."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Les syndicats revendiquent une augmentation des salaires des ouvriers.",
+ updatedAt: "2026-12-11T16:02:16.606Z"
 }
 ]

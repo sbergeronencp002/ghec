@@ -4413,8 +4413,8 @@ const QUESTIONS = [
  aspects: [{aspect: "Activités économiques"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "Entre 1905 et 1960, le bateau à vapeur est utilisé pour transporter des marchandises au Québec.",
- updatedAt: "2026-12-11T01:09:57.681Z"
+ guide: "Entre 1905 et 1960, le bateau est utilisé pour transporter des marchandises au Québec.",
+ updatedAt: "2026-12-11T01:11:28.853Z"
 },
 {
  id: "Q250",

@@ -4486,7 +4486,7 @@ const QUESTIONS = [
  points: 2,
  soustag: "Mettre en relation des faits - 3",
  enonce: "Les documents A à C présentent différents réseaux de transport utilisés au Québec entre 1905 et 1960. Associe chaque réseau de transport au document correspondant.",
- aspects: [{aspect: "Activités économiques"}],
+ aspects: [{aspect: "Transport"}],
  documents: [
   {type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_4.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
   {type: "textes", cols: [{titre: "Document B", ref: "1960_moyen_transport_6.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},

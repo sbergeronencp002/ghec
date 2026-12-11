@@ -272,7 +272,8 @@ const REGLETTES = {
 "Q271": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q272": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q273": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
-"Q274": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
+"Q274": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q275": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -702,7 +703,8 @@ const IMAGE_DB = {
 "1960_syndicat_4.jpg": {src: "images/1960_syndicat_4.jpg"},
 "1960_travail_usine_3.jpg": {src: "images/1960_travail_usine_3.jpg"},
 "1960_colonisation_1.jpg": {src: "images/1960_colonisation_1.jpg"},
-"1960_colonisation_2.jpg": {src: "images/1960_colonisation_2.jpg"}
+"1960_colonisation_2.jpg": {src: "images/1960_colonisation_2.jpg"},
+"1960_colonisation_3.jpg": {src: "images/1960_colonisation_3.jpg"}
 }
 
 const QUESTIONS = [
@@ -4846,5 +4848,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, l'exploitation des ressources naturelles crée des emplois qui attirent des travailleurs et leurs familles. Ces derniers s'installent dans de nouvelles régions ce qui favorise leur colonisation.",
  updatedAt: "2026-12-11T16:20:34.569Z"
+},
+{
+ id: "Q275",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l'illustration. Nomme le phénomène qui amène des familles à s'établir sur de nouvelles terres dans les régions du Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Population"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_colonisation_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "La colonisation.",
+ updatedAt: "2026-12-11T16:22:49.231Z"
 }
 ]

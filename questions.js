@@ -4471,7 +4471,7 @@ const QUESTIONS = [
  points: 1,
  soustag: "Établir 1 fait - 1",
  enonce: "Observe le document. Nomme une destination des marchandises produites dans les usines québécoises entre 1905 et 1960.",
- aspects: [{aspect: "Activités économiques"}],
+ aspects: [{aspect: "Transport"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_marchandises_destinations_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, les marchandises produites dans les usines québécoises sont vendues dans d'autres régions du Québec et sur des marchés étrangers.",

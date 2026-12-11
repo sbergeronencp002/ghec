@@ -257,7 +257,8 @@ const REGLETTES = {
 "Q256": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q257": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
 "Q258": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
-"Q259": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q259": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q260": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -667,7 +668,8 @@ const IMAGE_DB = {
 "1960_reseau_routier_2.jpg": {src: "images/1960_reseau_routier_2.jpg"},
 "1960_femmes_vote_1.jpg": {src: "images/1960_femmes_vote_1.jpg"},
 "1960_femmes_vote_2.jpg": {src: "images/1960_femmes_vote_2.jpg"},
-"1960_reseau_telephonique_1.jpg": {src: "images/1960_reseau_telephonique_1.jpg"}
+"1960_reseau_telephonique_1.jpg": {src: "images/1960_reseau_telephonique_1.jpg"},
+"1960_selection_dirigeants_1.jpg": {src: "images/1960_selection_dirigeants_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -4590,5 +4592,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "Le réseau téléphonique se développe au Québec entre 1905 et 1960.",
  updatedAt: "2026-12-11T14:11:17.261Z"
+},
+{
+ id: "Q260",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Indique la façon dont les députés sont choisis dans la société québécoise entre 1905 et 1960.",
+ aspects: [{aspect: "Politique"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_selection_dirigeants_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Les députés sont élus par la population lors des élections.",
+ updatedAt: "2026-12-11T14:16:04.375Z"
 }
 ]

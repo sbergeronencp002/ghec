@@ -244,7 +244,8 @@ const REGLETTES = {
 "Q243": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (4 sur 4)"}, {pts: 1, desc: "L'élève met en relation les faits. (3 ou 2 sur 4)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 4)"}]},
 "Q244": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q245": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q246": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
+"Q246": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q247": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
 }
 
 const IMAGE_DB = {
@@ -636,7 +637,9 @@ const IMAGE_DB = {
 "1960_chemin_de_fer_2.jpg": {src: "images/1960_chemin_de_fer_2.jpg"},
 "1960_usines_5.jpg": {src: "images/1960_usines_5.jpg"},
 "1960_chantiers_forestiers_1.jpg": {src: "images/1960_chantiers_forestiers_1.jpg"},
-"1960_chantiers_forestiers_2.jpg": {src: "images/1960_chantiers_forestiers_2.jpg"}
+"1960_chantiers_forestiers_2.jpg": {src: "images/1960_chantiers_forestiers_2.jpg"},
+"1960_aluminium_1.jpg": {src: "images/1960_aluminium_1.jpg"},
+"1960_aluminium_2.jpg": {src: "images/1960_aluminium_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -4359,5 +4362,22 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "L'abondance des forêts fournit aux usines de grandes quantités de bois ce qui permet aux papeteries des'approvisionner en bois et de développer leur production.",
  updatedAt: "2026-12-11T01:01:32.498Z"
+},
+{
+ id: "Q247",
+ niveau: 6,
+ oi: "Établir des liens de causalité",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment l'abondance des ressources hydroélectriques favorise le développement de l'industrie de l'aluminium au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Atouts et contraintes"}],
+ documents: [
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_aluminium_1.jpg", soustitre: "La construction d’une centrale hydroélectrique au Québec vers 1930", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_aluminium_2.jpg", soustitre: "La production d’aluminium dans une aluminerie québécoise vers 1930", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+ ],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Entre 1905 et 1960, l'abondance des ressources hydroélectriques permet de produire de grandes quantités d'électricité nécessaires à la fabrication de l'aluminium. Ainsi, les alumineries peuvent s'approvisionner en énergie et développer leur production.",
+ updatedAt: "2026-12-11T01:04:20.916Z"
 }
 ]

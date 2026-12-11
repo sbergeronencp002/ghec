@@ -4897,10 +4897,10 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le phénomène caractérisé par la croissance des villes et l'augmentation de la population urbaine au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_urbanisation_1.jpg", soustitre: "Une ville québécoise vers 1905", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_urbanisation_2.jpg", soustitre: "Une ville québécoise vers 1950", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_urbanisation_1.jpg", soustitre: "Une ville québécoise vers 1905", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_urbanisation_2.jpg", soustitre: "Une ville québécoise vers 1960", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "L'urbanisation.",
- updatedAt: "2026-12-11T16:29:16.510Z"
+ updatedAt: "2026-12-11T16:40:57.045Z"
 },
 {
  id: "Q278",

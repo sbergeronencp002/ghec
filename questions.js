@@ -246,7 +246,8 @@ const REGLETTES = {
 "Q245": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q246": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q247": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
-"Q248": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q248": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q249": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -641,7 +642,8 @@ const IMAGE_DB = {
 "1960_chantiers_forestiers_2.jpg": {src: "images/1960_chantiers_forestiers_2.jpg"},
 "1960_aluminium_1.jpg": {src: "images/1960_aluminium_1.jpg"},
 "1960_aluminium_2.jpg": {src: "images/1960_aluminium_2.jpg"},
-"1960_moyen_transport_1.jpg": {src: "images/1960_moyen_transport_1.jpg"}
+"1960_moyen_transport_1.jpg": {src: "images/1960_moyen_transport_1.jpg"},
+"1960_moyen_transport_2.jpg": {src: "images/1960_moyen_transport_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -4396,5 +4398,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, le train est utilisé pour transporter des marchandises au Québec.",
  updatedAt: "2026-12-11T01:09:12.048Z"
+},
+{
+ id: "Q249",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l'illustration. Nomme un moyen de transport utilisé pour transporter les marchandises au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Activités économiques"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Entre 1905 et 1960, le bateau à vapeur est utilisé pour transporter des marchandises au Québec.",
+ updatedAt: "2026-12-11T01:09:57.681Z"
 }
 ]

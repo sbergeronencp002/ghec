@@ -264,7 +264,8 @@ const REGLETTES = {
 "Q263": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
 "Q264": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q265": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q266": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q266": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q267": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
 }
 
 const IMAGE_DB = {
@@ -682,7 +683,9 @@ const IMAGE_DB = {
 "1960_adelard_godbout_1.jpg": {src: "images/1960_adelard_godbout_1.jpg"},
 "1960_therese_casgrain_2.jpg": {src: "images/1960_therese_casgrain_2.jpg"},
 "1960_adelard_godbout_2.jpg": {src: "images/1960_adelard_godbout_2.jpg"},
-"1960_maurice_duplessis_1.jpg": {src: "images/1960_maurice_duplessis_1.jpg"}
+"1960_maurice_duplessis_1.jpg": {src: "images/1960_maurice_duplessis_1.jpg"},
+"1960_electricite_campagne_1.jpg": {src: "images/1960_electricite_campagne_1.jpg"},
+"1960_electricite_campagne_2.jpg": {src: "images/1960_electricite_campagne_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -4710,5 +4713,19 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "Maurice Duplessis réalise plusieurs changements dans les années 1950.",
  updatedAt: "2026-12-11T15:06:49.007Z"
+},
+{
+ id: "Q267",
+ niveau: 6,
+ oi: "Établir des liens de causalité",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment l'électrification rurale améliore les conditions de vie des familles québécoises entre 1905 et 1960.",
+ aspects: [{aspect: "Vie quotidienne"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_electricite_campagne_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_electricite_campagne_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "L'électrification rurale permet aux familles d'utiliser des appareils électriques qui facilitent les tâches quotidiennes. Ainsi, elles peuvent conserver les aliments plus facilement, préparer les repas et profiter d'un meilleur éclairage, ce qui améliore leurs conditions de vie.",
+ updatedAt: "2026-12-11T15:17:12.512Z"
 }
 ]

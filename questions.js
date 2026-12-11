@@ -265,7 +265,8 @@ const REGLETTES = {
 "Q264": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q265": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q266": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q267": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
+"Q267": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q268": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]}
 }
 
 const IMAGE_DB = {
@@ -685,7 +686,8 @@ const IMAGE_DB = {
 "1960_adelard_godbout_2.jpg": {src: "images/1960_adelard_godbout_2.jpg"},
 "1960_maurice_duplessis_1.jpg": {src: "images/1960_maurice_duplessis_1.jpg"},
 "1960_electricite_campagne_1.jpg": {src: "images/1960_electricite_campagne_1.jpg"},
-"1960_electricite_campagne_2.jpg": {src: "images/1960_electricite_campagne_2.jpg"}
+"1960_electricite_campagne_2.jpg": {src: "images/1960_electricite_campagne_2.jpg"},
+"1960_scolarisation_1.jpg": {src: "images/1960_scolarisation_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -4727,5 +4729,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "L'électrification rurale permet aux familles d'utiliser des appareils électriques qui facilitent les tâches quotidiennes. Ainsi, elles peuvent conserver les aliments plus facilement, préparer les repas et profiter d'un meilleur éclairage, ce qui améliore leurs conditions de vie.",
  updatedAt: "2026-12-11T15:17:12.512Z"
+},
+{
+ id: "Q268",
+ niveau: 6,
+ oi: "Situer dans le temps",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Situer sur une ligne du temps",
+ enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
+ aspects: [{aspect: "Politique"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_scolarisation_1.jpg", soustitre: "Le gouvernement rend la fréquentation scolaire obligatoire de 6 à 14 ans", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
+ guide: "C\nLe gouvernement rend la fréquentation scolaire obligatoire en 1943.",
+ updatedAt: "2026-12-11T15:22:39.342Z"
 }
 ]

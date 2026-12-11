@@ -4547,10 +4547,10 @@ const QUESTIONS = [
  soustag: "Situer sur une ligne du temps",
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_femmes_vote_1.jpg", soustitre: "L'obtention du droit de vote des femmes aux élections fédérales du Canada", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_femmes_vote_1.jpg", soustitre: "Les femmes obtiennent le droit de vote aux élections fédérales au Canada", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
  reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
  guide: "B\nLes femmes obtiennent le droit de vote au fédéral en 1918.",
- updatedAt: "2026-12-11T13:57:56.810Z"
+ updatedAt: "2026-12-11T15:40:19.444Z"
 },
 {
  id: "Q256",

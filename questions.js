@@ -256,7 +256,8 @@ const REGLETTES = {
 "Q255": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
 "Q256": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q257": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
-"Q258": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]}
+"Q258": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
+"Q259": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -665,7 +666,8 @@ const IMAGE_DB = {
 "1960_reseau_routier_1.jpg": {src: "images/1960_reseau_routier_1.jpg"},
 "1960_reseau_routier_2.jpg": {src: "images/1960_reseau_routier_2.jpg"},
 "1960_femmes_vote_1.jpg": {src: "images/1960_femmes_vote_1.jpg"},
-"1960_femmes_vote_2.jpg": {src: "images/1960_femmes_vote_2.jpg"}
+"1960_femmes_vote_2.jpg": {src: "images/1960_femmes_vote_2.jpg"},
+"1960_reseau_telephonique_1.jpg": {src: "images/1960_reseau_telephonique_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -4573,5 +4575,20 @@ const QUESTIONS = [
  reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
  guide: "C\nLes femmes obtiennent le droit de vote aux élections provinciales en 1940.",
  updatedAt: "2026-12-11T14:07:47.741Z"
+},
+{
+ id: "Q259",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l'illustration. Nomme un moyen de communication dont le réseau se développe au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Activités économiques"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_reseau_telephonique_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Le réseau téléphonique se développe au Québec entre 1905 et 1960.",
+ updatedAt: "2026-12-11T14:11:17.261Z"
 }
 ]

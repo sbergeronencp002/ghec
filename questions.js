@@ -270,7 +270,8 @@ const REGLETTES = {
 "Q269": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q270": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q271": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q272": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q272": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q273": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
 }
 
 const IMAGE_DB = {
@@ -696,7 +697,9 @@ const IMAGE_DB = {
 "1960_syndicat_2.jpg": {src: "images/1960_syndicat_2.jpg"},
 "1960_travail_usine_1.jpg": {src: "images/1960_travail_usine_1.jpg"},
 "1960_travail_usine_2.jpg": {src: "images/1960_travail_usine_2.jpg"},
-"1960_syndicat_3.jpg": {src: "images/1960_syndicat_3.jpg"}
+"1960_syndicat_3.jpg": {src: "images/1960_syndicat_3.jpg"},
+"1960_syndicat_4.jpg": {src: "images/1960_syndicat_4.jpg"},
+"1960_travail_usine_3.jpg": {src: "images/1960_travail_usine_3.jpg"}
 }
 
 const QUESTIONS = [
@@ -4812,5 +4815,19 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, la grève est un moyen de pression utilisé par les travailleurs québécois pour faire valoir leurs revendications.",
  updatedAt: "2026-12-11T16:05:50.133Z"
+},
+{
+ id: "Q273",
+ niveau: 6,
+ oi: "Établir des liens de causalité",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment le recours à la grève permet aux travailleurs québécois de faire pression sur leurs employeurs entre 1905 et 1960.",
+ aspects: [{aspect: "Politique"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_4.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usine_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Entre 1905 et 1960, les travailleurs cessent collectivement de travailler pour faire valoir leurs revendications. Cet arrêt de travail perturbe la production et exerce une pression sur les employeurs, qui peuvent alors accepter de négocier de meilleures conditions de travail.",
+ updatedAt: "2026-12-11T16:12:57.543Z"
 }
 ]

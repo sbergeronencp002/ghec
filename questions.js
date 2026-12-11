@@ -648,7 +648,10 @@ const IMAGE_DB = {
 "1960_moyen_transport_1.jpg": {src: "images/1960_moyen_transport_1.jpg"},
 "1960_moyen_transport_2.jpg": {src: "images/1960_moyen_transport_2.jpg"},
 "1960_moyen_transport_3.jpg": {src: "images/1960_moyen_transport_3.jpg"},
-"1960_marchandises_destinations_1.jpg": {src: "images/1960_marchandises_destinations_1.jpg"}
+"1960_marchandises_destinations_1.jpg": {src: "images/1960_marchandises_destinations_1.jpg"},
+"1960_moyen_transport_4.jpg": {src: "images/1960_moyen_transport_4.jpg"},
+"1960_moyen_transport_6.jpg": {src: "images/1960_moyen_transport_6.jpg"},
+"1960_moyen_transport_5.jpg": {src: "images/1960_moyen_transport_5.jpg"}
 }
 
 const QUESTIONS = [
@@ -4457,11 +4460,15 @@ const QUESTIONS = [
  periodes: ["La société québécoise entre 1905 et 1960"],
  points: 2,
  soustag: "Mettre en relation des faits - 3",
- enonce: "Observe les documents A à C. Associe chaque réseau de transport à une caractéristique du transport des marchandises au Québec entre 1905 et 1960.",
+ enonce: "Les documents A à C présentent différents réseaux de transport utilisés au Québec entre 1905 et 1960. Associe chaque réseau de transport au document correspondant.",
  aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", texte: "Permet d'acheminer des marchandises directement vers les commerces"}]}, {type: "textes", cols: [{titre: "Document B", texte: "Permet de transporter de grandes quantités de marchandises par bateau"}]}, {type: "textes", cols: [{titre: "Document C", texte: "Permet de transporter de grandes quantités de marchandises sur de longues distances"}]}],
+ documents: [
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_4.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_moyen_transport_6.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document C", ref: "1960_moyen_transport_5.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+ ],
  reponse: {type: "mettre-en-relation", elements: ["Réseau ferroviaire", "Réseau navigable", "Réseau routier"]},
  guide: {type: "grille", entetes: ["Réseau ferroviaire", "Réseau navigable", "Réseau routier"], rangees: [["C", "B", "A"]]},
- updatedAt: "2026-12-11T12:13:26.067Z"
+ updatedAt: "2026-12-11T12:19:46.559Z"
 }
 ]

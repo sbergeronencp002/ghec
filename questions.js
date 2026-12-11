@@ -240,7 +240,8 @@ const REGLETTES = {
 "Q239": {oi: "Établir des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit tous les faits. (2 sur 2)"}, {pts: 1, desc: "L'élève établit un fait. (1 sur 2)"}, {pts: 0, desc: "L'élève n'établit pas les faits. (0 sur 2)"}]},
 "Q240": {oi: "Établir des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit tous les faits. (2 sur 2)"}, {pts: 1, desc: "L'élève établit un fait. (1 sur 2)"}, {pts: 0, desc: "L'élève n'établit pas les faits. (0 sur 2)"}]},
 "Q241": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q242": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
+"Q242": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q243": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (4 sur 4)"}, {pts: 1, desc: "L'élève met en relation les faits. (3 ou 2 sur 4)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 4)"}]}
 }
 
 const IMAGE_DB = {
@@ -623,7 +624,11 @@ const IMAGE_DB = {
 "1905_soins_1.jpg": {src: "images/1905_soins_1.jpg"},
 "1905_divertissement_3.jpg": {src: "images/1905_divertissement_3.jpg"},
 "1905_ferme_laitiere_1.jpg": {src: "images/1905_ferme_laitiere_1.jpg"},
-"1905_ferme_laitiere_2.jpg": {src: "images/1905_ferme_laitiere_2.jpg"}
+"1905_ferme_laitiere_2.jpg": {src: "images/1905_ferme_laitiere_2.jpg"},
+"1960_usines_1.jpg": {src: "images/1960_usines_1.jpg"},
+"1960_usines_2.jpg": {src: "images/1960_usines_2.jpg"},
+"1960_usines_3.jpg": {src: "images/1960_usines_3.jpg"},
+"1960_usines_4.jpg": {src: "images/1960_usines_4.jpg"}
 }
 
 const QUESTIONS = [
@@ -4280,5 +4285,25 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "L'électrification des fermes permet aux agriculteurs d'utiliser des équipements électriques ce qui améliore leur productivité.",
  updatedAt: "2026-12-10T21:02:12.393Z"
+},
+{
+ id: "Q243",
+ niveau: 6,
+ oi: "Mettre en relation des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ soustag: "Mettre en relation des faits - 4",
+ enonce: "Les documents A à D présentent différentes activités industrielles au Québec entre 1905 et 1960. Associe chaque activité industrielle au document correspondant.",
+ aspects: [{aspect: "Activités économiques"}],
+ documents: [
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_usines_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_usines_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document C", ref: "1960_usines_3.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document D", ref: "1960_usines_4.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+ ],
+ reponse: {type: "mettre-en-relation", elements: ["Industrie de l'aluminium", "Industrie de la chaussure", "Industrie des pâtes et papiers", "Industrie textile"]},
+ guide: {type: "grille", entetes: ["Industrie de l'aluminium", "Industrie de la chaussure", "Industrie des pâtes et papiers", "Industrie textile"], rangees: [["B", "D", "C", "A"]]},
+ updatedAt: "2026-12-11T00:36:29.536Z"
 }
 ]

@@ -4006,18 +4006,18 @@ const QUESTIONS = [
 },
 {
  id: "Q218",
- niveau: 4,
+ niveau: 6,
  oi: "Établir des faits",
  competence: "Lire l'organisation du territoire",
- periodes: ["La société française en Nouvelle-France vers 1645"],
+ periodes: ["La société québécoise entre 1905 et 1960"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "Observe la carte. Nomme une région du Québec où se développe la colonisation vers 1905.",
- aspects: [{aspect: "Territoire"}],
+ enonce: "Observe la carte. Nomme une région du Québec où se développe la colonisation entre 1905 et 1960.",
+ aspects: [{aspect: "Population"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_regions_ressources_1.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "Les Laurentides, le Saguenay–Lac-Saint-Jean et le Témiscamingue sont des régions de colonisation qui se développent au Québec vers 1905.",
- updatedAt: "2026-11-23T00:54:19.979Z"
+ guide: "Les Laurentides, le Saguenay–Lac-Saint-Jean et l'Abitibi sont des régions de colonisation qui se développent au Québec entre 1905 et 1960.",
+ updatedAt: "2026-12-11T17:03:39.845Z"
 },
 {
  id: "Q219",

@@ -251,7 +251,8 @@ const REGLETTES = {
 "Q250": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q251": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q252": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (3 sur 3)"}, {pts: 1, desc: "L'élève met en relation les faits. (2 sur 3)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 3)"}]},
-"Q253": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q253": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q254": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -653,7 +654,8 @@ const IMAGE_DB = {
 "1960_moyen_transport_4.jpg": {src: "images/1960_moyen_transport_4.jpg"},
 "1960_moyen_transport_6.jpg": {src: "images/1960_moyen_transport_6.jpg"},
 "1960_moyen_transport_5.jpg": {src: "images/1960_moyen_transport_5.jpg"},
-"1905_divertissement_4.jpg": {src: "images/1905_divertissement_4.jpg"}
+"1905_divertissement_4.jpg": {src: "images/1905_divertissement_4.jpg"},
+"1905_divertissement_5.jpg": {src: "images/1905_divertissement_5.jpg"}
 }
 
 const QUESTIONS = [
@@ -4487,5 +4489,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "La télévision fait son apparition dans les foyers québécois entre 1905 et 1960.",
  updatedAt: "2026-12-11T13:30:11.115Z"
+},
+{
+ id: "Q254",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l'illustration. Nomme un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
+ aspects: [{aspect: "Culture"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_divertissement_5.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "L'écoute de la radio est un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
+ updatedAt: "2026-12-11T13:33:51.291Z"
 }
 ]

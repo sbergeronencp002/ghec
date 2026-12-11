@@ -673,7 +673,8 @@ const IMAGE_DB = {
 "1960_reseau_telephonique_1.jpg": {src: "images/1960_reseau_telephonique_1.jpg"},
 "1960_selection_dirigeants_1.jpg": {src: "images/1960_selection_dirigeants_1.jpg"},
 "1960_assemblee_legislative_1.jpg": {src: "images/1960_assemblee_legislative_1.jpg"},
-"1960_assemblee_legislative_2.jpg": {src: "images/1960_assemblee_legislative_2.jpg"}
+"1960_assemblee_legislative_2.jpg": {src: "images/1960_assemblee_legislative_2.jpg"},
+"1960_annees_folles_1.jpg": {src: "images/1960_annees_folles_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -4576,11 +4577,11 @@ const QUESTIONS = [
  points: 1,
  soustag: "Situer sur une ligne du temps",
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
- aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_femmes_vote_2.jpg", soustitre: "L'obtention du droit de vote des femmes aux élections provinciales du Québec", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ aspects: [{aspect: "Personnages"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_annees_folles_1.jpg", soustitre: "Les années folles", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
  reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
- guide: "C\nLes femmes obtiennent le droit de vote aux élections provinciales en 1940.",
- updatedAt: "2026-12-11T14:07:47.741Z"
+ guide: "B\nLes années folles corresponent à la période de 1920 à 1929.",
+ updatedAt: "2026-12-11T14:47:04.732Z"
 },
 {
  id: "Q259",

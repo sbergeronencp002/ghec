@@ -3957,7 +3957,7 @@ const QUESTIONS = [
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_maritimes_1.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
  reponse: {type: "situer-dans-lespace", elements: ["Baie James", "Golfe du Saint-Laurent"]},
  guide: {type: "grille", entetes: ["Baie James", "Golfe du Saint-Laurent"], rangees: [["A", "E"]]},
- updatedAt: "2026-12-11T17:00:54.405Z"
+ updatedAt: "2026-12-11T18:18:18.774Z"
 },
 {
  id: "Q215",

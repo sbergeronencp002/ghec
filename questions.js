@@ -661,7 +661,8 @@ const IMAGE_DB = {
 "1960_voie_maritime_1.jpg": {src: "images/1960_voie_maritime_1.jpg"},
 "1960_ligne_du_temps.png": {src: "images/1960_ligne_du_temps.png"},
 "1960_reseau_routier_1.jpg": {src: "images/1960_reseau_routier_1.jpg"},
-"1960_reseau_routier_2.jpg": {src: "images/1960_reseau_routier_2.jpg"}
+"1960_reseau_routier_2.jpg": {src: "images/1960_reseau_routier_2.jpg"},
+"1960_femmes_vote_1.jpg": {src: "images/1960_femmes_vote_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -4520,11 +4521,11 @@ const QUESTIONS = [
  points: 1,
  soustag: "Situer sur une ligne du temps",
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
- aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_voie_maritime_1.jpg", soustitre: "Ouverture de la Voie maritime du Saint-Laurent", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ aspects: [{aspect: "Politique"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_femmes_vote_1.jpg", soustitre: "L'obtention du droit de vote des femmes aux élections fédérales du Canada", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
  reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
- guide: "D\nL'ouverture de la Voie maritime du Saint-Laurent en 1959.",
- updatedAt: "2026-12-11T13:41:26.891Z"
+ guide: "B\nLes femmes obtiennent le droit de vote au fédéral en 1918.",
+ updatedAt: "2026-12-11T13:57:56.810Z"
 },
 {
  id: "Q256",

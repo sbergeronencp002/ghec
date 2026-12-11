@@ -4359,7 +4359,7 @@ const QUESTIONS = [
  periodes: ["La société québécoise entre 1905 et 1960"],
  points: 2,
  enonce: "Observe les documents A et B. Explique comment le développement du réseau ferroviaire facilite le commerce au Québec entre 1905 et 1960.",
- aspects: [{aspect: "Activités économiques"}],
+ aspects: [{aspect: "Transport"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_chemin_de_fer_1.jpg", soustitre: "Chemin de fer en milieu rural", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_chemin_de_fer_2.jpg", soustitre: "Chemin de fer en milieu urbain"}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, le développement du réseau ferroviaire permet de transporter de grandes quantités de marchandises sur de longues distances ce qui favorise les échanges commerciaux.",

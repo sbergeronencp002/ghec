@@ -4351,13 +4351,13 @@ const QUESTIONS = [
  periodes: ["La société québécoise entre 1905 et 1960"],
  points: 2,
  enonce: "Observe les documents A et B. Explique comment l'abondance des forêts favorise le développement de l'industrie des pâtes et papiers au Québec entre 1905 et 1960.",
- aspects: [{aspect: "Activités économiques"}],
+ aspects: [{aspect: "Atouts et contraintes"}],
  documents: [
   {type: "textes", cols: [{titre: "Document A", ref: "1960_chantiers_forestiers_1.jpg", soustitre: "L’exploitation forestière au Québec vers 1930", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
   {type: "textes", cols: [{titre: "Document B", ref: "1960_chantiers_forestiers_2.jpg", soustitre: "La fabrication du papier dans une usine québécoise vers 1930", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
  reponse: {type: "lignes", nombre: 3},
  guide: "L'abondance des forêts fournit aux usines de grandes quantités de bois ce qui permet aux papeteries des'approvisionner en bois et de développer leur production.",
- updatedAt: "2026-12-11T00:59:29.530Z"
+ updatedAt: "2026-12-11T01:01:32.498Z"
 }
 ]

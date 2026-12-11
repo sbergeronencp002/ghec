@@ -221,7 +221,7 @@ const REGLETTES = {
 "Q220": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q221": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q222": {oi: "Situer dans l'espace", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe le fait dans l'espace."}, {pts: 0, desc: "L'élève ne situe pas le fait dans l'espace."}]},
-"Q223": {oi: "Situer dans l'espace", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève situe les faits dans l'espace."}, {pts: 1, desc: "L'élève situe un fait dans l'espace."}, {pts: 0, desc: "L'élève ne situe pas les faits dans l'espace."}]},
+"Q223": {oi: "Situer dans l'espace", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe le fait dans l'espace."}, {pts: 0, desc: "L'élève ne situe pas le fait dans l'espace."}]},
 "Q224": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q225": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q226": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
@@ -721,7 +721,8 @@ const IMAGE_DB = {
 "1960_syndicalisation_2.jpg": {src: "images/1960_syndicalisation_2.jpg"},
 "1960_syndicalisation_1.jpg": {src: "images/1960_syndicalisation_1.jpg"},
 "1960_colonisation_4.jpg": {src: "images/1960_colonisation_4.jpg"},
-"1960_therese_casgrain_1.jpg": {src: "images/1960_therese_casgrain_1.jpg"}
+"1960_therese_casgrain_1.jpg": {src: "images/1960_therese_casgrain_1.jpg"},
+"1905_regions_ressources_2.jpg": {src: "images/1905_regions_ressources_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -4084,13 +4085,14 @@ const QUESTIONS = [
  oi: "Situer dans l'espace",
  competence: "Lire l'organisation du territoire",
  periodes: ["La société québécoise entre 1905 et 1960"],
- points: 2,
- enonce: "Observe la carte. Indique les lettres correspondant aux régions du Québec où se développe la colonisation entre 1905 et 1960.",
- aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_quebec_vallee_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
- reponse: {type: "situer-dans-lespace", elements: ["Laurentides", "Saguenay-Lac-St-Jean"]},
- guide: {type: "grille", entetes: ["Laurentides", "Saguenay-Lac-St-Jean"], rangees: [["A", "C"]]},
- updatedAt: "2026-11-23T01:39:43.703Z"
+ points: 1,
+ soustag: "Situer 1 élément dans l'espace",
+ enonce: "Observe la carte. Indique la lettre qui correspond à la région de colonisation de l'Abitibi entre 1905 et 1960.",
+ aspects: [{aspect: "Territoire"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_regions_ressources_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ reponse: {type: "tableau_2col"},
+ guide: "A",
+ updatedAt: "2026-12-11T18:32:44.164Z"
 },
 {
  id: "Q224",

@@ -4536,9 +4536,9 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment l'utilisation croissante des véhicules motorisés favorise le développement du réseau routier au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_reseau_routier_1.jpg"}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_reseau_routier_2.jpg"}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_reseau_routier_1.jpg", soustitre: "L'évolution du nombre de véhicules motorisés au Québec entre 1910 et 1960"}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_reseau_routier_2.jpg"}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "L'utilisation croissante des véhicules motorisés entraîne une augmentation de la circulation. Ainsi, il devient donc nécessaire de construire de nouvelles routes pour faciliter les déplacements.",
- updatedAt: "2026-12-11T13:45:31.360Z"
+ updatedAt: "2026-12-11T13:59:35.174Z"
 }
 ]

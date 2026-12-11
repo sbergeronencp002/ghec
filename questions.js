@@ -4453,7 +4453,7 @@ const QUESTIONS = [
  points: 1,
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un moyen de transport de marchandises utilisé au Québec entre 1905 et 1960.",
- aspects: [{aspect: "Activités économiques"}],
+ aspects: [{aspect: "Transport"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_3.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, le camion est utilisé pour transporter des marchandises au Québec.",

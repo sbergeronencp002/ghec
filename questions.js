@@ -4774,9 +4774,9 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique pourquoi les travailleurs se regroupent en syndicats au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usine_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_2.jpg", soustitre: "Une assemblée syndicale au Québec vers 1930", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usine_1.jpg", soustitre: "Des ouvriers dans une manufacture québécoise vers 1930", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, les travailleurs se regroupent en syndicats parce qu'ils souhaitent défendre leurs intérêts et obtenir de meilleures conditions de travail. En s'unissant, ils peuvent faire davantage pression sur les employeurs pour obtenir des améliorations.",
- updatedAt: "2026-12-11T15:55:46.428Z"
+ updatedAt: "2026-12-11T15:57:25.422Z"
 }
 ]

@@ -259,7 +259,8 @@ const REGLETTES = {
 "Q258": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
 "Q259": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q260": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q261": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q261": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q262": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -671,7 +672,8 @@ const IMAGE_DB = {
 "1960_femmes_vote_2.jpg": {src: "images/1960_femmes_vote_2.jpg"},
 "1960_reseau_telephonique_1.jpg": {src: "images/1960_reseau_telephonique_1.jpg"},
 "1960_selection_dirigeants_1.jpg": {src: "images/1960_selection_dirigeants_1.jpg"},
-"1960_assemblee_legislative_1.jpg": {src: "images/1960_assemblee_legislative_1.jpg"}
+"1960_assemblee_legislative_1.jpg": {src: "images/1960_assemblee_legislative_1.jpg"},
+"1960_assemblee_legislative_2.jpg": {src: "images/1960_assemblee_legislative_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -4624,5 +4626,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "Les députés québécois siègent à l'Assemblée législative du Québec.",
  updatedAt: "2026-12-11T14:18:47.494Z"
+},
+{
+ id: "Q262",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l'illustration. Indique la façon dont les députés prennent les décisions à l'Assemblée législative du Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Politique"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_assemblee_legislative_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Les députés débattent des projets de loi et les votent pour prendre des décisions à l'Assemblée législative du Québec.",
+ updatedAt: "2026-12-11T14:21:56.860Z"
 }
 ]

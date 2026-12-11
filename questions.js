@@ -4967,7 +4967,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le groupe de femmes qui militent pour obtenir le droit de vote au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_therese_casgrain_1.jpg", soustitre: "Une manifestation de femmes au Québec vers 1935.", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_therese_casgrain_1.jpg", soustitre: "Une manifestation de femmes au Québec vers 1935", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les suffragettes.",
  updatedAt: "2026-12-11T16:56:02.450Z"

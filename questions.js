@@ -269,7 +269,8 @@ const REGLETTES = {
 "Q268": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
 "Q269": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q270": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
-"Q271": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q271": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q272": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -694,7 +695,8 @@ const IMAGE_DB = {
 "1960_syndicat_1.jpg": {src: "images/1960_syndicat_1.jpg"},
 "1960_syndicat_2.jpg": {src: "images/1960_syndicat_2.jpg"},
 "1960_travail_usine_1.jpg": {src: "images/1960_travail_usine_1.jpg"},
-"1960_travail_usine_2.jpg": {src: "images/1960_travail_usine_2.jpg"}
+"1960_travail_usine_2.jpg": {src: "images/1960_travail_usine_2.jpg"},
+"1960_syndicat_3.jpg": {src: "images/1960_syndicat_3.jpg"}
 }
 
 const QUESTIONS = [
@@ -4795,5 +4797,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "Les syndicats revendiquent une augmentation des salaires des ouvriers.",
  updatedAt: "2026-12-11T16:02:16.606Z"
+},
+{
+ id: "Q272",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l'illustration. Nomme un moyen de pression utilisé par les travailleurs québécois pour faire valoir leurs revendications entre 1905 et 1960.",
+ aspects: [{aspect: "Politique"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Entre 1905 et 1960, la grève est un moyen de pression utilisé par les travailleurs québécois pour faire valoir leurs revendications.",
+ updatedAt: "2026-12-11T16:05:50.133Z"
 }
 ]

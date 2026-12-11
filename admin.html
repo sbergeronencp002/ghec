@@ -355,7 +355,7 @@ header a:hover { color: #fff; }
       </div>
     </div>
 
-    <div class="section" id="admin-drafts" hidden>
+    <div class="section" id="admin-drafts" hidden style="display:none!important">
       <div class="section-title">Brouillons locaux</div>
       <p style="font-size:.82rem;color:var(--ink-2)">Sauvegardés automatiquement dans ce navigateur. Ils ne sont pas publiés sur le site.</p>
       <div style="display:flex;gap:.5rem;flex-wrap:wrap;align-items:center">
@@ -434,15 +434,15 @@ header a:hover { color: #fff; }
 
     <!-- UPLOAD IMAGE -->
     <div class="section" id="section-upload">
-      <div class="section-title">Téléverser une image</div>
+      <div class="section-title">Téléverser des images (3 maximum)</div>
       <div class="row">
         <div class="field">
-          <label>Fichier</label>
-          <input type="file" id="upload-file" accept="image/*" onchange="onUploadFileChange()" style="padding:.3rem">
+          <label>Fichiers (1 à 3 images)</label>
+          <input type="file" id="upload-file" accept="image/*" multiple onchange="onUploadFileChange()" style="padding:.3rem">
         </div>
         <div class="field">
           <label>Renommer <span style="font-weight:400;color:var(--ink-3)">(optionnel)</span></label>
-          <input type="text" id="upload-name" placeholder="nom_du_fichier.png">
+          <input type="text" id="upload-name" placeholder="nom_du_fichier.png"><div id="upload-extra-names"></div>
         </div>
       </div>
       <div style="display:flex;align-items:center;gap:1rem;margin-top:.5rem">
@@ -1424,33 +1424,79 @@ async function supprimerQuestion() {
 
 // ── UPLOAD IMAGE ──────────────────────────────────────────────────────
 function onUploadFileChange() {
-  const file = document.getElementById('upload-file').files[0];
-  if(!file) return;
+  const input = document.getElementById('upload-file');
   const nameField = document.getElementById('upload-name');
-  if(!nameField.value) nameField.value = file.name;
+  const extra = document.getElementById('upload-extra-names');
+  extra.replaceChildren();
+  nameField.value = '';
+  if(input.files.length > 3) {
+    input.value = '';
+    toast('Sélectionne au maximum trois images.', 'err');
+    return;
+  }
+  Array.from(input.files).forEach((file, i) => {
+    if(i === 0) { nameField.value = file.name; return; }
+    const field = document.createElement('input');
+    field.type = 'text';
+    field.id = 'upload-name-' + i;
+    field.value = file.name;
+    field.setAttribute('aria-label', 'Renommer image ' + (i+1));
+    field.style.marginTop = '.4rem';
+    extra.appendChild(field);
+  });
 }
 
 async function uploadImage() {
   const token = getToken();
   if(!token) { toast('Saisis ton token GitHub.', 'err'); return; }
-  const file = document.getElementById('upload-file').files[0];
-  if(!file) { toast('Sélectionne un fichier image.', 'err'); return; }
+  const input = document.getElementById('upload-file');
+  const files = Array.from(input.files);
+  if(!files.length || files.length > 3) { toast('Sélectionne de une à trois images.', 'err'); return; }
   if(await isAdminStale()) {
     showStaleBanner();
     if(!confirm('⚠️ Cette page a été mise à jour depuis son chargement.\n\nRecommandé : annuler et recharger (F5).\n\nTéléverser quand même ?')) return;
   }
+  const names = files.map((file,i) => document.getElementById(i ? 'upload-name-'+i : 'upload-name').value.trim() || file.name);
+  const statusEl = document.getElementById('upload-status');
+  const btn = document.getElementById('btn-upload');
+  const failures = [];
+  let done = 0;
+  setFormLocked(true, btn);
+  btn.disabled = true;
+  try {
+    for(let i=0;i<files.length;i++) {
+      statusEl.textContent = '⏳ Image '+(i+1)+'/'+files.length+'…';
+      try {
+        if(await uploadOneImage(files[i], names[i], token, statusEl)) done++;
+        else failures.push(i);
+      } catch(e) {
+        failures.push(i);
+        toast(files[i].name+' : '+e.message, 'err');
+      }
+    }
+    if(failures.length) {
+      const remaining = new DataTransfer();
+      failures.forEach(i => remaining.items.add(files[i]));
+      input.files = remaining.files;
+      onUploadFileChange();
+      failures.forEach((original,i) => { document.getElementById(i ? 'upload-name-'+i : 'upload-name').value = names[original]; });
+    } else {
+      input.value = '';
+      onUploadFileChange();
+    }
+    statusEl.textContent = done+'/'+files.length+' images téléversées.'+(failures.length ? ' '+failures.length+' à réessayer.' : ' ✓');
+  } finally { setFormLocked(false); btn.disabled = false; }
+}
+
+async function uploadOneImage(file, requestedName, token, statusEl) {
   // Nom de base SANS extension : l'extension finale dépend du format choisi plus bas.
-  const baseName = (document.getElementById('upload-name').value.trim() || file.name)
+  const baseName = (requestedName || file.name)
     .replace(/\.(png|jpe?g|webp|gif)$/i, '')
     // pas d'espaces, quotes, antislash, <>& (cassent onclick/attributs/HTML) ni / (le nom est
     // interpolé tel quel dans l'URL de l'API GitHub Contents plus bas — un '/' pourrait sortir
     // du dossier images/, voir aussi encodeURIComponent sur cette même URL).
     .replace(/\s+/g,'_').replace(/[\\/'"`<>&]/g,'');
-  const statusEl = document.getElementById('upload-status');
-  const btn = document.getElementById('btn-upload');
-  setFormLocked(true, btn);
-  btn.disabled = true; statusEl.textContent = '⏳ Téléversement…';
-  try {
+  {
     // Redimensionne puis choisit le format le plus léger sans perte visible :
     //  • transparence détectée → PNG obligatoire ;
     //  • sinon → on compare PNG vs JPEG 0.85 et on garde le plus petit. Les photos/scans
@@ -1517,8 +1563,7 @@ async function uploadImage() {
       .then(r => r.ok ? r.json().then(d => d.sha || '') : '').catch(() => '');
     if(existingSha && !confirm(`« ${name} » existe déjà — l'écraser ? Toutes les questions qui l'utilisent afficheront la nouvelle image.`)) {
       statusEl.textContent = '✗ Téléversement annulé.';
-      btn.disabled = false;
-      return;
+      return false;
     }
     // ── Voie Worker (contourne un réseau qui bloque les PUT vers api.github.com, voir
     // publier()/supprimerQuestion()) — essayée en premier si configurée, avec repli sur le
@@ -1569,17 +1614,13 @@ async function uploadImage() {
     const ko = Math.round(imgInfo.b64.length * 3 / 4 / 1024);
     statusEl.textContent = `✓ ${name} téléversé (${ko} Ko) !`;
     if(ko > 500) toast(`⚠ ${name} fait ${ko} Ko même après compression. Réduis la résolution de l'image source si possible.`, 'err');
-    document.getElementById('upload-file').value='';
-    document.getElementById('upload-name').value='';
     if (!IMAGES.includes(name)) { IMAGES.push(name); IMAGES.sort(); }
     addRecentImage(name);
     const opts = buildImageOptions();
     document.querySelectorAll('select[id$="-ref"]').forEach(sel => { const v=sel.value; sel.innerHTML=opts; sel.value=v; });
     toast(`"${name}" ajouté aux images.`, 'ok');
-  } catch(e) {
-    statusEl.textContent = '✗ ' + e.message;
-    toast('Erreur : ' + e.message, 'err');
-  } finally { setFormLocked(false); btn.disabled = false; }
+    return true;
+  }
 }
 
 let IMAGES = [];

@@ -3961,18 +3961,18 @@ const QUESTIONS = [
 },
 {
  id: "Q215",
- niveau: 4,
+ niveau: 6,
  oi: "Situer dans l'espace",
  competence: "Lire l'organisation du territoire",
- periodes: ["La société française en Nouvelle-France vers 1645"],
+ periodes: ["La société québécoise entre 1905 et 1960"],
  points: 2,
  soustag: "Situer 2 éléments dans l'espace",
- enonce: "Observe la carte. Indique les lettres correspondant aux frontières terrestres du Québec vers 1905.",
+ enonce: "Observe la carte. Indique les lettres correspondant aux frontières terrestres du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_territoire_frontieres_terrestres_1.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
  reponse: {type: "situer-dans-lespace", elements: ["Ontario", "Nouveau-Brunswick"]},
  guide: {type: "grille", entetes: ["Ontario", "Nouveau-Brunswick"], rangees: [["A", "C"]]},
- updatedAt: "2026-11-23T00:25:29.867Z"
+ updatedAt: "2026-12-11T17:02:08.620Z"
 },
 {
  id: "Q216",

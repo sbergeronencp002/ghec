@@ -263,7 +263,8 @@ const REGLETTES = {
 "Q262": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q263": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
 "Q264": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q265": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q265": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q266": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -680,7 +681,8 @@ const IMAGE_DB = {
 "1960_annees_folles_1.jpg": {src: "images/1960_annees_folles_1.jpg"},
 "1960_adelard_godbout_1.jpg": {src: "images/1960_adelard_godbout_1.jpg"},
 "1960_therese_casgrain_2.jpg": {src: "images/1960_therese_casgrain_2.jpg"},
-"1960_adelard_godbout_2.jpg": {src: "images/1960_adelard_godbout_2.jpg"}
+"1960_adelard_godbout_2.jpg": {src: "images/1960_adelard_godbout_2.jpg"},
+"1960_maurice_duplessis_1.jpg": {src: "images/1960_maurice_duplessis_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -4693,5 +4695,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "Adélard Godbout réalise plusieurs réformes importantes au Québec dans les années 1940.",
  updatedAt: "2026-12-11T15:01:51.694Z"
+},
+{
+ id: "Q266",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l’illustration. Nomme le premier ministre du Québec qui a marqué la société québécoise entre 1940 et 1960.",
+ aspects: [{aspect: "Personnages"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_maurice_duplessis_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Maurice Duplessis réalise plusieurs changements dans les années 1950.",
+ updatedAt: "2026-12-11T15:06:49.007Z"
 }
 ]

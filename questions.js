@@ -4987,7 +4987,7 @@ const QUESTIONS = [
  points: 1,
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le groupe de travailleurs qui se réunissent pour défendre leurs intérêts et améliorer leurs conditions de travail au Québec entre 1905 et 1960.",
- aspects: [{aspect: "Politique"}],
+ aspects: [{aspect: "Personnages"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026"}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les syndicats.",

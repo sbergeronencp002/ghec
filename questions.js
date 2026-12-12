@@ -725,7 +725,8 @@ const IMAGE_DB = {
 "1960_colonisation_4.jpg": {src: "images/1960_colonisation_4.jpg"},
 "1960_therese_casgrain_1.jpg": {src: "images/1960_therese_casgrain_1.jpg"},
 "1905_regions_ressources_2.jpg": {src: "images/1905_regions_ressources_2.jpg"},
-"1960_suffragettes_1.jpg": {src: "images/1960_suffragettes_1.jpg"}
+"1960_suffragettes_1.jpg": {src: "images/1960_suffragettes_1.jpg"},
+"1960_syndicat_5.jpg": {src: "images/1960_syndicat_5.jpg"}
 }
 
 const QUESTIONS = [
@@ -4989,10 +4990,10 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le groupe de travailleurs qui se réunissent pour défendre leurs intérêts et améliorer leurs conditions de travail au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Personnages"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026"}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_5.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026"}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les syndicats.",
- updatedAt: "2026-12-11T16:57:20.118Z"
+ updatedAt: "2026-12-12T15:46:50.855Z"
 },
 {
  id: "Q283",

@@ -289,7 +289,8 @@ const REGLETTES = {
 "Q288": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
 "Q289": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
 "Q290": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
-"Q291": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]}
+"Q291": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
+"Q292": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (3 sur 3)"}, {pts: 1, desc: "L'élève met en relation les faits. (2 sur 3)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 3)"}]}
 }
 
 const IMAGE_DB = {
@@ -739,7 +740,10 @@ const IMAGE_DB = {
 "1960_territoire_4.jpg": {src: "images/1960_territoire_4.jpg"},
 "1960_territoire_5.jpg": {src: "images/1960_territoire_5.jpg"},
 "1960_territoire_7.jpg": {src: "images/1960_territoire_7.jpg"},
-"1960_territoire_6.jpg": {src: "images/1960_territoire_6.jpg"}
+"1960_territoire_6.jpg": {src: "images/1960_territoire_6.jpg"},
+"1960_groupe_1.jpg": {src: "images/1960_groupe_1.jpg"},
+"1960_groupe_2.jpg": {src: "images/1960_groupe_2.jpg"},
+"1960_groupe_3.jpg": {src: "images/1960_groupe_3.jpg"}
 }
 
 const QUESTIONS = [
@@ -5142,5 +5146,24 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Les hivers québécois sont longs et froids, avec d'importantes précipitations de neige.",
  updatedAt: "2026-12-14T13:59:18.293Z"
+},
+{
+ id: "Q292",
+ niveau: 6,
+ oi: "Mettre en relation des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ soustag: "Mettre en relation des faits - 3",
+ enonce: "Les documents A à C présentent différents groupes qui ont marqué la société québécoise entre 1905 et 1960. Associe chaque groupe au document correspondant.",
+ aspects: [{aspect: "Personnages"}],
+ documents: [
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_groupe_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_groupe_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document C", ref: "1960_groupe_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+ ],
+ reponse: {type: "mettre-en-relation", elements: ["Les colons", "Les suffragettes", "Les syndicats"]},
+ guide: {type: "grille", entetes: ["Les colons", "Les suffragettes", "Les syndicats"], rangees: [["C", "A", "B"]]},
+ updatedAt: "2026-12-14T14:08:06.407Z"
 }
 ]

@@ -287,7 +287,8 @@ const REGLETTES = {
 "Q286": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
 "Q287": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
 "Q288": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
-"Q289": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]}
+"Q289": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
+"Q290": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]}
 }
 
 const IMAGE_DB = {
@@ -734,7 +735,9 @@ const IMAGE_DB = {
 "1960_territoire_1.jpg": {src: "images/1960_territoire_1.jpg"},
 "1960_territoire_2.jpg": {src: "images/1960_territoire_2.jpg"},
 "1960_territoire_3.jpg": {src: "images/1960_territoire_3.jpg"},
-"1960_territoire_4.jpg": {src: "images/1960_territoire_4.jpg"}
+"1960_territoire_4.jpg": {src: "images/1960_territoire_4.jpg"},
+"1960_territoire_5.jpg": {src: "images/1960_territoire_5.jpg"},
+"1960_territoire_7.jpg": {src: "images/1960_territoire_7.jpg"}
 }
 
 const QUESTIONS = [
@@ -5107,5 +5110,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Les sols de la vallée du Saint-Laurent sont fertiles et favorables à la pratique de l’agriculture.",
  updatedAt: "2026-12-14T13:55:14.712Z"
+},
+{
+ id: "Q290",
+ niveau: 6,
+ oi: "Caractériser un territoire",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Caractériser un territoire - 1",
+ enonce: "Observe les documents A et B. Nomme une caractéristique du climat québécois pendant l'été entre 1905 et 1960.",
+ aspects: [{aspect: "Territoire"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_5.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_territoire_7.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Les étés québécois sont caractérisés par des températures généralement chaudes et des précipitations qui favorisent la croissance des cultures.",
+ updatedAt: "2026-12-14T13:57:49.575Z"
 }
 ]

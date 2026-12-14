@@ -695,7 +695,6 @@ const IMAGE_DB = {
 "1960_divertissement_4.jpg": {src: "images/1960_divertissement_4.jpg"},
 "1960_divertissement_5.jpg": {src: "images/1960_divertissement_5.jpg"},
 "1960_voie_maritime_1.jpg": {src: "images/1960_voie_maritime_1.jpg"},
-"1960_ligne_du_temps.png": {src: "images/1960_ligne_du_temps.png"},
 "1960_reseau_routier_1.jpg": {src: "images/1960_reseau_routier_1.jpg"},
 "1960_reseau_routier_2.jpg": {src: "images/1960_reseau_routier_2.jpg"},
 "1960_femmes_vote_1.jpg": {src: "images/1960_femmes_vote_1.jpg"},
@@ -743,7 +742,8 @@ const IMAGE_DB = {
 "1960_territoire_6.jpg": {src: "images/1960_territoire_6.jpg"},
 "1960_groupe_1.jpg": {src: "images/1960_groupe_1.jpg"},
 "1960_groupe_2.jpg": {src: "images/1960_groupe_2.jpg"},
-"1960_groupe_3.jpg": {src: "images/1960_groupe_3.jpg"}
+"1960_groupe_3.jpg": {src: "images/1960_groupe_3.jpg"},
+"1960_ligne_du_temps_1.png": {src: "images/1960_ligne_du_temps_1.png"}
 }
 
 const QUESTIONS = [
@@ -4605,7 +4605,7 @@ const QUESTIONS = [
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Politique"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_femmes_vote_1.jpg", soustitre: "Les femmes obtiennent le droit de vote aux élections fédérales au Canada", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
- reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
+ reponse: {type: "image", ref: "1960_ligne_du_temps_1.png"},
  guide: "B\nLes femmes obtiennent le droit de vote au fédéral en 1918.",
  updatedAt: "2026-12-11T15:40:19.444Z"
 },
@@ -4634,7 +4634,7 @@ const QUESTIONS = [
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Activités économiques"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_voie_maritime_1.jpg", soustitre: "L'ouverture de la Voie maritime du Saint-Laurent", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
- reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
+ reponse: {type: "image", ref: "1960_ligne_du_temps_1.png"},
  guide: "D\nL'ouverture de la Voie maritime du Saint-Laurent en 1959.",
  updatedAt: "2026-12-11T14:00:59.199Z"
 },
@@ -4649,7 +4649,7 @@ const QUESTIONS = [
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Politique"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_adelard_godbout_1.jpg", soustitre: "Création d'Hydro-Québec par le gouvernement d'Adélard Godbout", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
- reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
+ reponse: {type: "image", ref: "1960_ligne_du_temps_1.png"},
  guide: "C\nHydro-Québec est créée le 14 avril 1944 par le gouvernement d'Adélard Godbout.",
  updatedAt: "2026-12-11T14:57:27.579Z"
 },
@@ -4724,7 +4724,7 @@ const QUESTIONS = [
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Politique"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_femmes_vote_2.jpg", soustitre: "Les femmes obtiennent le droit de vote aux élections provinciales au Québec", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
- reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
+ reponse: {type: "image", ref: "1960_ligne_du_temps_1.png"},
  guide: "C\nLes femmes obtiennent le droit de vote aux élections provinciales au Québec en 1940.",
  updatedAt: "2026-12-11T15:39:33.738Z"
 },
@@ -4798,7 +4798,7 @@ const QUESTIONS = [
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Politique"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_scolarisation_1.jpg", soustitre: "Le gouvernement rend la fréquentation scolaire obligatoire de 6 à 14 ans", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
- reponse: {type: "image", ref: "1960_ligne_du_temps.png"},
+ reponse: {type: "image", ref: "1960_ligne_du_temps_1.png"},
  guide: "C\nLe gouvernement rend la fréquentation scolaire obligatoire en 1943.",
  updatedAt: "2026-12-11T15:22:39.342Z"
 },

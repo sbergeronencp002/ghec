@@ -286,7 +286,8 @@ const REGLETTES = {
 "Q285": {oi: "Situer dans l'espace", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe le fait dans l'espace."}, {pts: 0, desc: "L'élève ne situe pas le fait dans l'espace."}]},
 "Q286": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
 "Q287": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
-"Q288": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]}
+"Q288": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
+"Q289": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]}
 }
 
 const IMAGE_DB = {
@@ -732,7 +733,8 @@ const IMAGE_DB = {
 "1960_syndicat_5.jpg": {src: "images/1960_syndicat_5.jpg"},
 "1960_territoire_1.jpg": {src: "images/1960_territoire_1.jpg"},
 "1960_territoire_2.jpg": {src: "images/1960_territoire_2.jpg"},
-"1960_territoire_3.jpg": {src: "images/1960_territoire_3.jpg"}
+"1960_territoire_3.jpg": {src: "images/1960_territoire_3.jpg"},
+"1960_territoire_4.jpg": {src: "images/1960_territoire_4.jpg"}
 }
 
 const QUESTIONS = [
@@ -5090,5 +5092,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Les forêts de conifères et les minerais constituent des ressources naturelles présentes dans les nouvelles régions de colonisation du Québec entre 1905 et 1960.",
  updatedAt: "2026-12-14T13:54:04.041Z"
+},
+{
+ id: "Q289",
+ niveau: 6,
+ oi: "Caractériser un territoire",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Caractériser un territoire - 1",
+ enonce: "Observe l'illustration. Nomme une caractéristique des sols de la vallée du Saint-Laurent entre 1905 et 1960.",
+ aspects: [{aspect: "Territoire"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_4.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Les sols de la vallée du Saint-Laurent sont fertiles et favorables à la pratique de l’agriculture.",
+ updatedAt: "2026-12-14T13:55:14.712Z"
 }
 ]

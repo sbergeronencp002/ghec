@@ -292,7 +292,8 @@ const REGLETTES = {
 "Q291": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
 "Q292": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (3 sur 3)"}, {pts: 1, desc: "L'élève met en relation les faits. (2 sur 3)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 3)"}]},
 "Q293": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
-"Q294": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
+"Q294": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q295": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
 }
 
 const IMAGE_DB = {
@@ -749,7 +750,9 @@ const IMAGE_DB = {
 "1960_jean_lesage_1.jpg": {src: "images/1960_jean_lesage_1.jpg"},
 "1960_ligne_du_temps_2.png": {src: "images/1960_ligne_du_temps_2.png"},
 "1960_atouts_1_a.jpg": {src: "images/1960_atouts_1_a.jpg"},
-"1960_atouts_1_b.jpg": {src: "images/1960_atouts_1_b.jpg"}
+"1960_atouts_1_b.jpg": {src: "images/1960_atouts_1_b.jpg"},
+"1960_atouts_2_a.jpg": {src: "images/1960_atouts_2_a.jpg"},
+"1960_atouts_2_b.jpg": {src: "images/1960_atouts_2_b.jpg"}
 }
 
 const QUESTIONS = [
@@ -5200,5 +5203,19 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Les dénivellations du territoire favorisent l'écoulement rapide de l'eau des rivières. Ce mouvement de l'eau fait tourner les turbines des centrales hydroélectriques, ce qui permet de produire de l'électricité.",
  updatedAt: "2026-12-14T23:23:40.804Z"
+},
+{
+ id: "Q295",
+ niveau: 6,
+ oi: "Établir des liens de causalité",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment le relief accidenté de certaines régions du Québec complique la construction des routes entre 1905 et 1960.",
+ aspects: [{aspect: "Atouts et contraintes"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_2_a.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_2_b.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Le relief accidenté de certaines régions du Québec présente des montagnes, des pentes et des obstacles rocheux. Pour construire des routes, les travailleurs doivent donc creuser dans la roche, niveler le terrain ou contourner les obstacles, ce qui rend les travaux plus difficiles.",
+ updatedAt: "2026-12-14T23:25:53.332Z"
 }
 ]

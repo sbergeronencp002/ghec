@@ -284,7 +284,8 @@ const REGLETTES = {
 "Q283": {oi: "Situer dans l'espace", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève situe les faits dans l'espace."}, {pts: 1, desc: "L'élève situe un fait dans l'espace."}, {pts: 0, desc: "L'élève ne situe pas les faits dans l'espace."}]},
 "Q284": {oi: "Situer dans l'espace", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe le fait dans l'espace."}, {pts: 0, desc: "L'élève ne situe pas le fait dans l'espace."}]},
 "Q285": {oi: "Situer dans l'espace", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe le fait dans l'espace."}, {pts: 0, desc: "L'élève ne situe pas le fait dans l'espace."}]},
-"Q286": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]}
+"Q286": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
+"Q287": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]}
 }
 
 const IMAGE_DB = {
@@ -728,7 +729,8 @@ const IMAGE_DB = {
 "1905_regions_ressources_2.jpg": {src: "images/1905_regions_ressources_2.jpg"},
 "1960_suffragettes_1.jpg": {src: "images/1960_suffragettes_1.jpg"},
 "1960_syndicat_5.jpg": {src: "images/1960_syndicat_5.jpg"},
-"1960_territoire_1.jpg": {src: "images/1960_territoire_1.jpg"}
+"1960_territoire_1.jpg": {src: "images/1960_territoire_1.jpg"},
+"1960_territoire_2.jpg": {src: "images/1960_territoire_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -5056,5 +5058,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Le relief de la plupart des régions de colonisation est accidenté, avec des collines et d'importantes dénivellations.",
  updatedAt: "2026-12-14T13:48:53.934Z"
+},
+{
+ id: "Q287",
+ niveau: 6,
+ oi: "Caractériser un territoire",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Caractériser un territoire - 1",
+ enonce: "Observe l'illustration. Nomme une caractéristique des rivières du territoire québécois entre 1905 et 1960.",
+ aspects: [{aspect: "Territoire"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Plusieurs rivières du territoire québécois présentent un fort débit.",
+ updatedAt: "2026-12-14T13:51:42.091Z"
 }
 ]

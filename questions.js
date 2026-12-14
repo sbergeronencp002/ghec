@@ -290,7 +290,8 @@ const REGLETTES = {
 "Q289": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
 "Q290": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
 "Q291": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
-"Q292": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (3 sur 3)"}, {pts: 1, desc: "L'élève met en relation les faits. (2 sur 3)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 3)"}]}
+"Q292": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (3 sur 3)"}, {pts: 1, desc: "L'élève met en relation les faits. (2 sur 3)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 3)"}]},
+"Q293": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]}
 }
 
 const IMAGE_DB = {
@@ -743,7 +744,9 @@ const IMAGE_DB = {
 "1960_groupe_1.jpg": {src: "images/1960_groupe_1.jpg"},
 "1960_groupe_2.jpg": {src: "images/1960_groupe_2.jpg"},
 "1960_groupe_3.jpg": {src: "images/1960_groupe_3.jpg"},
-"1960_ligne_du_temps_1.png": {src: "images/1960_ligne_du_temps_1.png"}
+"1960_ligne_du_temps_1.png": {src: "images/1960_ligne_du_temps_1.png"},
+"1960_jean_lesage_1.jpg": {src: "images/1960_jean_lesage_1.jpg"},
+"1960_ligne_du_temps_2.png": {src: "images/1960_ligne_du_temps_2.png"}
 }
 
 const QUESTIONS = [
@@ -5165,5 +5168,20 @@ const QUESTIONS = [
  reponse: {type: "mettre-en-relation", elements: ["Les colons", "Les suffragettes", "Les syndicats"]},
  guide: {type: "grille", entetes: ["Les colons", "Les suffragettes", "Les syndicats"], rangees: [["C", "A", "B"]]},
  updatedAt: "2026-12-14T14:08:06.407Z"
+},
+{
+ id: "Q293",
+ niveau: 6,
+ oi: "Situer dans le temps",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Situer sur une ligne du temps",
+ enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
+ aspects: [{aspect: "Politique"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_jean_lesage_1.jpg", soustitre: "L'élection du Parti libéral de Jean Lesage", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "image", ref: "1960_ligne_du_temps_2.png"},
+ guide: "C\nLe Parti libéral de Jean Lesage remporte les élections en 1960.",
+ updatedAt: "2026-12-14T16:32:21.187Z"
 }
 ]

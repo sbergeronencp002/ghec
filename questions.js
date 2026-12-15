@@ -5356,9 +5356,9 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe les documents A et B. Nomme une source d'énergie commune à la société québécoise vers 1950 et à celle d'aujourd'hui.",
  aspects: [{aspect: "Traces du passé"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_passe_1_b.jpg", soustitre: "Un barrage hydroélectrique au Québec vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_passe_1_a.jpg", soustitre: "Un barrage hydroélectrique au Québec vers 2020", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_passe_1_b.jpg", soustitre: "Un barrage hydroélectrique au Québec vers 1950", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_passe_1_a.jpg", soustitre: "Un barrage hydroélectrique au Québec vers 2020", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 2},
  guide: "L'énergie hydraulique est utilisée pour produire de l'électricité au Québec aux deux époques.",
- updatedAt: "2026-12-15T12:48:55.067Z"
+ updatedAt: "2026-12-15T12:50:48.239Z"
 }
 ]

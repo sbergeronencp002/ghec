@@ -722,7 +722,9 @@ const IMAGE_DB = {
 "1960_passe_4_b.jpg": {src: "images/1960_passe_4_b.jpg"},
 "1645_territoire_1.jpg": {src: "images/1645_territoire_1.jpg"},
 "1645_territoire_2.jpg": {src: "images/1645_territoire_2.jpg"},
-"1645_territoire_3.jpg": {src: "images/1645_territoire_3.jpg"}
+"1645_territoire_3.jpg": {src: "images/1645_territoire_3.jpg"},
+"1645_atouts_1_a.jpg": {src: "images/1645_atouts_1_a.jpg"},
+"1645_atouts_1_b.jpg": {src: "images/1645_atouts_1_b.jpg"}
 }
 
 const QUESTIONS = [
@@ -2336,10 +2338,10 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment le climat hivernal limite les déplacements en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Atouts et contraintes"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "cencives_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "cencives_3.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_atouts_1_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_atouts_1_b.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "La neige rend les déplacements difficiles en hiver, car son accumulation sur les chemins complique la circulation.",
- updatedAt: "2026-11-03T15:25:46.331Z"
+ guide: "En Nouvelle-France vers 1645, les températures froides en hiver provoquent le gel des cours d’eau, ce qui empêche la navigation.",
+ updatedAt: "2026-12-15T21:33:17.301Z"
 },
 {
  id: "Q108",

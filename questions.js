@@ -4865,7 +4865,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme une amélioration des conditions de travail revendiquée par les syndicats québécois entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_travail_usine_2.jpg", soustitre: "Un bulletin de paie d'un ouvrier québécois en 1930."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_travail_usine_2.jpg", soustitre: "Un bulletin de paie d'un ouvrier québécois en 1930.", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les syndicats revendiquent une augmentation des salaires des ouvriers.",
  updatedAt: "2026-12-11T16:02:16.606Z"

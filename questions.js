@@ -301,7 +301,8 @@ const REGLETTES = {
 "Q300": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q301": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q302": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
-"Q303": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q303": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q304": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -776,7 +777,9 @@ const IMAGE_DB = {
 "1960_atouts_9_a.jpg": {src: "images/1960_atouts_9_a.jpg"},
 "1960_atouts_9_b.jpg": {src: "images/1960_atouts_9_b.jpg"},
 "1960_passe_1_b.jpg": {src: "images/1960_passe_1_b.jpg"},
-"1960_passe_1_a.jpg": {src: "images/1960_passe_1_a.jpg"}
+"1960_passe_1_a.jpg": {src: "images/1960_passe_1_a.jpg"},
+"1960_passe_2_a.jpg": {src: "images/1960_passe_2_a.jpg"},
+"1960_passe_2_b.jpg": {src: "images/1960_passe_2_b.jpg"}
 }
 
 const QUESTIONS = [
@@ -5360,5 +5363,23 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 2},
  guide: "L'énergie hydraulique est utilisée pour produire de l'électricité au Québec aux deux époques.",
  updatedAt: "2026-12-15T12:50:48.239Z"
+},
+{
+ id: "Q304",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe les documents A et B. Nomme une utilisation de l'électricité commune à la société québécoise vers 1950 et à celle d'aujourd'hui.",
+ aspects: [{aspect: "Traces du passé"}],
+ documents: [
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_passe_2_a.jpg", soustitre: "La vie quotidienne d'une famille québécoise vers 1950", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_passe_2_b.jpg", soustitre: "La vie quotidienne d'une famille québécoise vers 2020", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+ ],
+ reponse: {type: "lignes", nombre: 2},
+ guide: "L'électricité est utilisée pour éclairer les habitations aux deux époques.",
+ updatedAt: "2026-12-15T12:53:07.201Z"
 }
 ]

@@ -297,7 +297,8 @@ const REGLETTES = {
 "Q296": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q297": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q298": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
-"Q299": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
+"Q299": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q300": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
 }
 
 const IMAGE_DB = {
@@ -764,7 +765,9 @@ const IMAGE_DB = {
 "1960_atouts_5_a.jpg": {src: "images/1960_atouts_5_a.jpg"},
 "1960_atouts_5_b.jpg": {src: "images/1960_atouts_5_b.jpg"},
 "1960_atouts_6_a.jpg": {src: "images/1960_atouts_6_a.jpg"},
-"1960_atouts_6_b.jpg": {src: "images/1960_atouts_6_b.jpg"}
+"1960_atouts_6_b.jpg": {src: "images/1960_atouts_6_b.jpg"},
+"1960_atouts_7_a.jpg": {src: "images/1960_atouts_7_a.jpg"},
+"1960_atouts_7_b.jpg": {src: "images/1960_atouts_7_b.jpg"}
 }
 
 const QUESTIONS = [
@@ -5291,5 +5294,19 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, la présence de gisements miniers permet l'extraction de minerais, ce qui favorise l'ouverture de mines et le développement de l'industrie minière au Québec.",
  updatedAt: "2026-12-15T03:26:59.265Z"
+},
+{
+ id: "Q300",
+ niveau: 6,
+ oi: "Établir des liens de causalité",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment les sols de la vallée du Saint-Laurent favorisent la pratique de l'agriculture au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Atouts et contraintes"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_7_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_7_b.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Entre 1905 et 1960, les sols fertiles de la vallée du Saint-Laurent favorisent la croissance des cultures, ce qui permet aux agriculteurs de cultiver leurs terres et d'obtenir de bonnes récoltes.",
+ updatedAt: "2026-12-15T03:33:59.223Z"
 }
 ]

@@ -2322,7 +2322,7 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Caractériser un territoire - 1",
- enonce: "Observe l’illustration. Nomme une caractéristique du climat estival en Nouvelle-France vers 1645.",
+ enonce: "Observe l’illustration. Nomme une caractéristique du climat en été en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Territoire"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_territoire_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_territoire_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},

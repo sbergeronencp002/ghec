@@ -295,7 +295,8 @@ const REGLETTES = {
 "Q294": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q295": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q296": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
-"Q297": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
+"Q297": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q298": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
 }
 
 const IMAGE_DB = {
@@ -758,7 +759,9 @@ const IMAGE_DB = {
 "1960_atouts_3_b.jpg": {src: "images/1960_atouts_3_b.jpg"},
 "1960_atouts_3_a.jpg": {src: "images/1960_atouts_3_a.jpg"},
 "1960_atouts_4_a.jpg": {src: "images/1960_atouts_4_a.jpg"},
-"1960_atouts_4_b.jpg": {src: "images/1960_atouts_4_b.jpg"}
+"1960_atouts_4_b.jpg": {src: "images/1960_atouts_4_b.jpg"},
+"1960_atouts_5_a.jpg": {src: "images/1960_atouts_5_a.jpg"},
+"1960_atouts_5_b.jpg": {src: "images/1960_atouts_5_b.jpg"}
 }
 
 const QUESTIONS = [
@@ -5257,5 +5260,19 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, le froid hivernal provoque le gel de plusieurs cours d'eau du Québec, ce qui empêche la circulation des bateaux et limite le transport des marchandises.",
  updatedAt: "2026-12-15T01:42:32.555Z"
+},
+{
+ id: "Q298",
+ niveau: 6,
+ oi: "Établir des liens de causalité",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment l'abondance des forêts de conifères favorise le développement de l'industrie des pâtes et papiers au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Atouts et contraintes"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_5_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_5_b.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Entre 1905 et 1960, l'abondance des forêts de conifères fournit aux usines le bois nécessaire à la fabrication du papier, ce qui favorise le développement de l'industrie des pâtes et papiers au Québec.",
+ updatedAt: "2026-12-15T01:49:24.657Z"
 }
 ]

@@ -6,7 +6,7 @@
 // ⚠️ CACHE doit être incrémenté à chaque changement de PRECACHE (cf. GUIDE-TECHNIQUE.md, table
 // « Cache-bust actuel ») — sinon les navigateurs déjà visités gardent l'ancienne liste
 // indéfiniment (self.skipWaiting()/clients.claim() ne rechargent pas les onglets ouverts).
-const CACHE = 'ghec-v41';
+const CACHE = 'ghec-v42';
 const PRECACHE = [
   './sync-data.js?v=3',
   './admin-tools.js?v=1',
@@ -62,7 +62,8 @@ self.addEventListener('fetch', e => {
   // figé sur une ancienne version peut alors réintroduire un bug déjà corrigé (vécu :
   // une page restée en cache-first pouvait servir un revision.html obsolète qui, lui,
   // ne connaissait pas encore le correctif de lecture via l'API GitHub).
-  const isNetworkFirst = url.pathname.endsWith('/questions.js')
+  const isNetworkFirst = url.pathname.endsWith('/sync-data.js')
+    || url.pathname.endsWith('/questions.js')
     || url.pathname.endsWith('/questions-index.js')
     || url.pathname.endsWith('/index.html')
     || url.pathname.endsWith('/main.html')

@@ -37,19 +37,21 @@ jobs:
       - name: Commit et push
         env:
           COMMIT_MSG: ${{ github.event.client_payload.commitMsg }}
+          PAYLOAD: ${{ toJson(github.event.client_payload) }}
         run: |
           git config user.name "Admin GHEC"
           git config user.email "noreply@hqc-cssbf.ca"
           git add questions.js questions-index.js
           git diff --staged --quiet && echo "Aucun changement à committer" || \
             git commit -m "$COMMIT_MSG"
-          # La concurrency queue ci-dessus protège contre deux jobs de CETTE Action qui se
-          # chevauchent, mais pas contre une publication directe (PUT admin.html/documents.html)
-          # arrivée entre le checkout et ce push : un seul retry avec rebase suffit ici, le cas
-          # étant rare (fenêtre de quelques secondes).
+          # Si main avance, rejouer la mutation sur la nouvelle banque plutôt que
+          # fusionner mécaniquement deux fichiers générés à partir d'états différents.
           if ! git push; then
-            echo "Push rejeté (main a avancé) — rebase et nouvel essai…"
+            echo "Push rejeté — nouvelle lecture et nouvelle application de la mutation…"
             git fetch origin main
-            git rebase origin/main
+            git reset --hard origin/main
+            node tools/apply-mutation.mjs
+            git add questions.js questions-index.js
+            git diff --staged --quiet || git commit -m "$COMMIT_MSG"
             git push
           fi

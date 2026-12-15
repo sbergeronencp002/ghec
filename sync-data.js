@@ -61,6 +61,26 @@ const GHECSync = (() => {
     return merged;
   }
   const parse = content => new Function(content+'\nreturn {QUESTIONS,REGLETTES,IMAGE_DB};')();
+  // Un seul déplacement de main rend la banque et son index visibles simultanément.
+  // Les blobs/arbre/commit intermédiaires ne modifient pas la branche.
+  async function commitFiles(headers, parent, message, files) {
+    const writeHeaders={...headers,'Content-Type':'application/json'};
+    const write=(path,body,method='POST')=>request(ROOT+path,{method,headers:writeHeaders,body:JSON.stringify(body)});
+    const base=await request(ROOT+'git/commits/'+parent,{headers});
+    const blobs=await Promise.all(Object.entries(files).map(async ([path,content])=>{
+      const blob=await write('git/blobs',{content,encoding:'utf-8'});
+      return {path,mode:'100644',type:'blob',sha:blob.sha};
+    }));
+    const tree=await write('git/trees',{base_tree:base.tree.sha,tree:blobs});
+    const commit=await write('git/commits',{message,tree:tree.sha,parents:[parent]});
+    try {
+      await write('git/refs/heads/main',{sha:commit.sha,force:false},'PATCH');
+    } catch(e) {
+      if(e.status===422 && await head(headers)!==parent) e.status=409;
+      throw e;
+    }
+    return {commit:commit.sha,blobs:Object.fromEntries(blobs.map(b=>[b.path,b.sha]))};
+  }
   async function edit({base, mutate, headers, message}) {
     const local=clone(base);
     if(mutate(local) === false) return null;
@@ -68,13 +88,14 @@ const GHECSync = (() => {
       const snapshot=await stableRead(headers);
       const merged=mergeState(base,local,parse(snapshot.content));
       try {
-        const result=await request(ROOT+'contents/questions.js',{method:'PUT',headers:{...headers,'Content-Type':'application/json'},
-          body:JSON.stringify({message,content:encode(generateQuestionsJs(merged.QUESTIONS,merged.REGLETTES,merged.IMAGE_DB)),sha:snapshot.sha,branch:'main'})});
-        return {state:merged,sha:result.content.sha};
+        const bank=generateQuestionsJs(merged.QUESTIONS,merged.REGLETTES,merged.IMAGE_DB);
+        const result=await commitFiles(headers,snapshot.commit,message,{
+          'questions.js':bank,'questions-index.js':generateIndexJs(merged.QUESTIONS)
+        });
+        return {state:merged,sha:result.blobs['questions.js']};
       } catch(e) { if(e.status!==409 || attempt===2)throw e; }
     }
   }
-  const encode = text => {let binary='';for(const b of new TextEncoder().encode(text))binary+=String.fromCharCode(b);return btoa(binary);};
   let indexQueue=Promise.resolve();
   async function publishIndex(headers,message) {
     const run=async()=>{
@@ -86,8 +107,7 @@ const GHECSync = (() => {
         if(content===index.content)return;
         if(await head(headers)!==snapshot.commit)continue;
         try {
-          await request(ROOT+'contents/questions-index.js',{method:'PUT',headers:{...headers,'Content-Type':'application/json'},
-            body:JSON.stringify({message:message+' [index]',content:encode(content),sha:index.sha,branch:'main'})});
+          await commitFiles(headers,snapshot.commit,message+' [index]',{'questions-index.js':content});
           const latest=await stableRead(headers);
           if(latest.sha===snapshot.sha)return;
         } catch(e) { if(e.status!==409)throw e; }

@@ -112,7 +112,7 @@ for (const q of QUESTIONS) {
 
   // Références d'images dans les documents.
   for (const doc of q.documents || []) {
-    for (const col of doc.cols || []) {
+    for (const col of [doc, ...(doc.cols || [])]) {
       if (!col.ref) continue;
       usedRefs.add(col.ref);
       if (!imageFiles.has(col.ref)) err(`${tag} : image manquante sur le disque « ${col.ref} »`);

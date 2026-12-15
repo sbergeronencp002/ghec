@@ -458,8 +458,11 @@ Le 19 novembre 2026, pied de page discret dans les cahiers DOCX composés unique
 ## Audit du 30 novembre 2026 — fiabilisation
 - Worker : lecture des littéraux via `worker/parse-bank.mjs`, sans évaluation dynamique ; contrôles de taille, de structure et de format image.
 - GitHub Actions : dépendances du fallback incluses, file d’attente étendue et workflow de vérification en lecture seule.
-- Cache `ghec-v41` : suppression limitée aux anciens caches GHEC.
+- Cache `ghec-v42` : suppression limitée aux anciens caches GHEC; sync-data.js revalidé réseau en premier.
 - Examens : requêtes bornées et version `docx-examen.js?v=2` ; Admin : messages d’erreur textuels ; Documents : limite d’import et formats cibles contrôlés.
 - Les secrets, la banque, les images et les interfaces restent inchangés. L’authentification institutionnelle nécessite un chantier distinct.
 
 - Validation : 14 questions GHEC3 conservaient les anciennes paires de sociétés. Métadonnées `periodes` harmonisées avec les trois contextes canoniques, sans modifier les énoncés, réponses, guides, OI, points ou images. Les tests de Révision et d’aperçu simulent désormais les contrôles effectivement utilisés.
+
+
+15 décembre 2026 — Publication atomique : la banque et l’index sont écrits ensemble dans un commit Git par le Worker et les pages d’édition. Le déplacement de main sans force refuse les conflits; la mutation est réappliquée sur la version récente. Le fallback Actions rejoue aussi la mutation en cas de push rejeté. Le contrôle de cohérence demeure strict.

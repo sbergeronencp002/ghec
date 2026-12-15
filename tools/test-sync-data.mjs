@@ -19,17 +19,46 @@ const json=value=>({ok:true,json:async()=>value});
 let changing=0;
 sandbox.fetch=async url=>url.includes('/git/ref/')?json({object:{sha:'c'+(++changing)}}):json({sha:'blob',content:btoa('const QUESTIONS=[];const REGLETTES={};const IMAGE_DB={};')});
 await assert.rejects(sync.stableRead({}, {maxWait:10,poll:0}),/Aucune écriture/);
-let current=sync.clone(base),sha='q0',commit='c0',puts=[],index='const QUESTIONS=[];',indexSha='i0';
+let current=sync.clone(base),sha='q0',commit='c0',index='const QUESTIONS=[];',indexSha='i0';
+let blobs=new Map(),trees=new Map(),commits=new Map(),patches=[],counter=0,conflictOnce=true;
 sandbox.fetch=async(url,opts={})=>{
  if(url.includes('/git/ref/'))return json({object:{sha:commit}});
- if(opts.method==='PUT') {
-  const body=JSON.parse(opts.body);puts.push(body);
-  if(url.endsWith('/questions-index.js')){index=Buffer.from(body.content,'base64').toString();indexSha='i1';commit='c2';return json({content:{sha:indexSha}});}
-  current=sync.parse(Buffer.from(body.content,'base64').toString());sha='q1';commit='c1';return json({content:{sha}});
+ if(url.includes('/git/commits/') && (!opts.method || opts.method==='GET'))return json({tree:{sha:'base-tree'}});
+ if(opts.method) {
+  const body=JSON.parse(opts.body);
+  if(url.endsWith('/git/blobs')) {assert.equal(body.encoding,'utf-8');const id='b'+(++counter);blobs.set(id,body.content);return json({sha:id});}
+  if(url.endsWith('/git/trees')) {assert.equal(body.base_tree,'base-tree');const id='t'+(++counter);trees.set(id,body.tree);return json({sha:id});}
+  if(url.endsWith('/git/commits')) {const id='c'+(++counter);commits.set(id,body);return json({sha:id});}
+  if(url.endsWith('/git/refs/heads/main')) {
+   assert.equal(opts.method,'PATCH');assert.equal(body.force,false);
+   const next=commits.get(body.sha);assert.deepEqual(next.parents,[commit]);
+   if(conflictOnce){conflictOnce=false;commit='concurrent';current.QUESTIONS[0].guide='Guide concurrent';return {ok:false,status:422};}
+   const entries=trees.get(next.tree);patches.push(entries.map(e=>e.path));
+   for(const e of entries) {
+    if(e.path==='questions.js'){current=sync.parse(blobs.get(e.sha));sha=e.sha;}
+    else if(e.path==='questions-index.js'){index=blobs.get(e.sha);indexSha=e.sha;}
+   }
+   commit=body.sha;return json({object:{sha:commit}});
+  }
+  throw Error('Écriture inattendue '+url);
  }
  if(url.includes('/questions-index.js?'))return json({sha:indexSha,content:Buffer.from(index).toString('base64')});
  return json({sha,content:Buffer.from(sandbox.generateQuestionsJs(current.QUESTIONS,current.REGLETTES,current.IMAGE_DB)).toString('base64')});
 };
-const saved=await sync.edit({base,headers:{},message:'Test',mutate:s=>{s.QUESTIONS[0].enonce='Modifié';}});assert.equal(saved.state.QUESTIONS[0].enonce,'Modifié');
-await sync.publishIndex({},'Test');assert.equal(puts.length,2);assert.equal(new Function(index+';return QUESTIONS')()[0].enonce,'Modifié');
-console.log('✓ Synchronisation : suppressions respectées, conflits refusés, champs distincts fusionnés, lectures instables bloquées et index actuel.');
+const saved=await sync.edit({base,headers:{},message:'Test',mutate:s=>{s.QUESTIONS[0].enonce='Modifié';}});
+assert.equal(saved.state.QUESTIONS[0].enonce,'Modifié');
+assert.equal(saved.state.QUESTIONS[0].guide,'Guide concurrent');
+assert.deepEqual(patches,[['questions.js','questions-index.js']]);
+assert.equal(new Function(index+';return QUESTIONS')()[0].enonce,'Modifié');
+await sync.publishIndex({},'Test');assert.equal(patches.length,1);
+index='const QUESTIONS=[];';await sync.publishIndex({},'Réparer');assert.deepEqual(patches[1],['questions-index.js']);
+// Même contrat pour la voie Worker : banque et index sont visibles dans un seul commit.
+const worker=fs.readFileSync(root+'worker/index.js','utf8');
+const helper=worker.slice(worker.indexOf('async function commitBank('),worker.indexOf('// ── Handler principal'));
+const workerCtx=vm.createContext({fetch:sandbox.fetch,OWNER:'sbergeronencp002',REPO:'ghec',BRANCH:'main',QUESTIONS_PATH:'questions.js',generateQuestionsJs:sandbox.generateQuestionsJs,generateIndexJs:sandbox.generateIndexJs});
+vm.runInContext(helper+';globalThis.commitBank=commitBank',workerCtx);
+const q=sync.clone(current);q.QUESTIONS[0].enonce='Worker';
+const workerSha=await workerCtx.commitBank('mock-token',commit,'Worker',q.QUESTIONS,q.REGLETTES,q.IMAGE_DB);
+assert.equal(workerSha,sha);assert.deepEqual(patches[2],['questions.js','questions-index.js']);
+assert.equal(new Function(index+';return QUESTIONS')()[0].enonce,'Worker');
+console.log('✓ Synchronisation : fusion, conflit de branche, publication atomique client et Worker, réparation de l’index.');

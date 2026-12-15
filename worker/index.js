@@ -286,34 +286,40 @@ async function doBackupAndPrune(token, content) {
   } catch (_) {}
 }
 
-// ── Republier questions-index.js (fire-and-forget via ctx.waitUntil) ─────────
-// Le Worker écrit questions.js server-to-server sans jamais passer par le token GitHub
-// personnel du client (getToken() dans admin.html) — publishIndex() côté admin.html, qui
-// dépend de ce token, ne se déclenche donc QUE s'il est configuré. Un enseignant qui n'a
-// configuré que la voie Worker (workerUrl/workerSecret, sans PAT personnel) ne l'aura
-// jamais : questions-index.js resterait périmé indéfiniment après chaque publication
-// Worker. En le publiant nous-mêmes ici avec GITHUB_PAT (déjà en main côté serveur), la
-// voie Worker n'a plus besoin d'un token client pour rester cohérente.
-async function doPublishIndex(token, questions, commitMsg) {
-  for(let attempt=0;attempt<3;attempt++) {
-    try {
-      // Toujours reconstruire depuis les données actuelles, pas le snapshot de la publication.
-      const snapshot=await fetchQuestionsRaw(token);
-      const fresh=parseBank(snapshot.content).QUESTIONS;
-      const headers={Authorization:`token ${token}`,'User-Agent':'ghec-worker'};
-      const r=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/questions-index.js?ref=${snapshot.commit}`,{headers,cache:'no-store'});
-      if(!r.ok)throw new Error('Lecture index '+r.status);
-      const index=await r.json();
-      const result=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/questions-index.js`,{
-        method:'PUT',headers:{...headers,'Content-Type':'application/json'},
-        body:JSON.stringify({message:commitMsg+' [index]',content:utf8b64(generateIndexJs(fresh)),sha:index.sha,branch:BRANCH})});
-      if(!result.ok) { if(result.status===409)continue;throw new Error('Publication index '+result.status); }
-      if((await fetchQuestionsRaw(token)).sha===snapshot.sha)return true;
-    } catch(e) { if(attempt===2)console.error('Index non synchronisé',e); }
+// ── Publication atomique : banque et index dans un seul commit ───────────────
+async function commitBank(token, parent, message, questions, reglettes, imageDb) {
+  const root=`https://api.github.com/repos/${OWNER}/${REPO}/`;
+  const headers={Authorization:`token ${token}`,'User-Agent':'ghec-worker','Content-Type':'application/json'};
+  const call=async(path,method='GET',body)=>{
+    const r=await fetch(root+path,{method,headers,cache:'no-store',...(body===undefined?{}:{body:JSON.stringify(body)})});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok) {
+      const error=new Error(data.message||('GitHub '+r.status));
+      error.status=r.status;
+      throw error;
+    }
+    return data;
+  };
+  const bank=generateQuestionsJs(questions,reglettes,imageDb);
+  const index=generateIndexJs(questions);
+  const base=await call('git/commits/'+parent);
+  const blobs=await Promise.all([[QUESTIONS_PATH,bank],['questions-index.js',index]].map(async ([path,content])=>{
+    const blob=await call('git/blobs','POST',{content,encoding:'utf-8'});
+    return {path,mode:'100644',type:'blob',sha:blob.sha};
+  }));
+  const tree=await call('git/trees','POST',{base_tree:base.tree.sha,tree:blobs});
+  const commit=await call('git/commits','POST',{message,tree:tree.sha,parents:[parent]});
+  try {
+    await call('git/refs/heads/'+BRANCH,'PATCH',{sha:commit.sha,force:false});
+  } catch(e) {
+    if(e.status===422) {
+      const current=await call('git/ref/heads/'+BRANCH);
+      if(current.object.sha!==parent)e.status=409;
+    }
+    throw e;
   }
-  return false;
+  return blobs.find(b=>b.path===QUESTIONS_PATH).sha;
 }
-
 
 // ── Handler principal ─────────────────────────────────────────────────────────
 
@@ -354,9 +360,9 @@ async function handlePublish(request, env, ctx) {
   const token = env.GITHUB_PAT;
 
   // 1. Récupérer l'état actuel
-  let sha, content, QUESTIONS, REGLETTES, IMAGE_DB;
+  let commit, content, QUESTIONS, REGLETTES, IMAGE_DB;
   try {
-    ({ sha, content } = await fetchQuestionsRaw(token));
+    ({ commit, content } = await fetchQuestionsRaw(token));
     ({ QUESTIONS, REGLETTES, IMAGE_DB } = parseBank(content));
   } catch (e) {
     return errResp('Lecture GitHub échouée : ' + e.message, 502);
@@ -386,20 +392,19 @@ async function handlePublish(request, env, ctx) {
     REGLETTES[question.id] = reglette || {};
   }
 
-  // 4. Régénérer questions.js
-  const newContent = generateQuestionsJs(QUESTIONS, REGLETTES, IMAGE_DB);
+  // 4. Préparer le message de publication
   const commitMsg = action === 'delete'
     ? `Supprimer ${question.id}`
     : (editingId ? `Modifier ${question.id} — ${question.oi}` : `Ajouter ${question.id} — ${question.oi} (${(question.periodes||[]).join(' + ')})`);
 
-  // 5. PUT vers GitHub (jusqu'à 2 tentatives sur conflit SHA)
-  let newSha, indexSynced = false;
+  // 5. Commit atomique (jusqu'à 2 tentatives sur conflit de branche)
+  let newSha;
   for (let attempt = 0; attempt < 2; attempt++) {
     if (attempt > 0) {
       // Le SHA a changé depuis qu'on a lu : on relit et on réapplique
       try {
         let freshContent;
-        ({ sha, content: freshContent } = await fetchQuestionsRaw(token));
+        ({ commit, content: freshContent } = await fetchQuestionsRaw(token));
         content = freshContent; // garder `content` = dernier état lu, pour le backup post-succès plus bas
         const fresh = parseBank(freshContent);
         if(expectedQuestion && JSON.stringify(fresh.QUESTIONS.find(q => q.id === expectedQuestion.id)) !== JSON.stringify(expectedQuestion)) {
@@ -435,32 +440,16 @@ async function handlePublish(request, env, ctx) {
       await new Promise(r => setTimeout(r, 1000));
     }
 
-    const putResp = await fetch(
-      `https://api.github.com/repos/${OWNER}/${REPO}/contents/${QUESTIONS_PATH}`,
-      {
-        method: 'PUT',
-        headers: { Authorization: `token ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'ghec-worker' },
-        body: JSON.stringify({ message: commitMsg, content: utf8b64(generateQuestionsJs(QUESTIONS, REGLETTES, IMAGE_DB)), sha, branch: BRANCH }),
-      }
-    );
-
-    if (putResp.ok) {
-      const putData = await putResp.json();
-      newSha = putData.content.sha;
-      // Backup fire-and-forget — déclenché seulement maintenant (état d'avant cette écriture
-      // réussie), pas avant de tenter la mutation : sinon un PUT qui échoue au final (ex.
-      // conflit persistant après 2 tentatives) laisse un backup orphelin pour une mutation
-      // jamais appliquée.
+    try {
+      newSha=await commitBank(token,commit,commitMsg,QUESTIONS,REGLETTES,IMAGE_DB);
+      // Backup uniquement après la publication atomique réussie.
       ctx.waitUntil(doBackupAndPrune(token, content));
-      indexSynced = await doPublishIndex(token, QUESTIONS, commitMsg);
       break;
-    }
-
-    const errData = await putResp.json().catch(() => ({}));
-    const errMsg  = errData.message || String(putResp.status);
-    const isConflict = putResp.status === 409 || errMsg.toLowerCase().includes('fast forward') || errMsg.toLowerCase().includes('conflict');
-    if (!isConflict || attempt === 1) {
-      return errResp(isConflict ? 'Conflit persistant. Rechargez la page (F5) et réessayez.' : errMsg, putResp.status);
+    } catch(e) {
+      const isConflict=e.status===409;
+      if(!isConflict || attempt===1) {
+        return errResp(isConflict ? 'Conflit persistant. Rechargez la page (F5) et réessayez.' : e.message, e.status || 502);
+      }
     }
   }
 
@@ -472,7 +461,7 @@ async function handlePublish(request, env, ctx) {
     nextId = 'Q' + (nums.length ? Math.max(...nums) + 1 : 1);
   } catch (_) {}
 
-  return jsonResp({ ok: true, sha: newSha, nextId, indexSynced });
+  return jsonResp({ ok: true, sha: newSha, nextId, indexSynced: true });
 }
 
 // ── Téléversement d'image ─────────────────────────────────────────────────────

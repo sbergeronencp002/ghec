@@ -302,7 +302,8 @@ const REGLETTES = {
 "Q301": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q302": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q303": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q304": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q304": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q305": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -779,7 +780,9 @@ const IMAGE_DB = {
 "1960_passe_1_b.jpg": {src: "images/1960_passe_1_b.jpg"},
 "1960_passe_1_a.jpg": {src: "images/1960_passe_1_a.jpg"},
 "1960_passe_2_a.jpg": {src: "images/1960_passe_2_a.jpg"},
-"1960_passe_2_b.jpg": {src: "images/1960_passe_2_b.jpg"}
+"1960_passe_2_b.jpg": {src: "images/1960_passe_2_b.jpg"},
+"1960_passe_3_a.jpg": {src: "images/1960_passe_3_a.jpg"},
+"1960_passe_3_b.jpg": {src: "images/1960_passe_3_b.jpg"}
 }
 
 const QUESTIONS = [
@@ -5381,5 +5384,20 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 2},
  guide: "L'électricité est utilisée pour éclairer les habitations aux deux époques.",
  updatedAt: "2026-12-15T12:53:07.201Z"
+},
+{
+ id: "Q305",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe les documents A et B. Indique un moyen utilisé par les syndicats pour améliorer les conditions de travail au Québec vers 1950 et encore aujourd'hui.",
+ aspects: [{aspect: "Traces du passé"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_passe_3_a.jpg", soustitre: "Des travailleurs québécois vers 1950", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_passe_3_b.jpg", soustitre: "Des travailleurs québécois vers 2020", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Les syndicats utilisent la grève pour faire pression sur les employeurs afin d'améliorer les conditions de travail.",
+ updatedAt: "2026-12-15T12:57:21.193Z"
 }
 ]

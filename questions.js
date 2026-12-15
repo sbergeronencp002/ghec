@@ -5285,7 +5285,7 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société québécoise entre 1905 et 1960"],
  points: 2,
- enonce: "Observe les documents A et B. Explique comment la présence de gisements miniers favorise le développement des activités minières au Québec entre 1905 et 1960.",
+ enonce: "Observe les documents A et B. Explique comment les ressources du sous-sol favorisent le développement de l'industrie minière au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Atouts et contraintes"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_6_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_6_b.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},

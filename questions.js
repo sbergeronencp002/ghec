@@ -4022,10 +4022,10 @@ const QUESTIONS = [
  soustag: "Situer 2 éléments dans l'espace",
  enonce: "Observe la carte. Indique les lettres correspondant aux frontières terrestres du Québec vers 1905.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_terrestres_1.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_terrestres_1.jpg", source: "Carte du Canada. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "situer-dans-lespace", elements: ["États-Unis", "Terre-Neuve-et-Labrador"]},
  guide: {type: "grille", entetes: ["États-Unis", "Terre-Neuve-et-Labrador"], rangees: [["B", "D"]]},
- updatedAt: "2026-12-11T18:24:57.615Z"
+ updatedAt: "2026-12-15T01:47:34.201Z"
 },
 {
  id: "Q217",

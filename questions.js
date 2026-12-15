@@ -3962,7 +3962,7 @@ const QUESTIONS = [
  soustag: "Établir tous les faits - 2",
  enonce: "Observe la carte. Nomme deux frontières maritimes du Québec.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_maritimes_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_maritimes_2.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "lignes", nombre: 2},
  guide: "Les deux étendues d’eau qui bordent le Québec entre 1905 et 1960 sont la baie James et le golfe du Saint-Laurent.",
  updatedAt: "2026-11-22T14:12:04.129Z"
@@ -3977,7 +3977,7 @@ const QUESTIONS = [
  soustag: "Établir tous les faits - 2",
  enonce: "Observe la carte. Nomme deux frontières terrestres du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_terrestres_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_terrestres_2.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "lignes", nombre: 2},
  guide: "Le Québec partage ses frontières terrestres avec l'Ontario, les États-Unis, le Nouveau-Brunswick, le Labrador et District d’Ungava entre 1905 et 1960.",
  updatedAt: "2026-11-22T14:10:38.897Z"
@@ -3992,7 +3992,7 @@ const QUESTIONS = [
  soustag: "Situer 2 éléments dans l'espace",
  enonce: "Observe la carte. Indique les lettres correspondant aux frontières maritimes du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_maritimes_1.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_maritimes_1.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "situer-dans-lespace", elements: ["Baie James", "Golfe du Saint-Laurent"]},
  guide: {type: "grille", entetes: ["Baie James", "Golfe du Saint-Laurent"], rangees: [["A", "E"]]},
  updatedAt: "2026-12-11T18:18:18.774Z"
@@ -4007,7 +4007,7 @@ const QUESTIONS = [
  soustag: "Situer 2 éléments dans l'espace",
  enonce: "Observe la carte. Indique les lettres correspondant aux frontières terrestres du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_terrestres_1.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_terrestres_1.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "situer-dans-lespace", elements: ["Ontario", "Nouveau-Brunswick"]},
  guide: {type: "grille", entetes: ["Ontario", "Nouveau-Brunswick"], rangees: [["A", "C"]]},
  updatedAt: "2026-12-11T17:02:08.620Z"
@@ -4022,7 +4022,7 @@ const QUESTIONS = [
  soustag: "Situer 2 éléments dans l'espace",
  enonce: "Observe la carte. Indique les lettres correspondant aux frontières terrestres du Québec vers 1905.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_terrestres_1.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_terrestres_1.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "situer-dans-lespace", elements: ["États-Unis", "Terre-Neuve-et-Labrador"]},
  guide: {type: "grille", entetes: ["États-Unis", "Terre-Neuve-et-Labrador"], rangees: [["B", "D"]]},
  updatedAt: "2026-12-11T18:24:57.615Z"
@@ -4037,7 +4037,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme la région où se concentre principalement la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_quebec_vallee_1.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_quebec_vallee_1.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "La population québécoise se concentre principalement dans la vallée du Saint-Laurent entre 1905 et 1960.",
  updatedAt: "2026-11-23T00:45:51.562Z"
@@ -4052,7 +4052,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe la carte. Nomme une région du Québec où se développe la colonisation entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_regions_ressources_1.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_regions_ressources_1.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les Laurentides, le Saguenay–Lac-Saint-Jean et l'Abitibi sont des régions de colonisation qui se développent au Québec entre 1905 et 1960.",
  updatedAt: "2026-12-11T17:03:39.845Z"
@@ -4066,7 +4066,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment l'industrialisation contribue à la croissance des villes québécoises entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_exode_rural_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usines_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_exode_rural_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usines_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, l'industrialisation entraîne la création de nombreux emplois dans les usines ce qui attire des travailleurs des campagnes vers les villes et contribue ainsi à l'augmentation de la population urbaine.",
  updatedAt: "2026-11-23T01:45:45.895Z"
@@ -4081,7 +4081,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe le diagramme. Nomme le groupe majoritaire au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_population_1.jpg", soustitre: "Les principaux groupes au Québec vers 1905", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_population_1.jpg", soustitre: "Les principaux groupes au Québec vers 1905", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les Canadiens français constituent le groupe majoritaire au Québec entre 1905 et 1960.",
  updatedAt: "2026-11-23T01:22:01.692Z"
@@ -4096,7 +4096,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe le tableau. Indique le nombre approximatif d'habitants au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_population_2.jpg", soustitre: "Nombre approximatif d'habitants au Québec vers 1905", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_population_2.jpg", soustitre: "Nombre approximatif d'habitants au Québec vers 1905", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "La population québécoise compte environ 1 800 000 habitants entre 1905 et 1960.",
  updatedAt: "2026-11-23T01:21:16.247Z"
@@ -4110,7 +4110,7 @@ const QUESTIONS = [
  points: 1,
  enonce: "Observe la carte. Indique la lettre correspondant à la région où se concentre principalement la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_quebec_vallee_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_quebec_vallee_2.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "tableau_2col"},
  guide: "B - le long du fleuve Saint-Laurent.",
  updatedAt: "2026-11-23T01:35:55.844Z"
@@ -4125,7 +4125,7 @@ const QUESTIONS = [
  soustag: "Situer 1 élément dans l'espace",
  enonce: "Observe la carte. Indique la lettre qui correspond à la région de colonisation de l'Abitibi entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_regions_ressources_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_regions_ressources_2.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "tableau_2col"},
  guide: "A",
  updatedAt: "2026-12-11T18:32:44.164Z"
@@ -4139,7 +4139,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment l'exode rural contribue à la croissance des villes québécoises entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_exode_rural_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usines_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_exode_rural_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usines_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, de nombreux habitants quittent les campagnes pour s'installer dans les villes afin de travailler dans les usines ce qui contribue à l'augmentation de la population urbaine.",
  updatedAt: "2026-11-23T01:44:44.944Z"
@@ -4154,7 +4154,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe le diagramme. Nomme la langue parlée par la majorité de la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_langues_parlees_1.jpg", soustitre: "Les langues parlées au Québec vers 1905", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_langues_parlees_1.jpg", soustitre: "Les langues parlées au Québec vers 1905", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Le français est la langue parlée par la majorité de la population québécoise entre 1905 et 1960.",
  updatedAt: "2026-11-23T01:52:56.475Z"
@@ -4169,7 +4169,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe le diagramme. Nomme la religion pratiquée par la majorité de la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_religions_pratiquees_1.jpg", soustitre: "Les religions pratiquées au Québec vers 1905", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_religions_pratiquees_1.jpg", soustitre: "Les religions pratiquées au Québec vers 1905", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Le catholicisme est la religion pratiquée par la majorité de la population québécoise entre 1905 et 1960.",
  updatedAt: "2026-11-23T01:56:16.626Z"
@@ -4184,7 +4184,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l’illustration. Nomme une forme d’art pratiquée par la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Culture"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_arts_peinture_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_arts_peinture_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "La peinture.",
  updatedAt: "2026-11-23T02:03:49.210Z"
@@ -4199,7 +4199,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l’illustration. Nomme une forme d’art pratiquée par la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Culture"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_arts_architecture_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_arts_architecture_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "L'architecture.",
  updatedAt: "2026-11-23T02:03:24.581Z"
@@ -4214,7 +4214,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l’illustration. Nomme une forme d’art pratiquée par la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Culture"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_arts_musique_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_arts_musique_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "La musique.",
  updatedAt: "2026-11-23T02:07:06.138Z"
@@ -4229,7 +4229,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l’illustration. Nomme une forme d’art pratiquée par la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Culture"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_arts_litterature_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_arts_litterature_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "La littérature.",
  updatedAt: "2026-11-23T02:11:25.960Z"
@@ -4245,10 +4245,10 @@ const QUESTIONS = [
  enonce: "Les documents A à D présentent différentes expressions artistiques de la société québécoise entre 1905 et 1960. Associe chaque expression artistique au document correspondant.",
  aspects: [{aspect: "Culture"}],
  documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "1960_arts_musique_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "1960_arts_architecture_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document C", ref: "1960_arts_peinture_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document D", ref: "1960_arts_litterature_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_arts_musique_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_arts_architecture_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document C", ref: "1960_arts_peinture_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document D", ref: "1960_arts_litterature_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
  reponse: {type: "mettre-en-relation", elements: ["Architecture", "Littérature", "Musique", "Peinture"]},
  guide: {type: "grille", entetes: ["Architecture", "Littérature", "Musique", "Peinture"], rangees: [["B", "D", "A", "C"]]},
@@ -4264,7 +4264,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_divertissement_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_divertissement_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Le hockey sur glace est un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
  updatedAt: "2026-11-23T02:24:35.961Z"
@@ -4279,7 +4279,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un aliment consommé par la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_alimentation_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_alimentation_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, la population québécoise consomme notamment de la viande, des produits laitiers et des légumes.",
  updatedAt: "2026-12-10T14:50:32.670Z"
@@ -4294,7 +4294,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe les documents A et B. Nomme une caractéristique de l'habillement de la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_vetements_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_vetements_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_vetements_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_vetements_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, les vêtements de la population québécoise varient selon les métiers et les milieux sociaux.",
  updatedAt: "2026-11-23T03:58:08.206Z"
@@ -4309,7 +4309,7 @@ const QUESTIONS = [
  soustag: "Mettre en relation des faits - 2",
  enonce: "Les documents A et B présentent des vêtements portés dans différents milieux sociaux au Québec entre 1905 et 1960. Associe chaque milieu social au document correspondant.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_vetements_3.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_vetements_4.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_vetements_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_vetements_4.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "mettre-en-relation", elements: ["Milieu bourgeois", "Milieu ouvrier"]},
  guide: {type: "grille", entetes: ["Milieu bourgeois", "Milieu ouvrier"], rangees: [["B", "A"]]},
  updatedAt: "2026-11-23T04:12:46.575Z"
@@ -4324,7 +4324,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme une coutume religieuse pratiquée par la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Culture"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_eglise_catholique_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_eglise_catholique_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, la fréquentation de l'église est une coutume religieuse pratiquée par une grande partie de la population québécoise.",
  updatedAt: "2026-11-23T11:31:42.468Z"
@@ -4338,7 +4338,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment la religion catholique influence les coutumes de la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Culture"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_eglise_catholique_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_eglise_catholique_3.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_eglise_catholique_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_eglise_catholique_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, la religion catholique influence les coutumes de nombreux Québécois puisqu'ils assistent régulièrement à la messe et participent à des fêtes et à des cérémonies religieuses.",
  updatedAt: "2026-11-23T11:36:58.152Z"
@@ -4353,7 +4353,7 @@ const QUESTIONS = [
  soustag: "Établir tous les faits - 2",
  enonce: "Observe l'illustration. Nomme deux activités économiques pratiquées dans les milieux ruraux du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_agriculture_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_agriculture_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 2},
  guide: "Entre 1905 et 1960, l'agriculture et l'élevage sont deux activités économiques pratiquées dans les milieux ruraux du Québec.",
  updatedAt: "2026-11-26T19:10:26.583Z"
@@ -4368,7 +4368,7 @@ const QUESTIONS = [
  soustag: "Établir tous les faits - 2",
  enonce: "Observe l'illustration. Nomme deux produits laitiers fabriqués par les agriculteurs québécois entre 1905 et 1960.",
  aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_agriculture_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_agriculture_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 2},
  guide: "Entre 1905 et 1960, les agriculteurs québécois fabriquent du beurre et du fromage.",
  updatedAt: "2026-11-26T19:14:43.389Z"
@@ -4383,7 +4383,7 @@ const QUESTIONS = [
  soustag: "Établir tous les faits - 2",
  enonce: "Observe les documents A et B. Nomme deux domaines dans lesquels l'Église catholique joue un rôle important dans la société québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_education_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_soins_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_education_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_soins_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 2},
  guide: "Entre 1905 et 1960, l'Église catholique joue un rôle important dans l'éducation et les soins de santé.",
  updatedAt: "2026-11-27T01:51:12.235Z"
@@ -4398,7 +4398,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Culture"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_divertissement_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_divertissement_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Le cinéma est un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
  updatedAt: "2026-12-10T20:39:47.743Z"
@@ -4412,7 +4412,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment l'électrification des fermes contribue à améliorer la productivité agricole au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_ferme_laitiere_1.jpg", soustitre: "La traite des vaches dans une ferme québécoise vers 1905", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_ferme_laitiere_2.jpg", soustitre: "La traite des vaches dans une ferme québécoise vers 1950", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_ferme_laitiere_1.jpg", soustitre: "La traite des vaches dans une ferme québécoise vers 1905", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_ferme_laitiere_2.jpg", soustitre: "La traite des vaches dans une ferme québécoise vers 1950", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "L'électrification des fermes permet aux agriculteurs d'utiliser des équipements électriques ce qui améliore leur productivité.",
  updatedAt: "2026-12-10T21:02:12.393Z"
@@ -4428,10 +4428,10 @@ const QUESTIONS = [
  enonce: "Les documents A à D présentent différentes activités industrielles au Québec entre 1905 et 1960. Associe chaque activité industrielle au document correspondant.",
  aspects: [{aspect: "Activités économiques"}],
  documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "1960_usines_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "1960_usines_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document C", ref: "1960_usines_3.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document D", ref: "1960_usines_4.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_usines_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_usines_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document C", ref: "1960_usines_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document D", ref: "1960_usines_4.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
  reponse: {type: "mettre-en-relation", elements: ["Industrie de l'aluminium", "Industrie de la chaussure", "Industrie des pâtes et papiers", "Industrie textile"]},
  guide: {type: "grille", entetes: ["Industrie de l'aluminium", "Industrie de la chaussure", "Industrie des pâtes et papiers", "Industrie textile"], rangees: [["B", "D", "C", "A"]]},
@@ -4446,7 +4446,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment le développement du réseau ferroviaire facilite le commerce au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Transport"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_chemin_de_fer_1.jpg", soustitre: "Chemin de fer en milieu rural", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_chemin_de_fer_2.jpg", soustitre: "Chemin de fer en milieu urbain"}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_chemin_de_fer_1.jpg", soustitre: "Chemin de fer en milieu rural", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_chemin_de_fer_2.jpg", soustitre: "Chemin de fer en milieu urbain"}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, le développement du réseau ferroviaire permet de transporter de grandes quantités de marchandises sur de longues distances ce qui favorise les échanges commerciaux.",
  updatedAt: "2026-12-11T00:48:55.506Z"
@@ -4461,7 +4461,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe le document. Nomme une condition de travail des ouvriers dans les manufactures québécoises entre 1905 et 1960.",
  aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_usines_5.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_usines_5.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les ouvriers travaillent de longues heures, reçoivent de faibles salaires et effectuent des tâches répétitives dans des conditions parfois dangereuses.",
  updatedAt: "2026-12-11T00:55:30.895Z"
@@ -4476,8 +4476,8 @@ const QUESTIONS = [
  enonce: "Observe les documents A et B. Explique comment l'abondance des forêts favorise le développement de l'industrie des pâtes et papiers au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Atouts et contraintes"}],
  documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "1960_chantiers_forestiers_1.jpg", soustitre: "L’exploitation forestière au Québec vers 1930", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "1960_chantiers_forestiers_2.jpg", soustitre: "La fabrication du papier dans une usine québécoise vers 1930", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_chantiers_forestiers_1.jpg", soustitre: "L’exploitation forestière au Québec vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_chantiers_forestiers_2.jpg", soustitre: "La fabrication du papier dans une usine québécoise vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
  reponse: {type: "lignes", nombre: 3},
  guide: "L'abondance des forêts fournit aux usines de grandes quantités de bois ce qui permet aux papeteries des'approvisionner en bois et de développer leur production.",
@@ -4493,8 +4493,8 @@ const QUESTIONS = [
  enonce: "Observe les documents A et B. Explique comment l'abondance des ressources hydroélectriques favorise le développement de l'industrie de l'aluminium au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Atouts et contraintes"}],
  documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "1960_aluminium_1.jpg", soustitre: "La construction d’une centrale hydroélectrique au Québec vers 1930", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "1960_aluminium_2.jpg", soustitre: "La production d’aluminium dans une aluminerie québécoise vers 1930", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_aluminium_1.jpg", soustitre: "La construction d’une centrale hydroélectrique au Québec vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_aluminium_2.jpg", soustitre: "La production d’aluminium dans une aluminerie québécoise vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, l'abondance des ressources hydroélectriques permet de produire de grandes quantités d'électricité nécessaires à la fabrication de l'aluminium. Ainsi, les alumineries peuvent s'approvisionner en énergie et développer leur production.",
@@ -4510,7 +4510,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un moyen de transport de marchandises utilisé au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Transport"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, le train est utilisé pour transporter des marchandises au Québec.",
  updatedAt: "2026-12-11T01:09:12.048Z"
@@ -4525,7 +4525,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un moyen de transport de marchandises utilisé au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Transport"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_2.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, le bateau est utilisé pour transporter des marchandises au Québec.",
  updatedAt: "2026-12-11T01:11:28.853Z"
@@ -4540,7 +4540,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un moyen de transport de marchandises utilisé au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Transport"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_3.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, le camion est utilisé pour transporter des marchandises au Québec.",
  updatedAt: "2026-12-11T01:11:02.130Z"
@@ -4555,7 +4555,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe le document. Nomme une destination des marchandises produites dans les usines québécoises entre 1905 et 1960.",
  aspects: [{aspect: "Transport"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_marchandises_destinations_1.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_marchandises_destinations_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, les marchandises produites dans les usines québécoises sont vendues dans d'autres régions du Québec et sur des marchés étrangers.",
  updatedAt: "2026-12-11T12:09:44.820Z"
@@ -4571,9 +4571,9 @@ const QUESTIONS = [
  enonce: "Les documents A à C présentent différents réseaux de transport utilisés au Québec entre 1905 et 1960. Associe chaque réseau de transport au document correspondant.",
  aspects: [{aspect: "Transport"}],
  documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_4.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "1960_moyen_transport_6.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document C", ref: "1960_moyen_transport_5.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_moyen_transport_4.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_moyen_transport_6.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document C", ref: "1960_moyen_transport_5.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
  reponse: {type: "mettre-en-relation", elements: ["Réseau ferroviaire", "Réseau navigable", "Réseau routier"]},
  guide: {type: "grille", entetes: ["Réseau ferroviaire", "Réseau navigable", "Réseau routier"], rangees: [["C", "B", "A"]]},
@@ -4589,7 +4589,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un moyen de divertissement apparu dans les foyers québécois entre 1905 et 1960.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_divertissement_4.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_divertissement_4.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "La télévision fait son apparition dans les foyers québécois entre 1905 et 1960.",
  updatedAt: "2026-12-11T13:30:11.115Z"
@@ -4604,7 +4604,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_divertissement_5.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_divertissement_5.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "L'écoute de la radio est un divertissement pratiqué par la population québécoise entre 1905 et 1960.",
  updatedAt: "2026-12-11T13:33:51.291Z"
@@ -4619,7 +4619,7 @@ const QUESTIONS = [
  soustag: "Situer sur une ligne du temps",
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_femmes_vote_1.jpg", soustitre: "Les femmes obtiennent le droit de vote aux élections fédérales au Canada", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_femmes_vote_1.jpg", soustitre: "Les femmes obtiennent le droit de vote aux élections fédérales au Canada", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "image", ref: "1960_ligne_du_temps_1.png"},
  guide: "B\nLes femmes obtiennent le droit de vote au fédéral en 1918.",
  updatedAt: "2026-12-11T15:40:19.444Z"
@@ -4648,7 +4648,7 @@ const QUESTIONS = [
  soustag: "Situer sur une ligne du temps",
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_voie_maritime_1.jpg", soustitre: "L'ouverture de la Voie maritime du Saint-Laurent", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_voie_maritime_1.jpg", soustitre: "L'ouverture de la Voie maritime du Saint-Laurent", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "image", ref: "1960_ligne_du_temps_1.png"},
  guide: "D\nL'ouverture de la Voie maritime du Saint-Laurent en 1959.",
  updatedAt: "2026-12-11T14:00:59.199Z"
@@ -4663,7 +4663,7 @@ const QUESTIONS = [
  soustag: "Situer sur une ligne du temps",
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_adelard_godbout_1.jpg", soustitre: "Création d'Hydro-Québec par le gouvernement d'Adélard Godbout", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_adelard_godbout_1.jpg", soustitre: "Création d'Hydro-Québec par le gouvernement d'Adélard Godbout", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "image", ref: "1960_ligne_du_temps_1.png"},
  guide: "C\nHydro-Québec est créée le 14 avril 1944 par le gouvernement d'Adélard Godbout.",
  updatedAt: "2026-12-11T14:57:27.579Z"
@@ -4678,7 +4678,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un moyen de communication dont le réseau se développe au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_reseau_telephonique_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_reseau_telephonique_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Le réseau téléphonique se développe au Québec entre 1905 et 1960.",
  updatedAt: "2026-12-11T14:11:17.261Z"
@@ -4693,7 +4693,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Indique la façon dont les députés sont choisis dans la société québécoise entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_selection_dirigeants_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_selection_dirigeants_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les députés sont élus par la population lors des élections.",
  updatedAt: "2026-12-11T14:16:04.375Z"
@@ -4708,7 +4708,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme l'institution politique dans laquelle siègent les députés québécois entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_assemblee_legislative_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_assemblee_legislative_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les députés québécois siègent à l'Assemblée législative du Québec.",
  updatedAt: "2026-12-11T14:18:47.494Z"
@@ -4723,7 +4723,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Indique la façon dont les députés prennent les décisions à l'Assemblée législative du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_assemblee_legislative_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_assemblee_legislative_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les députés débattent des projets de loi et les votent pour prendre des décisions à l'Assemblée législative du Québec.",
  updatedAt: "2026-12-11T14:21:56.860Z"
@@ -4738,7 +4738,7 @@ const QUESTIONS = [
  soustag: "Situer sur une ligne du temps",
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_femmes_vote_2.jpg", soustitre: "Les femmes obtiennent le droit de vote aux élections provinciales au Québec", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_femmes_vote_2.jpg", soustitre: "Les femmes obtiennent le droit de vote aux élections provinciales au Québec", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "image", ref: "1960_ligne_du_temps_1.png"},
  guide: "C\nLes femmes obtiennent le droit de vote aux élections provinciales au Québec en 1940.",
  updatedAt: "2026-12-11T15:39:33.738Z"
@@ -4753,7 +4753,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme la suffragette qui milite pour le droit de vote des femmes au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Personnages"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_therese_casgrain_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_therese_casgrain_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Thérèse Casgrain milite pour l'obtention du droit de vote des femmes au Québec.",
  updatedAt: "2026-12-11T14:58:36.533Z"
@@ -4768,7 +4768,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le premier ministre du Québec qui réalise plusieurs réformes importantes durant les années 1940.",
  aspects: [{aspect: "Personnages"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_adelard_godbout_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_adelard_godbout_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Adélard Godbout réalise plusieurs réformes importantes au Québec dans les années 1940.",
  updatedAt: "2026-12-11T15:01:51.694Z"
@@ -4783,7 +4783,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l’illustration. Nomme le premier ministre du Québec qui a marqué la société québécoise entre 1940 et 1960.",
  aspects: [{aspect: "Personnages"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_maurice_duplessis_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_maurice_duplessis_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Maurice Duplessis réalise plusieurs changements dans les années 1950.",
  updatedAt: "2026-12-11T15:06:49.007Z"
@@ -4797,7 +4797,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment l'électrification rurale améliore les conditions de vie des familles québécoises entre 1905 et 1960.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_electricite_campagne_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_electricite_campagne_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_electricite_campagne_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_electricite_campagne_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "L'électrification rurale permet aux familles d'utiliser des appareils électriques qui facilitent les tâches quotidiennes. Ainsi, elles peuvent conserver les aliments plus facilement, préparer les repas et profiter d'un meilleur éclairage, ce qui améliore leurs conditions de vie.",
  updatedAt: "2026-12-11T15:17:12.512Z"
@@ -4812,7 +4812,7 @@ const QUESTIONS = [
  soustag: "Situer sur une ligne du temps",
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_scolarisation_1.jpg", soustitre: "Le gouvernement rend la fréquentation scolaire obligatoire de 6 à 14 ans", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_scolarisation_1.jpg", soustitre: "Le gouvernement rend la fréquentation scolaire obligatoire de 6 à 14 ans", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "image", ref: "1960_ligne_du_temps_1.png"},
  guide: "C\nLe gouvernement rend la fréquentation scolaire obligatoire en 1943.",
  updatedAt: "2026-12-11T15:22:39.342Z"
@@ -4827,7 +4827,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le type de regroupement formé par les travailleurs pour défendre leurs intérêts au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_1.jpg", soustitre: "Assemblée de la Confédération des travailleurs catholiques du Canada", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_1.jpg", soustitre: "Assemblée de la Confédération des travailleurs catholiques du Canada", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les travailleurs se regroupent en syndicats pour défendre leurs intérêts.",
  updatedAt: "2026-12-11T15:48:58.113Z"
@@ -4841,7 +4841,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique pourquoi les travailleurs se regroupent en syndicats au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_2.jpg", soustitre: "Une assemblée syndicale au Québec vers 1930", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usine_1.jpg", soustitre: "Des ouvriers dans une manufacture québécoise vers 1930", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_2.jpg", soustitre: "Une assemblée syndicale au Québec vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usine_1.jpg", soustitre: "Des ouvriers dans une manufacture québécoise vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, les travailleurs se regroupent en syndicats parce qu'ils souhaitent défendre leurs intérêts et obtenir de meilleures conditions de travail. En s'unissant, ils peuvent faire davantage pression sur les employeurs pour obtenir des améliorations.",
  updatedAt: "2026-12-11T15:57:25.422Z"
@@ -4871,7 +4871,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme un moyen de pression utilisé par les travailleurs québécois pour faire valoir leurs revendications entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Entre 1905 et 1960, la grève est un moyen de pression utilisé par les travailleurs québécois pour faire valoir leurs revendications.",
  updatedAt: "2026-12-11T16:05:50.133Z"
@@ -4885,7 +4885,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment le recours à la grève permet aux travailleurs québécois de faire pression sur leurs employeurs entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_4.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usine_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_4.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usine_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, les travailleurs cessent collectivement de travailler pour faire valoir leurs revendications. Cet arrêt de travail perturbe la production et exerce une pression sur les employeurs, qui peuvent alors accepter de négocier de meilleures conditions de travail.",
  updatedAt: "2026-12-11T16:12:57.543Z"
@@ -4899,7 +4899,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment l'exploitation des ressources naturelles favorise la colonisation de nouvelles régions du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_colonisation_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_colonisation_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_colonisation_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_colonisation_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, l'exploitation des ressources naturelles crée des emplois qui attirent des travailleurs et leurs familles. Ces derniers s'installent dans de nouvelles régions ce qui favorise leur colonisation.",
  updatedAt: "2026-12-11T16:20:34.569Z"
@@ -4914,7 +4914,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le phénomène qui amène des familles à s'établir sur de nouvelles terres dans les régions du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_colonisation_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_colonisation_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "La colonisation.",
  updatedAt: "2026-12-11T16:22:49.231Z"
@@ -4929,7 +4929,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le phénomène caractérisé par le développement des usines et l'augmentation de la production industrielle au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_industrialisation_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_industrialisation_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "L'industrialisation.",
  updatedAt: "2026-12-11T16:24:05.476Z"
@@ -4944,7 +4944,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le phénomène caractérisé par la croissance des villes et l'augmentation de la population urbaine au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_urbanisation_1.jpg", soustitre: "Une ville québécoise vers 1905", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_urbanisation_2.jpg", soustitre: "Une ville québécoise vers 1960", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_urbanisation_1.jpg", soustitre: "Une ville québécoise vers 1905", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_urbanisation_2.jpg", soustitre: "Une ville québécoise vers 1960", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "L'urbanisation.",
  updatedAt: "2026-12-11T16:40:57.045Z"
@@ -4959,7 +4959,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe les documents A et B. Nomme le phénomène qui transforme progressivement le fonctionnement des usines québécoises entre 1905 et 1960.",
  aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_electrification_1.jpg", soustitre: "Une manufacture québécoise vers 1905", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_electrification_2.jpg", soustitre: "Une manufacture québécoise vers 1960", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_electrification_1.jpg", soustitre: "Une manufacture québécoise vers 1905", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_electrification_2.jpg", soustitre: "Une manufacture québécoise vers 1960", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "L'électrification.",
  updatedAt: "2026-12-11T16:40:17.355Z"
@@ -4975,8 +4975,8 @@ const QUESTIONS = [
  enonce: "Observe les documents A et B. Nomme le phénomène caractérisé par le regroupement des travailleurs pour défendre leurs intérêts au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
  documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "1960_syndicalisation_2.jpg", soustitre: "Des ouvriers dans une manufacture québécoise vers 1930", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "1960_syndicalisation_1.jpg", soustitre: "Une assemblée de travailleurs québécois vers 1930", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_syndicalisation_2.jpg", soustitre: "Des ouvriers dans une manufacture québécoise vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_syndicalisation_1.jpg", soustitre: "Une assemblée de travailleurs québécois vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
  reponse: {type: "lignes", nombre: 1},
  guide: "La syndicalisation.",
@@ -4992,7 +4992,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le groupe de personnes qui s'établissent sur de nouvelles terres dans les régions du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Personnages"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_colonisation_4.jpg", soustitre: "L'arrivée de familles en Abitibi vers 1935", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_colonisation_4.jpg", soustitre: "L'arrivée de familles en Abitibi vers 1935", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les colons.",
  updatedAt: "2026-12-11T16:53:34.358Z"
@@ -5007,7 +5007,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le groupe de femmes qui militent pour obtenir le droit de vote au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Personnages"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_suffragettes_1.jpg", soustitre: "Une manifestation de femmes au Québec vers 1935", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_suffragettes_1.jpg", soustitre: "Une manifestation de femmes au Québec vers 1935", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les suffragettes.",
  updatedAt: "2026-12-12T15:45:55.014Z"
@@ -5022,7 +5022,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le groupe de travailleurs qui se réunissent pour défendre leurs intérêts et améliorer leurs conditions de travail au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Personnages"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_5.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026"}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_5.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les syndicats.",
  updatedAt: "2026-12-12T15:46:50.855Z"
@@ -5037,7 +5037,7 @@ const QUESTIONS = [
  soustag: "Situer 2 éléments dans l'espace",
  enonce: "Observe la carte. Indique les lettres correspondant aux frontières maritimes du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_maritimes_1.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_maritimes_1.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "situer-dans-lespace", elements: ["Baie d'Hudson", "Baie d'Ungava"]},
  guide: {type: "grille", entetes: ["Baie d'Hudson", "Baie d'Ungava"], rangees: [["B", "C"]]},
  updatedAt: "2026-12-11T18:26:47.112Z"
@@ -5052,7 +5052,7 @@ const QUESTIONS = [
  soustag: "Situer 1 élément dans l'espace",
  enonce: "Observe la carte. Indique la lettre qui correspond à la région de colonisation des Laurentides entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_regions_ressources_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_regions_ressources_2.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "tableau_2col"},
  guide: "B",
  updatedAt: "2026-12-11T18:35:02.980Z"
@@ -5067,7 +5067,7 @@ const QUESTIONS = [
  soustag: "Situer 1 élément dans l'espace",
  enonce: "Observe la carte. Indique la lettre qui correspond à la région de colonisation du Saguenay-Lac-St-Jean entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_regions_ressources_2.jpg", source: "Carte du Québec. Adaptée d'après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1905_regions_ressources_2.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "tableau_2col"},
  guide: "D",
  updatedAt: "2026-12-11T18:35:28.625Z"
@@ -5082,7 +5082,7 @@ const QUESTIONS = [
  soustag: "Caractériser un territoire - 1",
  enonce: "Observe l'illustration. Nomme une caractéristique du relief des nouvelles régions de colonisation entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Le relief de la plupart des régions de colonisation est accidenté, avec des collines et d'importantes dénivellations.",
  updatedAt: "2026-12-14T13:48:53.934Z"
@@ -5097,7 +5097,7 @@ const QUESTIONS = [
  soustag: "Caractériser un territoire - 1",
  enonce: "Observe l'illustration. Nomme une caractéristique des rivières du territoire québécois entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Plusieurs rivières du territoire québécois présentent un fort débit.",
  updatedAt: "2026-12-14T13:51:42.091Z"
@@ -5112,7 +5112,7 @@ const QUESTIONS = [
  soustag: "Caractériser un territoire - 1",
  enonce: "Observe l’illustration. Nomme une ressource naturelle présente dans les nouvelles régions de colonisation du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Les forêts de conifères et les minerais constituent des ressources naturelles présentes dans les nouvelles régions de colonisation du Québec entre 1905 et 1960.",
  updatedAt: "2026-12-14T13:54:04.041Z"
@@ -5127,7 +5127,7 @@ const QUESTIONS = [
  soustag: "Caractériser un territoire - 1",
  enonce: "Observe l'illustration. Nomme une caractéristique des sols de la vallée du Saint-Laurent entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_4.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_4.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Les sols de la vallée du Saint-Laurent sont fertiles et favorables à la pratique de l’agriculture.",
  updatedAt: "2026-12-14T13:55:14.712Z"
@@ -5142,7 +5142,7 @@ const QUESTIONS = [
  soustag: "Caractériser un territoire - 1",
  enonce: "Observe les documents A et B. Nomme une caractéristique du climat québécois pendant l'été entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_5.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_territoire_7.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_5.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_territoire_7.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Les étés québécois sont caractérisés par des températures généralement chaudes et des précipitations qui favorisent la croissance des cultures.",
  updatedAt: "2026-12-14T13:57:49.575Z"
@@ -5157,7 +5157,7 @@ const QUESTIONS = [
  soustag: "Caractériser un territoire - 1",
  enonce: "Observe l'illustration. Nomme une caractéristique des hivers québécois entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_6.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_6.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Les hivers québécois sont longs et froids, avec d'importantes précipitations de neige.",
  updatedAt: "2026-12-14T13:59:18.293Z"
@@ -5173,9 +5173,9 @@ const QUESTIONS = [
  enonce: "Les documents A à C présentent différents groupes qui ont marqué la société québécoise entre 1905 et 1960. Associe chaque groupe au document correspondant.",
  aspects: [{aspect: "Personnages"}],
  documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "1960_groupe_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "1960_groupe_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document C", ref: "1960_groupe_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_groupe_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_groupe_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document C", ref: "1960_groupe_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
  reponse: {type: "mettre-en-relation", elements: ["Les colons", "Les suffragettes", "Les syndicats"]},
  guide: {type: "grille", entetes: ["Les colons", "Les suffragettes", "Les syndicats"], rangees: [["C", "A", "B"]]},
@@ -5191,7 +5191,7 @@ const QUESTIONS = [
  soustag: "Situer sur une ligne du temps",
  enonce: "Observe l'illustration. Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_jean_lesage_1.jpg", soustitre: "L'élection du Parti libéral de Jean Lesage", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_jean_lesage_1.jpg", soustitre: "L'élection du Parti libéral de Jean Lesage", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "image", ref: "1960_ligne_du_temps_2.png"},
  guide: "C\nLe Parti libéral de Jean Lesage remporte les élections en 1960.",
  updatedAt: "2026-12-14T16:32:21.187Z"
@@ -5205,7 +5205,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment les dénivellations du territoire québécois favorisent la production d'hydroélectricité entre 1905 et 1960.",
  aspects: [{aspect: "Atouts et contraintes"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_1_a.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_1_b.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_1_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_1_b.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, les dénivellations du territoire québécois accélèrent l’écoulement des rivières, permettant de faire tourner les turbines des centrales hydroélectriques pour produire de l’électricité.",
  updatedAt: "2026-12-14T23:23:40.804Z"
@@ -5219,7 +5219,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment le relief accidenté de certaines régions du Québec complique la construction des routes entre 1905 et 1960.",
  aspects: [{aspect: "Atouts et contraintes"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_2_a.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_2_b.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_2_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_2_b.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, le relief accidenté de certaines régions du Québec oblige les travailleurs à creuser dans la roche, à niveler le terrain ou à contourner des obstacles, ce qui complique la construction des routes.",
  updatedAt: "2026-12-14T23:25:53.332Z"
@@ -5233,7 +5233,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment le fort débit des rivières favorise le développement de l'industrie de l'aluminium au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Atouts et contraintes"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_3_b.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_3_a.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_3_b.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_3_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, le fort débit des rivières permet de produire beaucoup d’hydroélectricité, nécessaire au fonctionnement des alumineries, ce qui favorise le développement de l’industrie de l’aluminium au Québec.",
  updatedAt: "2026-12-15T01:36:53.676Z"
@@ -5247,7 +5247,7 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment le climat hivernal limite le transport des marchandises sur les cours d'eau du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Atouts et contraintes"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_4_a.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_4_b.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_4_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_4_b.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, le froid hivernal provoque le gel de plusieurs cours d'eau du Québec, ce qui empêche la circulation des bateaux et limite le transport des marchandises.",
  updatedAt: "2026-12-15T01:42:32.555Z"

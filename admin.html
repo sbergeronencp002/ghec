@@ -2253,9 +2253,9 @@ function buildImageMetaMap() {
 }
 
 // Appelé lors du changement de sélection image ; remplit soustitre/auteur/source si vides.
+const DEFAULT_IMAGE_SOURCE = "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026.";
 function autofillImageMeta(sel) {
-  const meta = imageMetaMap[sel.value];
-  if(!meta) return;
+  const meta = imageMetaMap[sel.value] || {};
   const prefix = sel.id.replace(/-ref$/, '');
   const fill = (suffix, val) => {
     if(!val) return;
@@ -2264,7 +2264,11 @@ function autofillImageMeta(sel) {
   };
   fill('-soustitre', meta.soustitre);
   fill('-auteur',    meta.auteur);
-  fill('-source',    meta.source);
+  const source = document.getElementById(prefix + '-source');
+  if(source && (!source.value.trim() || source.value === source.dataset.autoImageSource)) {
+    source.value = sel.value ? (meta.source || DEFAULT_IMAGE_SOURCE) : '';
+    source.dataset.autoImageSource = source.value;
+  }
 }
 
 

@@ -2332,7 +2332,7 @@ function addDoc(type) {
       <div class="field"><label>Sous-titre <span style="font-weight:400;color:var(--ink-3)">(optionnel)</span></label><input type="text" id="doc-${id}-soustitre" placeholder="ex. : Champlain et ses alliés…"></div>
       <div class="field"><label>Texte</label>${richToolbar('doc-'+id+'-texte')}<textarea id="doc-${id}-texte" rows="4" placeholder="Contenu du document…"></textarea></div>
       <div class="field"><label>Auteur</label><input type="text" id="doc-${id}-auteur" placeholder="Prénom Nom, titre…"></div>
-      <div class="field"><label>Source</label><input type="text" id="doc-${id}-source" placeholder="Titre, éditeur, année…"></div>`;
+      <div class="field"><label>Source</label><input type="text" id="doc-${id}-source" autocomplete="off" placeholder="Titre, éditeur, année…"></div>`;
   } else if(type === 'image') {
     div.innerHTML = `
       <div class="block-title">Document image</div>
@@ -2344,7 +2344,7 @@ function addDoc(type) {
       <div class="field"><label>Sous-titre <span style="font-weight:400;color:var(--ink-3)">(optionnel)</span></label><input type="text" id="doc-${id}-soustitre" placeholder="ex. : Carte du territoire en 1763…"></div>
       <div class="field"><label>Image</label>${imageSelect('doc-'+id+'-ref')}</div>
       <div class="field"><label>Auteur</label><input type="text" id="doc-${id}-auteur" placeholder="Prénom Nom, titre…"></div>
-      <div class="field"><label>Source</label><input type="text" id="doc-${id}-source" placeholder="Titre, éditeur, année…"></div>`;
+      <div class="field"><label>Source</label><input type="text" id="doc-${id}-source" autocomplete="off" placeholder="Titre, éditeur, année…"></div>`;
   } else if(type === 'textes-image') {
     div.innerHTML = `
       <div class="block-title">Colonnes texte / image</div>
@@ -2375,7 +2375,7 @@ function addCol(docId, type) {
       <div class="field"><label>Sous-titre <span style="font-weight:400;color:var(--ink-3)">(optionnel)</span></label><input type="text" id="col-${id}-soustitre" placeholder="ex. : Champlain et ses alliés…"></div>
       <div class="field"><label>Texte</label>${richToolbar('col-'+id+'-texte')}<textarea id="col-${id}-texte" rows="3"></textarea></div>
       <div class="field"><label>Auteur</label><input type="text" id="col-${id}-auteur" placeholder="Prénom Nom, titre…"></div>
-      <div class="field"><label>Source</label><input type="text" id="col-${id}-source" placeholder="Titre, éditeur, année…"></div>`;
+      <div class="field"><label>Source</label><input type="text" id="col-${id}-source" autocomplete="off" placeholder="Titre, éditeur, année…"></div>`;
   } else {
     div.innerHTML = `
       <button class="btn-remove" onclick="removeEl('col-${id}')">✕</button>
@@ -2383,7 +2383,7 @@ function addCol(docId, type) {
       <div class="field"><label>Sous-titre <span style="font-weight:400;color:var(--ink-3)">(optionnel)</span></label><input type="text" id="col-${id}-soustitre" placeholder="ex. : Carte du territoire en 1763…"></div>
       <div class="field"><label>Image</label>${imageSelect('col-'+id+'-ref')}</div>
       <div class="field"><label>Auteur</label><input type="text" id="col-${id}-auteur" placeholder="Prénom Nom, titre…"></div>
-      <div class="field"><label>Source</label><input type="text" id="col-${id}-source" placeholder="Titre, éditeur, année…"></div>`;
+      <div class="field"><label>Source</label><input type="text" id="col-${id}-source" autocomplete="off" placeholder="Titre, éditeur, année…"></div>`;
   }
   wrap.appendChild(div);
 }
@@ -2439,7 +2439,7 @@ function convertDoc(id) {
       <div class="field"><label>Sous-titre <span style="font-weight:400;color:var(--ink-3)">(optionnel)</span></label><input type="text" id="doc-${id}-soustitre" placeholder="ex. : Carte du territoire en 1763…" value="${escHtml(soustitre)}"></div>
       <div class="field"><label>Image</label>${imageSelect('doc-'+id+'-ref')}</div>
       <div class="field"><label>Auteur</label><input type="text" id="doc-${id}-auteur" placeholder="Prénom Nom, titre…" value="${escHtml(auteur)}"></div>
-      <div class="field"><label>Source</label><input type="text" id="doc-${id}-source" placeholder="Titre, éditeur, année…" value="${escHtml(source)}"></div>`;
+      <div class="field"><label>Source</label><input type="text" id="doc-${id}-source" autocomplete="off" placeholder="Titre, éditeur, année…" value="${escHtml(source)}"></div>`;
   } else {
     div.innerHTML = `
       <div class="block-title">Document texte</div>
@@ -2451,7 +2451,7 @@ function convertDoc(id) {
       <div class="field"><label>Sous-titre <span style="font-weight:400;color:var(--ink-3)">(optionnel)</span></label><input type="text" id="doc-${id}-soustitre" placeholder="ex. : Champlain et ses alliés…" value="${escHtml(soustitre)}"></div>
       <div class="field"><label>Texte</label>${richToolbar('doc-'+id+'-texte')}<textarea id="doc-${id}-texte" rows="4" placeholder="Contenu du document…"></textarea></div>
       <div class="field"><label>Auteur</label><input type="text" id="doc-${id}-auteur" placeholder="Prénom Nom, titre…" value="${escHtml(auteur)}"></div>
-      <div class="field"><label>Source</label><input type="text" id="doc-${id}-source" placeholder="Titre, éditeur, année…" value="${escHtml(source)}"></div>`;
+      <div class="field"><label>Source</label><input type="text" id="doc-${id}-source" autocomplete="off" placeholder="Titre, éditeur, année…" value="${escHtml(source)}"></div>`;
   }
   refreshImageSelects();
 }

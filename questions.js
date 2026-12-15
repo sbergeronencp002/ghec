@@ -104,7 +104,7 @@ const REGLETTES = {
 "Q103": {oi: "Déterminer des changements", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève détermine le changement."}, {pts: 1, desc: "L'élève détermine plus ou moins le changement."}, {pts: 0, desc: "L'élève ne détermine pas le changement."}]},
 "Q104": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
 "Q105": {oi: "Déterminer des changements", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève détermine le changement."}, {pts: 1, desc: "L'élève détermine plus ou moins le changement."}, {pts: 0, desc: "L'élève ne détermine pas le changement."}]},
-"Q106": {oi: "Caractériser un territoire", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève indique deux caractéristiques."}, {pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
+"Q106": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
 "Q107": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q108": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q109": {oi: "Caractériser un territoire", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève indique une caractéristique."}, {pts: 0, desc: "L'élève n'indique pas de caractéristique."}]},
@@ -720,7 +720,9 @@ const IMAGE_DB = {
 "1960_passe_3_b.jpg": {src: "images/1960_passe_3_b.jpg"},
 "1960_passe_4_a.jpg": {src: "images/1960_passe_4_a.jpg"},
 "1960_passe_4_b.jpg": {src: "images/1960_passe_4_b.jpg"},
-"1645_territoire_1.jpg": {src: "images/1645_territoire_1.jpg"}
+"1645_territoire_1.jpg": {src: "images/1645_territoire_1.jpg"},
+"1645_territoire_2.jpg": {src: "images/1645_territoire_2.jpg"},
+"1645_territoire_3.jpg": {src: "images/1645_territoire_3.jpg"}
 }
 
 const QUESTIONS = [
@@ -2316,14 +2318,14 @@ const QUESTIONS = [
  oi: "Caractériser un territoire",
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
- points: 2,
- soustag: "Caractériser un territoire - 2",
- enonce: "Observe les documents A et B. Nomme deux caractéristiques du climat en Nouvelle-France vers 1645.",
+ points: 1,
+ soustag: "Caractériser un territoire - 1",
+ enonce: "Observe l’illustration. Nomme une caractéristique du climat estival en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "cencives_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "cencives_3.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_territoire_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_territoire_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "En Nouvelle-France vers 1645, les étés sont chauds et les hivers sont froids et neigeux.",
- updatedAt: "2026-11-04T00:39:33.009Z"
+ guide: "En Nouvelle-France vers 1645, les étés sont chauds et les précipitations sont abondantes.",
+ updatedAt: "2026-12-15T21:30:13.723Z"
 },
 {
  id: "Q107",

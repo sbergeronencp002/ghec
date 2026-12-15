@@ -303,7 +303,8 @@ const REGLETTES = {
 "Q302": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q303": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q304": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q305": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
+"Q305": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q306": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]}
 }
 
 const IMAGE_DB = {
@@ -782,7 +783,9 @@ const IMAGE_DB = {
 "1960_passe_2_a.jpg": {src: "images/1960_passe_2_a.jpg"},
 "1960_passe_2_b.jpg": {src: "images/1960_passe_2_b.jpg"},
 "1960_passe_3_a.jpg": {src: "images/1960_passe_3_a.jpg"},
-"1960_passe_3_b.jpg": {src: "images/1960_passe_3_b.jpg"}
+"1960_passe_3_b.jpg": {src: "images/1960_passe_3_b.jpg"},
+"1960_passe_4_a.jpg": {src: "images/1960_passe_4_a.jpg"},
+"1960_passe_4_b.jpg": {src: "images/1960_passe_4_b.jpg"}
 }
 
 const QUESTIONS = [
@@ -5399,5 +5402,23 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 1},
  guide: "Les syndicats utilisent la grève pour faire pression sur les employeurs afin d'améliorer les conditions de travail.",
  updatedAt: "2026-12-15T12:57:21.193Z"
+},
+{
+ id: "Q306",
+ niveau: 6,
+ oi: "Établir des faits",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe les documents A et B. Nomme le type de regroupement qui représente les travailleurs au Québec vers 1950 et encore aujourd'hui.",
+ aspects: [{aspect: "Traces du passé"}],
+ documents: [
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_passe_4_a.jpg", soustitre: "Une assemblée de travailleurs québécois vers 1950", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_passe_4_b.jpg", soustitre: "Une assemblée de travailleurs québécois vers 2020", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+ ],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Le syndicat.",
+ updatedAt: "2026-12-15T13:01:25.716Z"
 }
 ]

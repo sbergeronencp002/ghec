@@ -719,7 +719,8 @@ const IMAGE_DB = {
 "1960_passe_3_a.jpg": {src: "images/1960_passe_3_a.jpg"},
 "1960_passe_3_b.jpg": {src: "images/1960_passe_3_b.jpg"},
 "1960_passe_4_a.jpg": {src: "images/1960_passe_4_a.jpg"},
-"1960_passe_4_b.jpg": {src: "images/1960_passe_4_b.jpg"}
+"1960_passe_4_b.jpg": {src: "images/1960_passe_4_b.jpg"},
+"1645_territoire_1.jpg": {src: "images/1645_territoire_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -2289,10 +2290,10 @@ const QUESTIONS = [
  soustag: "Caractériser un territoire - 1",
  enonce: "Observe l’illustration. Nomme une caractéristique du relief en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "cencives_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_territoire_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Le territoire présente des plaines dans la vallée du Saint-Laurent.",
- updatedAt: "2026-11-03T19:51:13.900Z"
+ guide: "Le relief de la Nouvelle-France vers 1645 est caractérisé par la présence de plaines.",
+ updatedAt: "2026-12-15T21:25:42.415Z"
 },
 {
  id: "Q105",

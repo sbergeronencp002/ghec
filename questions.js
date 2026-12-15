@@ -299,7 +299,8 @@ const REGLETTES = {
 "Q298": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q299": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q300": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
-"Q301": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
+"Q301": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q302": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
 }
 
 const IMAGE_DB = {
@@ -770,7 +771,9 @@ const IMAGE_DB = {
 "1960_atouts_7_a.jpg": {src: "images/1960_atouts_7_a.jpg"},
 "1960_atouts_7_b.jpg": {src: "images/1960_atouts_7_b.jpg"},
 "1960_atouts_8_a.jpg": {src: "images/1960_atouts_8_a.jpg"},
-"1960_atouts_8_b.jpg": {src: "images/1960_atouts_8_b.jpg"}
+"1960_atouts_8_b.jpg": {src: "images/1960_atouts_8_b.jpg"},
+"1960_atouts_9_a.jpg": {src: "images/1960_atouts_9_a.jpg"},
+"1960_atouts_9_b.jpg": {src: "images/1960_atouts_9_b.jpg"}
 }
 
 const QUESTIONS = [
@@ -5325,5 +5328,19 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, les températures chaudes et les précipitations estivales fournissent aux plantes la chaleur et l'eau nécessaires à leur croissance, ce qui favorise la pratique de l'agriculture au Québec.",
  updatedAt: "2026-12-15T03:38:41.570Z"
+},
+{
+ id: "Q302",
+ niveau: 6,
+ oi: "Établir des liens de causalité",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment les hivers longs et froids limitent la pratique de l'agriculture au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Atouts et contraintes"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_9_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_9_b.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Entre 1905 et 1960, les hivers longs et froids empêchent la croissance de nombreuses plantes cultivées pendant plusieurs mois, ce qui réduit la durée de la saison agricole au Québec.",
+ updatedAt: "2026-12-15T03:41:17.876Z"
 }
 ]

@@ -36,7 +36,7 @@
 
     <div class="filter-group">
       <label class="filter-label" for="f-search">Recherche</label>
-      <input type="text" id="f-search" placeholder="Mot-clé…" oninput="debouncedApplyFilters()">
+      <input type="text" id="f-search" placeholder="Mot-clé ou ID (Q190)…" oninput="debouncedApplyFilters()" title="Saisir un mot-clé ou un identifiant exact, par exemple Q190 (tous les niveaux).">
     </div>
 
     <div class="filter-group">
@@ -250,7 +250,7 @@
 <script src="filters.js?v=7"></script>
 <script src="sync-data.js?v=3"></script>
 <script src="main-ui.js?v=1"></script>
-<script src="app.js?v=75"></script>
+<script src="app.js?v=76"></script>
 <script>
   // Charge questions-index.js (~200 Ko, champs grille seulement) pour affichage immédiat.
   // Les données complètes (documents, réponse, guide, réglettes) sont chargées en lazy

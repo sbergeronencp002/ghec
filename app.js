@@ -476,7 +476,15 @@ function getMainFilterValues() {
   };
 }
 
+// Un identifiant complet est une recherche globale, pas un mot-clé partiel.
+function mainSearchId(search) {
+  const match = /^q\s*(\d+)$/i.exec((search || '').trim());
+  return match ? 'Q' + match[1] : '';
+}
+
 function questionMatchesMainFilters(q, f, includeFineFilters = true) {
+  const id = includeFineFilters ? mainSearchId(f.search) : '';
+  if(id) return q.id === id;
   if(f.niveau && String(q.niveau) !== f.niveau) return false;
   if(f.competence && competenceEffective(q) !== f.competence) return false;
   if(f.periode && !questionMatchesSocietyContext(q, f.periode)) return false;
@@ -499,10 +507,11 @@ function updateContextUi(filters) {
     if(filters.aspect) segments.push(selectedFilterLabel('f-aspect'));
     if(filters.oi) segments.push(selectedFilterLabel('f-oi'));
 
-    if(!segments.length) {
+    const searchId = mainSearchId(filters.search);
+    if(searchId || !segments.length) {
       const span = document.createElement('span');
       span.className = 'context-home';
-      span.textContent = 'Toutes les questions';
+      span.textContent = searchId ? 'Recherche par identifiant · tous les niveaux' : 'Toutes les questions';
       nav.appendChild(span);
     } else {
       segments.forEach((label, i) => {
@@ -522,7 +531,7 @@ function updateContextUi(filters) {
 
   const btn = document.getElementById('context-all-btn');
   if(btn) {
-    if(!filters.periode) {
+    if(mainSearchId(filters.search) || !filters.periode) {
       btn.hidden = true;
     } else {
       const contextCount = QUESTIONS.filter(q => questionMatchesMainFilters(q, filters, false)).length;
@@ -549,8 +558,9 @@ function updateActiveFilterChips(filters) {
     ['f-search', 'Recherche', filters.search],
     ['f-utilisation', 'Historique', document.getElementById('f-utilisation')?.value || '']
   ];
+  const searchId = mainSearchId(filters.search);
   fields.forEach(([id, kind, value]) => {
-    if(!value) return;
+    if(!value || (searchId && id !== 'f-search')) return;
     const el = document.getElementById(id);
     const displayValue = id === 'f-search' ? el.value.trim() : selectedFilterLabel(id);
     if(!displayValue) return;
@@ -579,8 +589,10 @@ function updateActiveFilterChips(filters) {
 function applyFilters() {
   const filters = getMainFilterValues();
   const usage = document.getElementById('f-utilisation')?.value || '';
+  const searchId = mainSearchId(filters.search);
+  // Les filtres sélectionnés sont conservés et reprennent effet dès que l’ID est effacé.
   const filtered = QUESTIONS.filter(q => questionMatchesMainFilters(q, filters, true) &&
-    (usage === 'used' ? usedQuestions.has(q.id) : usage === 'unused' ? !usedQuestions.has(q.id) : true));
+    (searchId || (usage === 'used' ? usedQuestions.has(q.id) : usage === 'unused' ? !usedQuestions.has(q.id) : true)));
 
   filtered.sort((a, b) => {
     const ta = a.updatedAt || '';

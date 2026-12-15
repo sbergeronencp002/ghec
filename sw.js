@@ -6,7 +6,7 @@
 // ⚠️ CACHE doit être incrémenté à chaque changement de PRECACHE (cf. GUIDE-TECHNIQUE.md, table
 // « Cache-bust actuel ») — sinon les navigateurs déjà visités gardent l'ancienne liste
 // indéfiniment (self.skipWaiting()/clients.claim() ne rechargent pas les onglets ouverts).
-const CACHE = 'ghec-v42';
+const CACHE = 'ghec-v43';
 const PRECACHE = [
   './sync-data.js?v=3',
   './admin-tools.js?v=1',
@@ -14,7 +14,7 @@ const PRECACHE = [
   './documents-tools.js?v=3',
   './main-ui.js?v=1',
   './style.css?v=41',
-  './app.js?v=75',
+  './app.js?v=76',
   './filters.js?v=7',
 ];
 // Précachés (comme repli hors-ligne) mais TOUJOURS revalidés réseau-first dans le

@@ -150,7 +150,7 @@ Site statique GitHub Pages — aucun backend. Tout tourne dans le navigateur.
 
 ### Cache-bust actuel
 
-`index.html` charge `app.js?v=75`, `style.css?v=41`, `filters.js?v=7`, `oi-config.js?v=1`.
+`main.html` charge `app.js?v=76`, `style.css?v=41`, `filters.js?v=7`, `oi-config.js?v=1`.
 `examen.html` charge `examen-gen.js?v=3`.
 `sw.js` : `CACHE = 'ghec-v38'` (bump 2026-08-12 : ajout de `competences.js` à
 `NETWORK_FIRST_PRECACHE`, absent depuis la mise en place de la section Configuration —
@@ -458,7 +458,7 @@ Le 19 novembre 2026, pied de page discret dans les cahiers DOCX composés unique
 ## Audit du 30 novembre 2026 — fiabilisation
 - Worker : lecture des littéraux via `worker/parse-bank.mjs`, sans évaluation dynamique ; contrôles de taille, de structure et de format image.
 - GitHub Actions : dépendances du fallback incluses, file d’attente étendue et workflow de vérification en lecture seule.
-- Cache `ghec-v42` : suppression limitée aux anciens caches GHEC; sync-data.js revalidé réseau en premier.
+- Cache `ghec-v43` : suppression limitée aux anciens caches GHEC; sync-data.js revalidé réseau en premier.
 - Examens : requêtes bornées et version `docx-examen.js?v=2` ; Admin : messages d’erreur textuels ; Documents : limite d’import et formats cibles contrôlés.
 - Les secrets, la banque, les images et les interfaces restent inchangés. L’authentification institutionnelle nécessite un chantier distinct.
 
@@ -466,3 +466,5 @@ Le 19 novembre 2026, pied de page discret dans les cahiers DOCX composés unique
 
 
 15 décembre 2026 — Publication atomique : la banque et l’index sont écrits ensemble dans un commit Git par le Worker et les pages d’édition. Le déplacement de main sans force refuse les conflits; la mutation est réappliquée sur la version récente. Le fallback Actions rejoue aussi la mutation en cas de push rejeté. Le contrôle de cohérence demeure strict.
+
+15 décembre 2026 — Main : recherche globale par identifiant exact (Q190, q190, Q 190). Les filtres et l’historique restent sélectionnés mais sont temporairement ignorés pour un ID complet; la recherche textuelle garde son fonctionnement.

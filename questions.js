@@ -5204,7 +5204,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Atouts et contraintes"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_1_a.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_1_b.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Les dénivellations du territoire favorisent l'écoulement rapide de l'eau des rivières. Ce mouvement de l'eau fait tourner les turbines des centrales hydroélectriques, ce qui permet de produire de l'électricité.",
+ guide: "Entre 1905 et 1960, les dénivellations du territoire québécois accélèrent l’écoulement des rivières, permettant de faire tourner les turbines des centrales hydroélectriques pour produire de l’électricité.",
  updatedAt: "2026-12-14T23:23:40.804Z"
 },
 {

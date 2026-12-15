@@ -5218,7 +5218,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Atouts et contraintes"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_2_a.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_2_b.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Le relief accidenté de certaines régions du Québec présente des montagnes, des pentes et des obstacles rocheux. Pour construire des routes, les travailleurs doivent donc creuser dans la roche, niveler le terrain ou contourner les obstacles, ce qui rend les travaux plus difficiles.",
+ guide: "Entre 1905 et 1960, le relief accidenté de certaines régions du Québec oblige les travailleurs à creuser dans la roche, à niveler le terrain ou à contourner des obstacles, ce qui complique la construction des routes.",
  updatedAt: "2026-12-14T23:25:53.332Z"
 },
 {

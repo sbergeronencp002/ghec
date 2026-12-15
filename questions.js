@@ -4007,10 +4007,10 @@ const QUESTIONS = [
  soustag: "Situer 2 éléments dans l'espace",
  enonce: "Observe la carte. Indique les lettres correspondant aux frontières terrestres du Québec entre 1905 et 1960.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_terrestres_1.jpg", source: "Carte du Québec. Adaptée d’après d-maps.com."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_territoire_frontieres_terrestres_1.jpg", source: "Carte du Canada. Adaptée d’après d-maps.com."}]}],
  reponse: {type: "situer-dans-lespace", elements: ["Ontario", "Nouveau-Brunswick"]},
  guide: {type: "grille", entetes: ["Ontario", "Nouveau-Brunswick"], rangees: [["A", "C"]]},
- updatedAt: "2026-12-11T17:02:08.620Z"
+ updatedAt: "2026-12-15T01:47:16.276Z"
 },
 {
  id: "Q216",
@@ -4412,7 +4412,10 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique comment l'électrification des fermes contribue à améliorer la productivité agricole au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Activités économiques"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_ferme_laitiere_1.jpg", soustitre: "La traite des vaches dans une ferme québécoise vers 1905", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_ferme_laitiere_2.jpg", soustitre: "La traite des vaches dans une ferme québécoise vers 1950", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_ferme_laitiere_1.jpg", soustitre: "La traite des vaches dans une ferme québécoise vers 1905", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_ferme_laitiere_2.jpg", soustitre: "La traite des vaches dans une ferme québécoise vers 1950", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+ ],
  reponse: {type: "lignes", nombre: 3},
  guide: "L'électrification des fermes permet aux agriculteurs d'utiliser des équipements électriques ce qui améliore leur productivité.",
  updatedAt: "2026-12-10T21:02:12.393Z"
@@ -4841,7 +4844,10 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique pourquoi les travailleurs se regroupent en syndicats au Québec entre 1905 et 1960.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_2.jpg", soustitre: "Une assemblée syndicale au Québec vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usine_1.jpg", soustitre: "Des ouvriers dans une manufacture québécoise vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [
+  {type: "textes", cols: [{titre: "Document A", ref: "1960_syndicat_2.jpg", soustitre: "Une assemblée syndicale au Québec vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1960_travail_usine_1.jpg", soustitre: "Des ouvriers dans une manufacture québécoise vers 1930", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+ ],
  reponse: {type: "lignes", nombre: 3},
  guide: "Entre 1905 et 1960, les travailleurs se regroupent en syndicats parce qu'ils souhaitent défendre leurs intérêts et obtenir de meilleures conditions de travail. En s'unissant, ils peuvent faire davantage pression sur les employeurs pour obtenir des améliorations.",
  updatedAt: "2026-12-11T15:57:25.422Z"

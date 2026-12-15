@@ -293,7 +293,8 @@ const REGLETTES = {
 "Q292": {oi: "Mettre en relation des faits", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève met en relation tous les faits. (3 sur 3)"}, {pts: 1, desc: "L'élève met en relation les faits. (2 sur 3)"}, {pts: 0, desc: "L'élève ne met pas suffisamment en relation les faits. (1 ou 0 sur 3)"}]},
 "Q293": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
 "Q294": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
-"Q295": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
+"Q295": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q296": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]}
 }
 
 const IMAGE_DB = {
@@ -752,7 +753,9 @@ const IMAGE_DB = {
 "1960_atouts_1_a.jpg": {src: "images/1960_atouts_1_a.jpg"},
 "1960_atouts_1_b.jpg": {src: "images/1960_atouts_1_b.jpg"},
 "1960_atouts_2_a.jpg": {src: "images/1960_atouts_2_a.jpg"},
-"1960_atouts_2_b.jpg": {src: "images/1960_atouts_2_b.jpg"}
+"1960_atouts_2_b.jpg": {src: "images/1960_atouts_2_b.jpg"},
+"1960_atouts_3_b.jpg": {src: "images/1960_atouts_3_b.jpg"},
+"1960_atouts_3_a.jpg": {src: "images/1960_atouts_3_a.jpg"}
 }
 
 const QUESTIONS = [
@@ -5217,5 +5220,19 @@ const QUESTIONS = [
  reponse: {type: "lignes", nombre: 3},
  guide: "Le relief accidenté de certaines régions du Québec présente des montagnes, des pentes et des obstacles rocheux. Pour construire des routes, les travailleurs doivent donc creuser dans la roche, niveler le terrain ou contourner les obstacles, ce qui rend les travaux plus difficiles.",
  updatedAt: "2026-12-14T23:25:53.332Z"
+},
+{
+ id: "Q296",
+ niveau: 6,
+ oi: "Établir des liens de causalité",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment le fort débit des rivières favorise le développement de l'industrie de l'aluminium au Québec entre 1905 et 1960.",
+ aspects: [{aspect: "Atouts et contraintes"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1960_atouts_3_b.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1960_atouts_3_a.jpg", source: "Reconstitution historique à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "Entre 1905 et 1960, le fort débit des rivières permet de produire beaucoup d’hydroélectricité, nécessaire au fonctionnement des alumineries, ce qui favorise le développement de l’industrie de l’aluminium au Québec.",
+ updatedAt: "2026-12-15T01:36:53.676Z"
 }
 ]

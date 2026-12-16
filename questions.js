@@ -3587,7 +3587,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Politique"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "compagnies_100_5.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "compagnies_100_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "La Compagnie des Cent-Associés fait venir des colons parce que le roi lui impose l’obligation de peupler la colonie en échange du monopole du commerce des fourrures.",
+ guide: "La Compagnie des Cent-Associés fait venir des colons pour respecter son obligation de peupler la Nouvelle-France.",
  updatedAt: "2026-10-26T16:35:18.674Z"
 },
 {

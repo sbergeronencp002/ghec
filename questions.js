@@ -5378,10 +5378,10 @@ const QUESTIONS = [
 },
 {
  id: "Q307",
- niveau: 3,
+ niveau: 4,
  oi: "Situer dans l'espace",
  competence: "Lire l'organisation du territoire",
- periodes: ["La société iroquoienne vers 1500"],
+ periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Situer 1 élément dans l'espace",
  enonce: "Observe la carte. Indique la lettre qui correspond à la région des Grands Lacs.",
@@ -5389,6 +5389,6 @@ const QUESTIONS = [
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1500_territoire_iro_f.jpg", source: "Carte de l'Amérique du Nord. Adaptée d'après d-maps.com."}]}],
  reponse: {type: "tableau_2col"},
  guide: "A.",
- updatedAt: "2026-12-16T18:43:43.127Z"
+ updatedAt: "2026-12-16T20:30:43.589Z"
 }
 ]

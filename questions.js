@@ -3054,7 +3054,7 @@ const QUESTIONS = [
  soustag: "Établir 1 fait - 1",
  enonce: "Observe le diagramme. Indique le nombre approximatif de colons français qui habitent en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Population"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_population_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_population_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026.", soustitre: "La population approximative de la Nouvelle-France vers 1645"}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Environ 600 colons français habitent en Nouvelle-France vers 1645.",
  updatedAt: "2026-11-20T14:59:10.839Z"

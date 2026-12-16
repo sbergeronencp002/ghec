@@ -125,7 +125,7 @@ const REGLETTES = {
 "Q124": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q125": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q126": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q127": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
+"Q127": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q128": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q129": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q130": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
@@ -724,7 +724,9 @@ const IMAGE_DB = {
 "1645_territoire_2.jpg": {src: "images/1645_territoire_2.jpg"},
 "1645_territoire_3.jpg": {src: "images/1645_territoire_3.jpg"},
 "1645_atouts_1_a.jpg": {src: "images/1645_atouts_1_a.jpg"},
-"1645_atouts_1_b.jpg": {src: "images/1645_atouts_1_b.jpg"}
+"1645_atouts_1_b.jpg": {src: "images/1645_atouts_1_b.jpg"},
+"1645_atouts_2_b.jpg": {src: "images/1645_atouts_2_b.jpg"},
+"1645_atouts_2_a.jpg": {src: "images/1645_atouts_2_a.jpg"}
 }
 
 const QUESTIONS = [
@@ -2635,17 +2637,16 @@ const QUESTIONS = [
 {
  id: "Q127",
  niveau: 4,
- oi: "Établir des faits",
+ oi: "Établir des liens de causalité",
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
- points: 1,
- soustag: "Établir 1 fait - 1",
- enonce: "Observe l’illustration. Nomme une forme d’art pratiquée par les habitants français en Nouvelle-France vers 1645.",
- aspects: [{aspect: "Culture"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "forme_arts_3.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
- reponse: {type: "lignes", nombre: 1},
- guide: "La peinture est une forme d’art pratiquée par les habitants français en Nouvelle-France vers 1645.",
- updatedAt: "2026-11-03T20:39:33.713Z"
+ points: 2,
+ enonce: "Observe les documents A et B. Explique comment le climat hivernal limite les déplacements terrestres en Nouvelle-France vers 1645.",
+ aspects: [{aspect: "Atouts et contraintes"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_atouts_2_b.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_atouts_2_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 3},
+ guide: "En Nouvelle-France vers 1645, les abondantes précipitations de neige en hiver entraînent une accumulation de neige sur les chemins, ce qui rend les déplacements terrestres plus difficiles.",
+ updatedAt: "2026-12-16T01:16:56.188Z"
 },
 {
  id: "Q128",

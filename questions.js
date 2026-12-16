@@ -3215,7 +3215,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Culture"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_peinture_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "Les peintures représentent notamment des sujets religieux en Nouvelle-France vers 1645.",
+ guide: "La peinture est une forme d’art pratiquée en Nouvelle-France vers 1645.",
  updatedAt: "2026-11-20T15:05:39.172Z"
 },
 {

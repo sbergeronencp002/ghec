@@ -740,7 +740,8 @@ const IMAGE_DB = {
 "1645_forets_1.jpg": {src: "images/1645_forets_1.jpg"},
 "1645_peche_1.jpg": {src: "images/1645_peche_1.jpg"},
 "1645_chasse_1.jpg": {src: "images/1645_chasse_1.jpg"},
-"1645_compagnie_cent-associes.jpg": {src: "images/1645_compagnie_cent-associes.jpg"}
+"1645_compagnie_cent-associes.jpg": {src: "images/1645_compagnie_cent-associes.jpg"},
+"1645_activites_economiques_1.jpg": {src: "images/1645_activites_economiques_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -3361,12 +3362,12 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Observe l'illustration. Explique comment les cours d’eau favorisent le commerce des fourrures en Nouvelle-France vers 1645.",
- aspects: [{aspect: "Atouts et contraintes"}],
- documents: [{type: "textes", cols: [{titre: "Document B", ref: "1645_coureurs_des_bois_4.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ enonce: "Observe l'illustration. Nomme la principale activité économique pratiquée en Nouvelle-France vers 1645,",
+ aspects: [{aspect: "Activités économiques"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_activites_economiques_1.jpg", soustitre: "Répartition des activités économiques en Nouvelle-France vers 1645", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Les cours d'eau favorisent le commerce des fourrures, car ils permettent aux Français et aux Autochtones de se déplacer en canot pour transporter et échanger des fourrures et des marchandises.",
- updatedAt: "2026-11-20T02:10:40.245Z"
+ guide: "Le commerce des fourrures est la principale activité économique pratiquée en Nouvelle-France vers 1645.",
+ updatedAt: "2026-12-16T19:08:43.479Z"
 },
 {
  id: "Q174",

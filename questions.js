@@ -733,7 +733,8 @@ const IMAGE_DB = {
 "1645_atouts_4_b.jpg": {src: "images/1645_atouts_4_b.jpg"},
 "1645_habillement_3.jpg": {src: "images/1645_habillement_3.jpg"},
 "1645_habillement_2.jpg": {src: "images/1645_habillement_2.jpg"},
-"1645_postes_traite_3.jpg": {src: "images/1645_postes_traite_3.jpg"}
+"1645_postes_traite_3.jpg": {src: "images/1645_postes_traite_3.jpg"},
+"1645_architecture_3.jpg": {src: "images/1645_architecture_3.jpg"}
 }
 
 const QUESTIONS = [
@@ -3081,12 +3082,12 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Explique pourquoi les colons français doivent adapter leurs bâtiments à l’hiver de la Nouvelle-France vers 1645.",
+ enonce: "Observe les documents A et B. Explique comment les habitations des colons français sont adaptées aux conditions hivernales de la Nouvelle-France vers 1645.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_architecture_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_architecture_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_architecture_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Les colons français doivent adapter leurs bâtiments, car les hivers froids et neigeux exigent des habitations qui protègent les occupants du froid et des intempéries.",
- updatedAt: "2026-11-20T15:13:47.055Z"
+ guide: "Les habitations possèdent un toit incliné pour faciliter l’évacuation de la neige et un foyer pour se protéger du froid.",
+ updatedAt: "2026-12-16T02:27:43.184Z"
 },
 {
  id: "Q156",

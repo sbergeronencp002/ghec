@@ -2945,9 +2945,9 @@ const QUESTIONS = [
   {type: "textes", cols: [{titre: "Document B", ref: "fondation_quebec_1608.jpg", soustitre: "Fondation de Québec", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
   {type: "textes", cols: [{titre: "Document C", ref: "fondation_montreal.jpg", soustitre: "Fondation de Montréal", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
- reponse: {type: "mettre-en-relation", elements: ["Laviolette", "Maisonneuve", "Samuel de Champlain"]},
- guide: {type: "grille", entetes: ["Laviolette", "Maisonneuve", "Samuel de Champlain"], rangees: [["A", "C", "B"]]},
- updatedAt: "2026-10-26T14:15:48.460Z"
+ reponse: {type: "mettre-en-relation", elements: ["Laviolette", "Maisonneuve et Jeanne Mance", "Samuel de Champlain"]},
+ guide: {type: "grille", entetes: ["Laviolette", "Maisonneuve et Jeanne Mance", "Samuel de Champlain"], rangees: [["A", "C", "B"]]},
+ updatedAt: "2026-12-16T02:19:41.645Z"
 },
 {
  id: "Q147",

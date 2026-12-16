@@ -730,7 +730,9 @@ const IMAGE_DB = {
 "1645_territoire_4.jpg": {src: "images/1645_territoire_4.jpg"},
 "1645_atouts_3_a.jpg": {src: "images/1645_atouts_3_a.jpg"},
 "1645_atouts_4_a.jpg": {src: "images/1645_atouts_4_a.jpg"},
-"1645_atouts_4_b.jpg": {src: "images/1645_atouts_4_b.jpg"}
+"1645_atouts_4_b.jpg": {src: "images/1645_atouts_4_b.jpg"},
+"1645_habillement_3.jpg": {src: "images/1645_habillement_3.jpg"},
+"1645_habillement_2.jpg": {src: "images/1645_habillement_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -2659,12 +2661,12 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Observe l’illustration. Explique comment les colons français adaptent leur habillement aux conditions de vie en Nouvelle-France vers 1645.",
+ enonce: "Observe les documents A et B. Explique comment les colons français adaptent leur habillement aux conditions de vie en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "habillement_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_habillement_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_habillement_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Les colons français portent des vêtements chauds, notamment en fourrure, pour se protéger du froid hivernal.",
- updatedAt: "2026-11-03T20:46:59.464Z"
+ updatedAt: "2026-12-16T02:07:59.357Z"
 },
 {
  id: "Q129",

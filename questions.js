@@ -749,7 +749,11 @@ const IMAGE_DB = {
 "1645_peuplement_1.jpg": {src: "images/1645_peuplement_1.jpg"},
 "1645_peuplement_2.jpg": {src: "images/1645_peuplement_2.jpg"},
 "1645_champlain_lac_champlain.jpg": {src: "images/1645_champlain_lac_champlain.jpg"},
-"1645_champlain_st-laurent.jpg": {src: "images/1645_champlain_st-laurent.jpg"}
+"1645_champlain_st-laurent.jpg": {src: "images/1645_champlain_st-laurent.jpg"},
+"1645_etablissements_1_tr.jpg": {src: "images/1645_etablissements_1_tr.jpg"},
+"1645_etablissements_1_ta.jpg": {src: "images/1645_etablissements_1_ta.jpg"},
+"1645_etablissements_1_qc.jpg": {src: "images/1645_etablissements_1_qc.jpg"},
+"1645_etablissements_1_vm.jpg": {src: "images/1645_etablissements_1_vm.jpg"}
 }
 
 const QUESTIONS = [
@@ -2873,14 +2877,14 @@ const QUESTIONS = [
  enonce: "Les documents A à D présentent des événements liés à la colonisation de la Nouvelle-France. Place-les en ordre chronologique, du plus ancien au plus récent.",
  aspects: [{aspect: "Personnages"}],
  documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "fondation_trois_rivieres.jpg", soustitre: "Fondation de Trois-Rivières par Laviolette", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "fondation_tadoussac.jpg", soustitre: "Fondation de Tadoussac par de Tonnetuit", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document C", ref: "fondation_quebec_1608.jpg", soustitre: "Fondation de Québec par Champlain", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document D", ref: "fondation_montreal.jpg", soustitre: "Fondation de Montréal par Maisonneuve", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+  {type: "textes", cols: [{titre: "Document A", ref: "1645_etablissements_1_tr.jpg", soustitre: "Fondation de Trois-Rivières", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1645_etablissements_1_ta.jpg", soustitre: "Fondation de Tadoussac", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document C", ref: "1645_etablissements_1_qc.jpg", soustitre: "Fondation de Québec", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document D", ref: "1645_etablissements_1_vm.jpg", soustitre: "Fondation de Ville-Marie (Montréal)", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
  reponse: {type: "image", ref: "ligne_bcad.png"},
  guide: "B - C - A - D",
- updatedAt: "2026-11-04T00:39:51.654Z"
+ updatedAt: "2026-12-16T21:40:07.232Z"
 },
 {
  id: "Q142",

@@ -305,7 +305,8 @@ const REGLETTES = {
 "Q304": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q305": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q306": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q307": {oi: "Situer dans l'espace", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe le fait dans l'espace."}, {pts: 0, desc: "L'élève ne situe pas le fait dans l'espace."}]}
+"Q307": {oi: "Situer dans l'espace", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe le fait dans l'espace."}, {pts: 0, desc: "L'élève ne situe pas le fait dans l'espace."}]},
+"Q308": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]}
 }
 
 const IMAGE_DB = {
@@ -745,7 +746,8 @@ const IMAGE_DB = {
 "1645_territoire_avant_1.jpg": {src: "images/1645_territoire_avant_1.jpg"},
 "1645_territoire_apres_1.jpg": {src: "images/1645_territoire_apres_1.jpg"},
 "1645_peuplement_1.jpg": {src: "images/1645_peuplement_1.jpg"},
-"1645_peuplement_2.jpg": {src: "images/1645_peuplement_2.jpg"}
+"1645_peuplement_2.jpg": {src: "images/1645_peuplement_2.jpg"},
+"1645_champlain_lac_champlain.jpg": {src: "images/1645_champlain_lac_champlain.jpg"}
 }
 
 const QUESTIONS = [
@@ -5390,5 +5392,20 @@ const QUESTIONS = [
  reponse: {type: "tableau_2col"},
  guide: "A.",
  updatedAt: "2026-12-16T20:30:43.589Z"
+},
+{
+ id: "Q308",
+ niveau: 4,
+ oi: "Situer dans le temps",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société française en Nouvelle-France vers 1645"],
+ points: 1,
+ soustag: "Situer sur une ligne du temps",
+ enonce: "Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
+ aspects: [{aspect: "Personnages"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_champlain_lac_champlain.jpg", soustitre: "L’exploration du lac Champlain", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "image", ref: "ligne_1600-1700.png"},
+ guide: "A - 1609",
+ updatedAt: "2026-12-16T21:28:14.082Z"
 }
 ]

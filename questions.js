@@ -3509,12 +3509,12 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "bserve l’illustration. Nomme le groupe qui enseigne, évangélise et soigne en Nouvelle-France vers 1645.",
+ enonce: "Observe l’illustration. Nomme le groupe qui enseigne, évangélise et soigne en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Personnages"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_groupe_2.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "Les religieux enseignent, évangélisent et soignent la population.",
- updatedAt: "2026-12-16T22:27:49.222Z"
+ guide: "Les religieux enseignent, évangélisent et soignent les populations françaises et autochtones.",
+ updatedAt: "2026-12-16T22:29:19.101Z"
 },
 {
  id: "Q183",

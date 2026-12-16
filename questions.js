@@ -3675,7 +3675,7 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Explique pourquoi les terres des seigneuries sont souvent disposées en bandes le long du fleuve Saint-Laurent en Nouvelle-France vers 1645.",
+ enonce: "Observe les documents A et B. Explique pourquoi les terres seigneuriales sont aménagées en bandes le long du Saint-Laurent vers 1645.",
  aspects: [{aspect: "Territoire"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_regime_seigneurial_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
  reponse: {type: "lignes", nombre: 3},

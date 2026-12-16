@@ -2466,7 +2466,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Territoire"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "territoire_1645_ressources_3.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Le territoire possède des ressources animales comme les castors.\nLe territoire possède des forêts importantes.",
+ guide: "Les ressources naturelles en Nouvelle-France vers 1645 sont abondantes.",
  updatedAt: "2026-11-04T14:41:57.139Z"
 },
 {

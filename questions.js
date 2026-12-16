@@ -726,7 +726,8 @@ const IMAGE_DB = {
 "1645_atouts_1_a.jpg": {src: "images/1645_atouts_1_a.jpg"},
 "1645_atouts_1_b.jpg": {src: "images/1645_atouts_1_b.jpg"},
 "1645_atouts_2_b.jpg": {src: "images/1645_atouts_2_b.jpg"},
-"1645_atouts_2_a.jpg": {src: "images/1645_atouts_2_a.jpg"}
+"1645_atouts_2_a.jpg": {src: "images/1645_atouts_2_a.jpg"},
+"1645_territoire_4.jpg": {src: "images/1645_territoire_4.jpg"}
 }
 
 const QUESTIONS = [
@@ -2369,10 +2370,10 @@ const QUESTIONS = [
  soustag: "Caractériser un territoire - 1",
  enonce: "Observe l’illustration. Nomme une caractéristique de l’hydrographie en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "voies_communication_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_territoire_4.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Le territoire possède de nombreux cours d’eau.",
- updatedAt: "2026-11-03T19:52:02.870Z"
+ updatedAt: "2026-12-16T01:25:30.163Z"
 },
 {
  id: "Q110",

@@ -3253,7 +3253,7 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "Observe l'illustration. Nomme le moyen d'échange utilisé par les Français et les Autochtones dans le commerce des fourrures en Nouvelle-France vers 1645.",
+ enonce: "Observe l’illustration. Nomme le moyen d’échange utilisé par les Français et les Autochtones lors de la traite des fourrures vers 1645.",
  aspects: [{aspect: "Activités économiques"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_coureurs_des_bois_3.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},

@@ -3211,7 +3211,7 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "Observe l’illustration. Nomme un sujet représenté dans les peintures en Nouvelle-France vers 1645.",
+ enonce: "Observe l’illustration. Nomme une forme d’art pratiquée par les habitants français en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Culture"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_peinture_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},

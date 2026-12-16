@@ -3917,7 +3917,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Politique"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_compagnies_monopole_a.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_compagnies_obligation_a.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Le roi de France confie l'administration de la Nouvelle-France à une compagnie afin qu'elle favorise le peuplement de la colonie et organise le commerce des fourrures.",
+ guide: "Le roi de France confie l’administration de la colonie à une compagnie afin d’assurer son peuplement et son développement sans en assumer directement les coûts.",
  updatedAt: "2026-11-20T16:31:33.646Z"
 },
 {

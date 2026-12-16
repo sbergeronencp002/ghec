@@ -753,7 +753,10 @@ const IMAGE_DB = {
 "1645_etablissements_1_tr.jpg": {src: "images/1645_etablissements_1_tr.jpg"},
 "1645_etablissements_1_ta.jpg": {src: "images/1645_etablissements_1_ta.jpg"},
 "1645_etablissements_1_qc.jpg": {src: "images/1645_etablissements_1_qc.jpg"},
-"1645_etablissements_1_vm.jpg": {src: "images/1645_etablissements_1_vm.jpg"}
+"1645_etablissements_1_vm.jpg": {src: "images/1645_etablissements_1_vm.jpg"},
+"1645_portrait_2.jpg": {src: "images/1645_portrait_2.jpg"},
+"1645_portrait_1.jpg": {src: "images/1645_portrait_1.jpg"},
+"1645_portrait_3.jpg": {src: "images/1645_portrait_3.jpg"}
 }
 
 const QUESTIONS = [
@@ -2954,16 +2957,16 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
  soustag: "Mettre en relation des faits - 3",
- enonce: "Les documents A à C présentent des établissements de la Nouvelle-France. Associe chaque document au fondateur de l’établissement représenté.",
+ enonce: "Les documents A à C présentent les fondateurs des premiers établissements en Nouvelle-France. Associe chaque fondateur à l’établissement qu’il a fondé.",
  aspects: [{aspect: "Personnages"}],
  documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "fondation_trois_rivieres.jpg", soustitre: "Fondation de Trois-Rivières", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "fondation_quebec_1608.jpg", soustitre: "Fondation de Québec", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document C", ref: "fondation_montreal.jpg", soustitre: "Fondation de Montréal", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+  {type: "textes", cols: [{titre: "Document A", ref: "1645_portrait_2.jpg", soustitre: "Portrait du Sieur de Laviolette", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1645_portrait_1.jpg", soustitre: "Portrait de Samuel de Champlain", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document C", ref: "1645_portrait_3.jpg", soustitre: "Portrait de Maisonneuve et de Jeanne Mance", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
- reponse: {type: "mettre-en-relation", elements: ["Laviolette", "Maisonneuve et Jeanne Mance", "Samuel de Champlain"]},
- guide: {type: "grille", entetes: ["Laviolette", "Maisonneuve et Jeanne Mance", "Samuel de Champlain"], rangees: [["A", "C", "B"]]},
- updatedAt: "2026-12-16T02:19:41.645Z"
+ reponse: {type: "mettre-en-relation", elements: ["Trois-Rivières", "Ville-Marie (Montréal)", "Québec"]},
+ guide: {type: "grille", entetes: ["Trois-Rivières", "Ville-Marie (Montréal)", "Québec"], rangees: [["A", "C", "B"]]},
+ updatedAt: "2026-12-16T21:47:35.674Z"
 },
 {
  id: "Q147",

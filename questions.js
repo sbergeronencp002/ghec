@@ -3582,7 +3582,7 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Explique pourquoi la Compagnie des Cent-Associés fait venir des colons en Nouvelle-France.",
+ enonce: "Observe les documents A et B. Explique pourquoi la Compagnie des Cent-Associés fait venir des colons en Nouvelle-France.",
  aspects: [{aspect: "Politique"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "compagnies_100_5.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "compagnies_100_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},

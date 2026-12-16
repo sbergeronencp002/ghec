@@ -736,7 +736,9 @@ const IMAGE_DB = {
 "1645_postes_traite_3.jpg": {src: "images/1645_postes_traite_3.jpg"},
 "1645_architecture_3.jpg": {src: "images/1645_architecture_3.jpg"},
 "1645_coureurs_des_bois_5.jpg": {src: "images/1645_coureurs_des_bois_5.jpg"},
-"1645_forets_1.jpg": {src: "images/1645_forets_1.jpg"}
+"1645_forets_1.jpg": {src: "images/1645_forets_1.jpg"},
+"1645_peche_1.jpg": {src: "images/1645_peche_1.jpg"},
+"1645_chasse_1.jpg": {src: "images/1645_chasse_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -3264,12 +3266,12 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Observe l'illustration. Explique comment la chasse et la pêche contribuent à l’alimentation des colons français en Nouvelle-France vers 1645.",
+ enonce: "Observe les documents A et B. Explique comment la chasse et la pêche contribuent à l’alimentation des colons français en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Vie quotidienne"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_alimentation_b.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_peche_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_chasse_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "La chasse et la pêche contribuent à l’alimentation des colons français, car elles leur permettent d’obtenir du gibier et du poisson pour se nourrir.",
- updatedAt: "2026-11-20T15:25:30.528Z"
+ guide: "La chasse et la pêche permettent aux colons français de compléter leur alimentation avec de la viande et du poisson.",
+ updatedAt: "2026-12-16T12:04:28.658Z"
 },
 {
  id: "Q168",

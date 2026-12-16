@@ -2503,16 +2503,12 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "Observe les illustrations. Nomme un site historique du Québec qui conserve des traces de la Nouvelle-France.",
+ enonce: "Observe l'illustration. Nomme un site historique de la ville de Québec qui conserve des traces de la Nouvelle-France.",
  aspects: [{aspect: "Traces du passé"}],
- documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "1645_traces_passe_3.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "1645_traces_passe_4.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document C", ref: "1645_traces_passe_5.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
- ],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_traces_passe_5.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "La place Royale, à Québec, est un site historique qui conserve des traces de la Nouvelle-France ou le e monastère des Ursulines, à Québec, est un site historique qui conserve des traces de la Nouvelle-France ou les fortifications coloniales, à Québec, sont un site historieque qui conserve des traces de la Nouvelle-France.",
- updatedAt: "2026-11-04T00:53:08.688Z"
+ guide: "Les fortifications coloniales à Québec sont un site historique qui conserve des traces de la Nouvelle-France.",
+ updatedAt: "2026-12-16T19:17:21.949Z"
 },
 {
  id: "Q118",

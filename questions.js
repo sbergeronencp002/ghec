@@ -2414,7 +2414,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Atouts et contraintes"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "rapides_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "rapides_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Les rapides compliquent le transport des marchandises, car ils rendent la navigation difficile et obligent parfois les voyageurs à effectuer un portage pour les contourner.",
+ guide: "Les rapides limitent le transport des marchandises, car ils rendent la navigation difficile et obligent parfois les voyageurs à effectuer un portage pour les contourner.",
  updatedAt: "2026-11-03T16:21:33.949Z"
 },
 {

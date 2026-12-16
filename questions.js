@@ -3511,7 +3511,7 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "Nomme la compagnie chargée par le roi de France pour administrer la colonie vers 1645.",
+ enonce: "Nomme la compagnie à laquelle le roi de France confie l’administration de la Nouvelle-France vers 1645.",
  aspects: [{aspect: "Politique"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "compagnies_100_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},

@@ -743,7 +743,9 @@ const IMAGE_DB = {
 "1645_compagnie_cent-associes.jpg": {src: "images/1645_compagnie_cent-associes.jpg"},
 "1645_activites_economiques_1.jpg": {src: "images/1645_activites_economiques_1.jpg"},
 "1645_territoire_avant_1.jpg": {src: "images/1645_territoire_avant_1.jpg"},
-"1645_territoire_apres_1.jpg": {src: "images/1645_territoire_apres_1.jpg"}
+"1645_territoire_apres_1.jpg": {src: "images/1645_territoire_apres_1.jpg"},
+"1645_peuplement_1.jpg": {src: "images/1645_peuplement_1.jpg"},
+"1645_peuplement_2.jpg": {src: "images/1645_peuplement_2.jpg"}
 }
 
 const QUESTIONS = [
@@ -3583,12 +3585,12 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Observe les documents A et B. Explique pourquoi la Compagnie des Cent-Associés fait venir des colons en Nouvelle-France.",
+ enonce: "Observe les documents A et B. Explique pourquoi la Compagnie des Cent-Associés fait venir des colons en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "compagnies_100_5.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "compagnies_100_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_peuplement_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_peuplement_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "La Compagnie des Cent-Associés fait venir des colons pour respecter son obligation de peupler la Nouvelle-France.",
- updatedAt: "2026-10-26T16:35:18.674Z"
+ updatedAt: "2026-12-16T20:25:00.444Z"
 },
 {
  id: "Q189",

@@ -3720,7 +3720,7 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "À l'aide du document A, nomme un mammifère à fourrure recherché par les Français.",
+ enonce: "Observe l'illustration.  Nomme un mammifère à fourrure recherché par les Français.",
  aspects: [{aspect: "Activités économiques"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "commerce_fourures_3.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},

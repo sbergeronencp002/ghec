@@ -3131,7 +3131,7 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
  enonce: "Observe l'illustration. Explique comment les colons français adaptent leurs déplacements aux conditions hivernales en Nouvelle-France vers 1645.",
- aspects: [{aspect: "Atouts et contraintes"}],
+ aspects: [{aspect: "Transport"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_coureurs_des_bois_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "Les colons utilisent des raquettes, car elles les empêchent de trop s'enfoncer dans la neige.\nLes colons se déplacent en traîneau, car celui-ci peut glisser sur la neige.\nLes colons utilisent des raquettes pour marcher plus facilement sur les terrains enneigés.",

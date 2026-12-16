@@ -727,7 +727,8 @@ const IMAGE_DB = {
 "1645_atouts_1_b.jpg": {src: "images/1645_atouts_1_b.jpg"},
 "1645_atouts_2_b.jpg": {src: "images/1645_atouts_2_b.jpg"},
 "1645_atouts_2_a.jpg": {src: "images/1645_atouts_2_a.jpg"},
-"1645_territoire_4.jpg": {src: "images/1645_territoire_4.jpg"}
+"1645_territoire_4.jpg": {src: "images/1645_territoire_4.jpg"},
+"1645_atouts_3_a.jpg": {src: "images/1645_atouts_3_a.jpg"}
 }
 
 const QUESTIONS = [
@@ -2384,10 +2385,10 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe l'illustration. Explique pourquoi les confluents favorisent l'établissement de postes de traite en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Atouts et contraintes"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "confluents_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_atouts_3_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "confluents_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Les confluents favorisent l'établissement de postes de traite, car plusieurs cours d'eau s'y rejoignent, ce qui facilite les rencontres et les échanges commerciaux entre les Français et les Autochtones.",
- updatedAt: "2026-11-03T15:51:22.657Z"
+ guide: "Les confluents facilitent les rencontres entre les Autochtones et les Français, favorisant ainsi le commerce des fourrures et l’établissement de postes de traite.",
+ updatedAt: "2026-12-16T01:32:55.146Z"
 },
 {
  id: "Q111",

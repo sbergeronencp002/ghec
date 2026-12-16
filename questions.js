@@ -728,7 +728,9 @@ const IMAGE_DB = {
 "1645_atouts_2_b.jpg": {src: "images/1645_atouts_2_b.jpg"},
 "1645_atouts_2_a.jpg": {src: "images/1645_atouts_2_a.jpg"},
 "1645_territoire_4.jpg": {src: "images/1645_territoire_4.jpg"},
-"1645_atouts_3_a.jpg": {src: "images/1645_atouts_3_a.jpg"}
+"1645_atouts_3_a.jpg": {src: "images/1645_atouts_3_a.jpg"},
+"1645_atouts_4_a.jpg": {src: "images/1645_atouts_4_a.jpg"},
+"1645_atouts_4_b.jpg": {src: "images/1645_atouts_4_b.jpg"}
 }
 
 const QUESTIONS = [
@@ -2426,12 +2428,12 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Observe l'illustration. Explique comment les ressources naturelles du territoire favorisent le développement du commerce des fourrures en Nouvelle-France vers 1645.",
+ enonce: "Observe les documents At B. Explique comment les ressources naturelles du territoire favorisent le développement du commerce des fourrures en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Atouts et contraintes"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "territoire_1645_ressources_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_atouts_4_a.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_atouts_4_b.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
  guide: "L'abondance de castors sur le territoire permet d'obtenir de nombreuses peaux recherchées ce qui favorise le développement du commerce des fourrures.",
- updatedAt: "2026-11-04T14:51:00.517Z"
+ updatedAt: "2026-12-16T01:50:15.710Z"
 },
 {
  id: "Q114",

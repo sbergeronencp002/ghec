@@ -2663,7 +2663,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Vie quotidienne"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "habillement_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Les colons français adoptent certains vêtements d'inspiration autochtone, comme les mocassins et les mitasses, car ils sont adaptés aux déplacements sur le territoire.",
+ guide: "Les colons français portent des vêtements chauds, notamment en fourrure, pour se protéger du froid hivernal.",
  updatedAt: "2026-11-03T20:46:59.464Z"
 },
 {

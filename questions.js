@@ -741,7 +741,9 @@ const IMAGE_DB = {
 "1645_peche_1.jpg": {src: "images/1645_peche_1.jpg"},
 "1645_chasse_1.jpg": {src: "images/1645_chasse_1.jpg"},
 "1645_compagnie_cent-associes.jpg": {src: "images/1645_compagnie_cent-associes.jpg"},
-"1645_activites_economiques_1.jpg": {src: "images/1645_activites_economiques_1.jpg"}
+"1645_activites_economiques_1.jpg": {src: "images/1645_activites_economiques_1.jpg"},
+"1645_territoire_avant_1.jpg": {src: "images/1645_territoire_avant_1.jpg"},
+"1645_territoire_apres_1.jpg": {src: "images/1645_territoire_apres_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -2769,10 +2771,10 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique pourquoi les plaines de la vallée du Saint-Laurent favorisent l'agriculture en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Atouts et contraintes"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "agriculture_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "regime_seigneurial.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_territoire_avant_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_territoire_apres_1.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Les plaines de la vallée du Saint-Laurent favorisent l'agriculture, car leur relief plat facilite l'aménagement et la culture des champs.",
- updatedAt: "2026-11-03T20:47:58.086Z"
+ guide: "Le relief plat des plaines facilite le travail de la terre et la pratique de l’agriculture.",
+ updatedAt: "2026-12-16T19:38:55.061Z"
 },
 {
  id: "Q136",

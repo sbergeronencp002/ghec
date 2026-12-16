@@ -3771,7 +3771,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Personnages"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "voyages_champlain.jpg", soustitre: "Les voyages d'exploration de Samuel de Champlain en Huronie", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "image", ref: "ligne_1600-1700.png"},
- guide: "A\n1615",
+ guide: "B - 1615",
  updatedAt: "2026-11-04T01:56:11.406Z"
 },
 {

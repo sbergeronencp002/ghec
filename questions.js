@@ -2699,7 +2699,7 @@ const QUESTIONS = [
  aspects: [{aspect: "Activités économiques"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_postes_traite_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_postes_traite_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Des postes de traite sont établis pour faciliter les échanges de fourrures contre des marchandises entre les Autochtones et les commerçants français.",
+ guide: "Les Français construisent des postes de traite pour faciliter les échanges de fourrures avec les Autochtones.",
  updatedAt: "2026-12-16T02:11:36.779Z"
 },
 {

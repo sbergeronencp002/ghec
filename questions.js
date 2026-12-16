@@ -3465,11 +3465,11 @@ const QUESTIONS = [
  points: 1,
  soustag: "Établir 1 fait - 1",
  enonce: "Observe l'illustration. Nomme le groupe qui guide les Français dans l’exploration du territoire.",
- aspects: [{aspect: "Politique"}],
+ aspects: [{aspect: "Personnages"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_groupe_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
  guide: "Les Autochtones guident les Français dans leurs explorations.",
- updatedAt: "2026-12-16T22:24:44.227Z"
+ updatedAt: "2026-12-16T22:26:36.588Z"
 },
 {
  id: "Q180",

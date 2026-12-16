@@ -3082,12 +3082,12 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Observe les documents A et B. Explique comment les habitations des colons français sont adaptées aux conditions hivernales de la Nouvelle-France vers 1645.",
+ enonce: "Observe les documents A et B. Explique comment les conditions climatiques de la Nouvelle-France influencent l’architecture des habitations vers 1645.",
  aspects: [{aspect: "Vie quotidienne"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_architecture_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_architecture_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Les habitations possèdent un toit incliné pour faciliter l’évacuation de la neige et un foyer pour se protéger du froid.",
- updatedAt: "2026-12-16T02:27:43.184Z"
+ guide: "Les habitations possèdent un toit incliné pour faciliter l’évacuation de la neige et un foyer pour se protéger du froid hivernal.",
+ updatedAt: "2026-12-16T02:31:30.219Z"
 },
 {
  id: "Q156",

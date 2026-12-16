@@ -3137,7 +3137,7 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "Observe l'illustration. Nomme un élément de l’habillement autochtone adopté par certains colons l'étéen Nouvelle-France vers 1645.",
+ enonce: "Observe l'illustration. Nomme un élément de l’habillement autochtone adopté par certains colons en été Nouvelle-France vers 1645.",
  aspects: [{aspect: "Vie quotidienne"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_coureurs_des_bois_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
  reponse: {type: "lignes", nombre: 1},

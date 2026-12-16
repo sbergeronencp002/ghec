@@ -734,7 +734,8 @@ const IMAGE_DB = {
 "1645_habillement_3.jpg": {src: "images/1645_habillement_3.jpg"},
 "1645_habillement_2.jpg": {src: "images/1645_habillement_2.jpg"},
 "1645_postes_traite_3.jpg": {src: "images/1645_postes_traite_3.jpg"},
-"1645_architecture_3.jpg": {src: "images/1645_architecture_3.jpg"}
+"1645_architecture_3.jpg": {src: "images/1645_architecture_3.jpg"},
+"1645_coureurs_des_bois_5.jpg": {src: "images/1645_coureurs_des_bois_5.jpg"}
 }
 
 const QUESTIONS = [
@@ -3132,10 +3133,10 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe l'illustration. Explique comment les colons français adaptent leurs déplacements aux conditions hivernales en Nouvelle-France vers 1645.",
  aspects: [{aspect: "Transport"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_coureurs_des_bois_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_coureurs_des_bois_5.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_coureurs_des_bois_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "Les colons utilisent des raquettes, car elles les empêchent de trop s'enfoncer dans la neige.\nLes colons se déplacent en traîneau, car celui-ci peut glisser sur la neige.\nLes colons utilisent des raquettes pour marcher plus facilement sur les terrains enneigés.",
- updatedAt: "2026-11-20T01:35:50.653Z"
+ guide: "Pour faciliter leurs déplacements dans la neige, les colons français utilisent des raquettes et des traîneaux pour transporter leurs marchandises.",
+ updatedAt: "2026-12-16T02:39:07.012Z"
 },
 {
  id: "Q159",

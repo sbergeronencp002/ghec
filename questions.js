@@ -2526,7 +2526,7 @@ const QUESTIONS = [
  periodes: ["La société iroquoienne vers 1500"],
  points: 1,
  soustag: "Situer 1 élément dans l'espace",
- enonce: "Observe la carte. Indique la lettre qui correspond à la région des Basses-terres du Saint-Laurent.",
+ enonce: "Observe la carte. Indique la lettre qui correspond à la région des basses-terres du Saint-Laurent.",
  aspects: [{aspect: "Territoire"}],
  documents: [{type: "textes", cols: [{titre: "Document A", ref: "1500_territoire_iro_f.jpg", source: "Carte de l'Amérique du Nord. Adaptée d'après d-maps.com."}]}],
  reponse: {type: "tableau_2col"},

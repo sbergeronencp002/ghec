@@ -756,7 +756,8 @@ const IMAGE_DB = {
 "1645_etablissements_1_vm.jpg": {src: "images/1645_etablissements_1_vm.jpg"},
 "1645_portrait_2.jpg": {src: "images/1645_portrait_2.jpg"},
 "1645_portrait_1.jpg": {src: "images/1645_portrait_1.jpg"},
-"1645_portrait_3.jpg": {src: "images/1645_portrait_3.jpg"}
+"1645_portrait_3.jpg": {src: "images/1645_portrait_3.jpg"},
+"1645_groupe_1.jpg": {src: "images/1645_groupe_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -3463,12 +3464,12 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "Observe l'illustration. Nomme la personne qui détient l’autorité sur la colonie vers 1645.",
+ enonce: "Observe l'illustration. Nomme le groupe qui guide les Français dans l’exploration du territoire.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "roi_1645.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_groupe_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "Le roi de France.",
- updatedAt: "2026-10-26T15:52:31.265Z"
+ guide: "Les Autochtones guident les Français dans leurs explorations.",
+ updatedAt: "2026-12-16T22:24:44.227Z"
 },
 {
  id: "Q180",

@@ -758,7 +758,8 @@ const IMAGE_DB = {
 "1645_portrait_1.jpg": {src: "images/1645_portrait_1.jpg"},
 "1645_portrait_3.jpg": {src: "images/1645_portrait_3.jpg"},
 "1645_groupe_1.jpg": {src: "images/1645_groupe_1.jpg"},
-"1645_groupe_2.jpg": {src: "images/1645_groupe_2.jpg"}
+"1645_groupe_2.jpg": {src: "images/1645_groupe_2.jpg"},
+"1645_groupe_3.jpg": {src: "images/1645_groupe_3.jpg"}
 }
 
 const QUESTIONS = [
@@ -3524,12 +3525,12 @@ const QUESTIONS = [
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 1,
  soustag: "Établir 1 fait - 1",
- enonce: "Observe l'illustration. Nomme un rôle du gouverneur en Nouvelle-France vers 1645.",
- aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_gouverneur_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ enonce: "Observe l’illustration. Nomme le groupe qui pratique la traite des fourrures auprès des Autochtones en Nouvelle-France vers 1645.",
+ aspects: [{aspect: "Personnages"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_groupe_3.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 1},
- guide: "Le gouverneur représente l'autorité du roi de France dans la colonie et veille à l'application de ses décisions.",
- updatedAt: "2026-11-04T15:11:29.875Z"
+ guide: "Les coureurs des bois pratiquent la traite des fourrures auprès des Autochtones.",
+ updatedAt: "2026-12-17T01:20:18.861Z"
 },
 {
  id: "Q184",

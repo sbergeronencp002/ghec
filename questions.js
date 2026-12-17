@@ -192,7 +192,7 @@ const REGLETTES = {
 "Q191": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q192": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
 "Q193": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
-"Q194": {oi: "Établir des liens de causalité", colonnes: ["2 points", "1 point", "0 point"], niveaux: [{pts: 2, desc: "L'élève établit correctement le lien de causalité."}, {pts: 1, desc: "L'élève établit partiellement le lien de causalité."}, {pts: 0, desc: "L'élève n'établit pas le lien de causalité."}]},
+"Q194": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q195": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q196": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
 "Q197": {oi: "Établir des faits", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève établit les faits."}, {pts: 0, desc: "L'élève n'établit pas les faits."}]},
@@ -759,7 +759,8 @@ const IMAGE_DB = {
 "1645_portrait_3.jpg": {src: "images/1645_portrait_3.jpg"},
 "1645_groupe_1.jpg": {src: "images/1645_groupe_1.jpg"},
 "1645_groupe_2.jpg": {src: "images/1645_groupe_2.jpg"},
-"1645_groupe_3.jpg": {src: "images/1645_groupe_3.jpg"}
+"1645_groupe_3.jpg": {src: "images/1645_groupe_3.jpg"},
+"1645_groupe_4.jpg": {src: "images/1645_groupe_4.jpg"}
 }
 
 const QUESTIONS = [
@@ -3687,16 +3688,17 @@ const QUESTIONS = [
 {
  id: "Q194",
  niveau: 4,
- oi: "Établir des liens de causalité",
+ oi: "Établir des faits",
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
- points: 2,
- enonce: "Observe les documents A et B. Explique pourquoi les terres seigneuriales sont aménagées en bandes le long du Saint-Laurent vers 1645.",
- aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_regime_seigneurial_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI)."}]}],
- reponse: {type: "lignes", nombre: 3},
- guide: "Les terres des seigneuries sont disposées en bandes le long du fleuve Saint-Laurent, car cette organisation permet à plusieurs habitants d'avoir accès au fleuve pour se déplacer et transporter des marchandises.",
- updatedAt: "2026-11-20T15:48:03.678Z"
+ points: 1,
+ soustag: "Établir 1 fait - 1",
+ enonce: "Observe l’illustration. Nomme le groupe qui organisent le commerce et contribuent au peuplement de la colonie.",
+ aspects: [{aspect: "Personnages"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_groupe_4.jpg", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "lignes", nombre: 1},
+ guide: "Les compagnies organisent le commerce des fourrures et contribuent au peuplement de la colonie.",
+ updatedAt: "2026-12-17T01:24:10.941Z"
 },
 {
  id: "Q195",

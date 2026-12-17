@@ -763,7 +763,8 @@ const IMAGE_DB = {
 "1645_groupe_4.jpg": {src: "images/1645_groupe_4.jpg"},
 "1645_chasse_2.jpg": {src: "images/1645_chasse_2.jpg"},
 "1645_peche_2.jpg": {src: "images/1645_peche_2.jpg"},
-"1645_agriculture_1.jpg": {src: "images/1645_agriculture_1.jpg"}
+"1645_agriculture_1.jpg": {src: "images/1645_agriculture_1.jpg"},
+"1645_attribution_censives_1.jpg": {src: "images/1645_attribution_censives_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -3773,10 +3774,10 @@ const QUESTIONS = [
  soustag: "Situer sur une ligne du temps",
  enonce: "Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
  aspects: [{aspect: "Territoire"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "regime_seigneurial.jpg", soustitre: "Les débuts du régime seigneurial en Nouvelle-France", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_attribution_censives_1.jpg", soustitre: "Les débuts du régime seigneurial en Nouvelle-France", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "image", ref: "ligne_1600-1700.png"},
  guide: "B - 1627",
- updatedAt: "2026-11-04T01:54:04.816Z"
+ updatedAt: "2026-12-17T01:32:28.925Z"
 },
 {
  id: "Q200",

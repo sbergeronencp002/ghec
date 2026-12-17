@@ -3950,12 +3950,12 @@ const QUESTIONS = [
  competence: "Lire l'organisation du territoire",
  periodes: ["La société française en Nouvelle-France vers 1645"],
  points: 2,
- enonce: "Observe l'illustration. Explique pourquoi la Compagnie des Cent-Associés doit favoriser l'arrivée de colons français en Nouvelle-France vers 1645.",
- aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_compagnies_obligation_b.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_roi_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ enonce: "Observe la carte. Nomme une caractéristique de la répartition de la population française en Nouvelle-France vers 1645.",
+ aspects: [{aspect: "Population"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "carte_n-f_1645_population.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "La Compagnie des Cent-Associés doit favoriser l'arrivée de colons français, car le roi de France lui a confié l'obligation de peupler la Nouvelle-France.",
- updatedAt: "2026-11-20T16:39:57.805Z"
+ guide: "Vers 1645, la population française de la Nouvelle-France est concentrée dans la vallée du Saint-Laurent.",
+ updatedAt: "2026-12-17T03:43:46.612Z"
 },
 {
  id: "Q212",

@@ -764,7 +764,8 @@ const IMAGE_DB = {
 "1645_chasse_2.jpg": {src: "images/1645_chasse_2.jpg"},
 "1645_peche_2.jpg": {src: "images/1645_peche_2.jpg"},
 "1645_agriculture_1.jpg": {src: "images/1645_agriculture_1.jpg"},
-"1645_attribution_censives_1.jpg": {src: "images/1645_attribution_censives_1.jpg"}
+"1645_attribution_censives_1.jpg": {src: "images/1645_attribution_censives_1.jpg"},
+"1645_roi_cardinal_1.jpg": {src: "images/1645_roi_cardinal_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -3487,10 +3488,10 @@ const QUESTIONS = [
  points: 2,
  enonce: "Observe les documents A et B. Explique pourquoi la Compagnie des Cent-Associés doit respecter les décisions du roi de France vers 1645.",
  aspects: [{aspect: "Politique"}],
- documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_roi_decision_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_roi_decision_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1645_roi_cardinal_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}, {type: "textes", cols: [{titre: "Document B", ref: "1645_roi_decision_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
  reponse: {type: "lignes", nombre: 3},
- guide: "La Compagnie des Cent-Associés doit respecter les décisions du roi de France, car celui-ci détient l'autorité sur la colonie et lui accorde ses pouvoirs.",
- updatedAt: "2026-11-20T16:21:28.096Z"
+ guide: "La Compagnie des Cent-Associés doit respecter les décisions du roi de France puisque celui-ci détient l’autorité sur la colonie et lui confie son administration.",
+ updatedAt: "2026-12-17T01:36:53.425Z"
 },
 {
  id: "Q181",

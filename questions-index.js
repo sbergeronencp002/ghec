@@ -122,7 +122,7 @@ const QUESTIONS = [
  soustag: "Mettre en relation des faits - 3",
  aspects: [{aspect: "Activités économiques"}],
  enonce: "Les documents A à C présentent des activités de subsistance pratiquées par les colons français en Nouvelle-France vers 1645. Associe chaque activité au document correspondant.",
- updatedAt: "2026-11-04T14:44:48.319Z"
+ updatedAt: "2026-12-17T01:28:56.430Z"
 },
 {id: "Q115", niveau: 4, oi: "Caractériser un territoire", competence: "Lire l'organisation du territoire", periodes: ["La société française en Nouvelle-France vers 1645"], points: 1, soustag: "Caractériser un territoire - 1", aspects: [{aspect: "Territoire"}], enonce: "Observe l’illustration. Nomme une caractéristique des ressources naturelles présentes en Nouvelle-France vers 1645.", updatedAt: "2026-11-04T14:41:57.139Z"},
 {id: "Q116", niveau: 4, oi: "Établir des faits", competence: "Lire l'organisation du territoire", periodes: ["La société française en Nouvelle-France vers 1645"], points: 1, soustag: "Établir 1 fait - 1", aspects: [{aspect: "Traces du passé"}], enonce: "Observe l'illustration. Nomme un objet ancien qui témoigne de la présence française en Nouvelle-France.", updatedAt: "2026-11-03T19:56:07.976Z"},

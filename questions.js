@@ -760,7 +760,10 @@ const IMAGE_DB = {
 "1645_groupe_1.jpg": {src: "images/1645_groupe_1.jpg"},
 "1645_groupe_2.jpg": {src: "images/1645_groupe_2.jpg"},
 "1645_groupe_3.jpg": {src: "images/1645_groupe_3.jpg"},
-"1645_groupe_4.jpg": {src: "images/1645_groupe_4.jpg"}
+"1645_groupe_4.jpg": {src: "images/1645_groupe_4.jpg"},
+"1645_chasse_2.jpg": {src: "images/1645_chasse_2.jpg"},
+"1645_peche_2.jpg": {src: "images/1645_peche_2.jpg"},
+"1645_agriculture_1.jpg": {src: "images/1645_agriculture_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -2476,13 +2479,13 @@ const QUESTIONS = [
  enonce: "Les documents A à C présentent des activités de subsistance pratiquées par les colons français en Nouvelle-France vers 1645. Associe chaque activité au document correspondant.",
  aspects: [{aspect: "Activités économiques"}],
  documents: [
-  {type: "textes", cols: [{titre: "Document A", ref: "1645_activite_subsistance_1.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document B", ref: "1645_activite_subsistance_3.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
-  {type: "textes", cols: [{titre: "Document C", ref: "1645_activite_subsistance_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
+  {type: "textes", cols: [{titre: "Document A", ref: "1645_chasse_2.jpg", source: "Reconstitution historique réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document B", ref: "1645_peche_2.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]},
+  {type: "textes", cols: [{titre: "Document C", ref: "1645_agriculture_1.jpg", source: "Reconstitution réalisée à l'aide de l'intelligence artificielle (ChatGPT, OpenAI), 2026."}]}
  ],
  reponse: {type: "mettre-en-relation", elements: ["Agriculture", "Chasse", "Pêche"]},
  guide: {type: "grille", entetes: ["Agriculture", "Chasse", "Pêche"], rangees: [["C", "A", "B"]]},
- updatedAt: "2026-11-04T14:44:48.319Z"
+ updatedAt: "2026-12-17T01:28:56.430Z"
 },
 {
  id: "Q115",

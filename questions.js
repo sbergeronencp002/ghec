@@ -313,7 +313,8 @@ const REGLETTES = {
 "Q312": {oi: "Situer dans l'espace", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe le fait dans l'espace."}, {pts: 0, desc: "L'élève ne situe pas le fait dans l'espace."}]},
 "Q313": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
 "Q314": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
-"Q315": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]}
+"Q315": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]},
+"Q316": {oi: "Situer dans le temps", colonnes: ["1 point", "0 point"], niveaux: [{pts: 1, desc: "L'élève situe les faits dans le temps."}, {pts: 0, desc: "L'élève ne situe pas les faits dans le temps."}]}
 }
 
 const IMAGE_DB = {
@@ -778,7 +779,8 @@ const IMAGE_DB = {
 "1820_guerre_conquete_1.jpg": {src: "images/1820_guerre_conquete_1.jpg"},
 "1820_ligne_du_temps_1.png": {src: "images/1820_ligne_du_temps_1.png"},
 "1820_arrivee_loyalistes_1.jpg": {src: "images/1820_arrivee_loyalistes_1.jpg"},
-"1820_parlementarisme_1.jpg": {src: "images/1820_parlementarisme_1.jpg"}
+"1820_parlementarisme_1.jpg": {src: "images/1820_parlementarisme_1.jpg"},
+"1820_blocus_napoléon_1.jpg": {src: "images/1820_blocus_napoléon_1.jpg"}
 }
 
 const QUESTIONS = [
@@ -5545,5 +5547,20 @@ const QUESTIONS = [
  reponse: {type: "image", ref: "1820_ligne_du_temps_1.png"},
  guide: "B",
  updatedAt: "2026-12-30T19:51:10.896Z"
+},
+{
+ id: "Q316",
+ niveau: 6,
+ oi: "Situer dans le temps",
+ competence: "Lire l'organisation du territoire",
+ periodes: ["La société québécoise entre 1905 et 1960"],
+ points: 1,
+ soustag: "Situer sur une ligne du temps",
+ enonce: "Sur la ligne du temps, encercle la lettre qui correspond à la période pendant laquelle se déroulent les faits présentés dans le document A.",
+ aspects: [{aspect: "Activités économiques"}],
+ documents: [{type: "textes", cols: [{titre: "Document A", ref: "1820_blocus_napoléon_1.jpg", soustitre: "Le blocus de Napoléon", source: "Reconstitution historique réalisée à l’aide de l’intelligence artificielle (ChatGPT, OpenAI), 2026."}]}],
+ reponse: {type: "image", ref: "1820_ligne_du_temps_1.png"},
+ guide: "C",
+ updatedAt: "2026-12-30T19:52:25.028Z"
 }
 ]
